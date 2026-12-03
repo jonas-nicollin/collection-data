@@ -5,11 +5,54 @@
   "id": "all-news",
   "path": "/all-news",
   "sourceUrl": "https://sebastienbertrand.com/all-news?format=json",
-  "updatedAt": "2026-12-03T14:48:05.669Z",
-  "sourceHash": "ab72ad84c4b752178d7838aed467a3ef860a75b0082692061fba3405222ff6e7",
-  "count": 49,
+  "updatedAt": "2026-12-03T15:07:53.823Z",
+  "sourceHash": "19f3e2dec1cc54bf01b2bacff6ec42e03137d1fda179f872fe0d1f33560b289e",
+  "count": 50,
   "pages": 3,
   "items": [
+    {
+      "id": "6b1180a54fa7c5744d8afd06",
+      "title": "Natalia González Martín: A Smaller Scale",
+      "fullUrl": "/all-news/natalia-gonzalez-martin-a-smaller-scale",
+      "sourceUrl": "https://carlfreedman.com/exhibition/a-smaller-scale/",
+      "urlId": "natalia-gonzalez-martin-a-smaller-scale",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/61e055f709997a6a34f17dd7/1796309836956-B7NCFDPFTKQ281NZZLZD/Capture+d%E2%80%99e%CC%81cran+2026-12-03+a%CC%80+15.56.34.png",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [
+        "Gallery Exhibition"
+      ],
+      "tags": [
+        "Artist: Natalia González Martín",
+        "Exhibition date: 2026-11-02/2027-01-10",
+        "Venue: Carl Freedman"
+      ],
+      "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">“A smaller Scale” a group show at Carl Freedman gallery in Margate.</p>",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.00076130000002,
+        "markerLat": 40.7207559,
+        "markerLng": -74.00076130000002,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "displayIndex": 49,
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1795186983441,
+      "addedOn": 1795186983441,
+      "updatedOn": 1796310396826,
+      "imageDimensions": {
+        "width": 1320,
+        "height": 1752
+      }
+    },
     {
       "id": "6ad9db051e52d032a170ef4c",
       "title": "Isaac Soh Jufita Howell: “4 artists”",
