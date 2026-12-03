@@ -5,8 +5,8 @@
   "id": "all-news",
   "path": "/all-news",
   "sourceUrl": "https://sebastienbertrand.com/all-news?format=json",
-  "updatedAt": "2026-10-27T17:18:17.353Z",
-  "sourceHash": "36bf8d5360fd4e1c484f2703f2f567884b458ebe4dd7e676cb72ba307adee2ee",
+  "updatedAt": "2026-12-03T14:48:05.669Z",
+  "sourceHash": "ab72ad84c4b752178d7838aed467a3ef860a75b0082692061fba3405222ff6e7",
   "count": 49,
   "pages": 3,
   "items": [
@@ -47,7 +47,7 @@
       "starred": false,
       "publishOn": 1792662799131,
       "addedOn": 1792662799131,
-      "updatedOn": 1792767622695,
+      "updatedOn": 1796309157442,
       "imageDimensions": {
         "width": 3028,
         "height": 1728
