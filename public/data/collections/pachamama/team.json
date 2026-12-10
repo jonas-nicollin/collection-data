@@ -5,8 +5,8 @@
   "id": "team",
   "path": "/equipe",
   "sourceUrl": "https://pachamama.care/equipe?format=json",
-  "updatedAt": "2026-12-10T15:17:38.017Z",
-  "sourceHash": "f364d2e1ce46acb3e2e6441f535e3d32d598932ac5b322fc4e9ad7cebc84e26a",
+  "updatedAt": "2026-12-10T15:27:26.230Z",
+  "sourceHash": "c0a9109974c2e9474b6bc02591e22892c97299e21ff597ceebcba345513b98e7",
   "count": 9,
   "pages": 1,
   "items": [
@@ -18,15 +18,18 @@
       "urlId": "celia-lafontaine",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/673f30a2898cd8147625289f/4bd3deca-282d-4679-a39a-4e365ba880c7/222bee05-c0c9-4dbe-be13-e9331a85a1e2.jpg",
       "mediaFocalPoint": {
-        "x": 0.5,
-        "y": 0.5,
+        "x": 0.46826726223711146,
+        "y": 0.2976467305366942,
         "source": 3
       },
       "categories": [
         "Pachamama Eaux-Vives",
         "Pachamama Jonction"
       ],
-      "tags": [],
+      "tags": [
+        "Titre de fonction: Coiffeur·euse",
+        "Titre de fonction: Coloriste végétal"
+      ],
       "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Coiffeuse, coloriste végétal</p>",
       "location": {
         "mapZoom": 12,
@@ -43,7 +46,7 @@
       "starred": false,
       "publishOn": 1796910880143,
       "addedOn": 1796910880143,
-      "updatedOn": 1796911755928,
+      "updatedOn": 1796916431509,
       "imageDimensions": {
         "width": 1035,
         "height": 1381
@@ -57,14 +60,17 @@
       "urlId": "winny-calderon",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/673f30a2898cd8147625289f/63ec7442-703f-4695-a839-383ba8802058/Pachamama-Team-Winny_Calderon-01.jpg",
       "mediaFocalPoint": {
-        "x": 0.5,
-        "y": 0.5,
+        "x": 0.4920900800297785,
+        "y": 0.3035996651474282,
         "source": 3
       },
       "categories": [
         "Pachamama Eaux-Vives"
       ],
-      "tags": [],
+      "tags": [
+        "Titre de fonction: Coiffeur·euse",
+        "Titre de fonction: Coloriste végétal"
+      ],
       "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Coiffeuse, coloriste végétal</p>",
       "location": {
         "mapZoom": 12,
@@ -81,7 +87,7 @@
       "starred": false,
       "publishOn": 1796910825503,
       "addedOn": 1796910825503,
-      "updatedOn": 1796911822958,
+      "updatedOn": 1796916367415,
       "imageDimensions": {
         "width": 1440,
         "height": 1920
@@ -95,14 +101,17 @@
       "urlId": "caroline-vallois",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/673f30a2898cd8147625289f/8580e6a9-2621-42ac-aecd-16c87e502f2c/Pachamama-Team-06.jpg",
       "mediaFocalPoint": {
-        "x": 0.5,
-        "y": 0.5,
+        "x": 0.48414914076555615,
+        "y": 0.24407031904008925,
         "source": 3
       },
       "categories": [
         "Pachamama Jonction"
       ],
-      "tags": [],
+      "tags": [
+        "Titre de fonction: Coiffeur·euse",
+        "Titre de fonction: Coloriste végétal"
+      ],
       "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Coiffeuse, coloriste végétal</p>",
       "location": {
         "mapZoom": 12,
@@ -119,7 +128,7 @@
       "starred": false,
       "publishOn": 1796910773562,
       "addedOn": 1796910773562,
-      "updatedOn": 1796915293710,
+      "updatedOn": 1796916052985,
       "imageDimensions": {
         "width": 1200,
         "height": 1600
@@ -133,14 +142,17 @@
       "urlId": "eleonore-germain",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/673f30a2898cd8147625289f/4564cf3d-95b2-4800-bcf2-2f4b2097e032/Pachamama-Team-04.jpg",
       "mediaFocalPoint": {
-        "x": 0.5,
-        "y": 0.5,
+        "x": 0.46826726223711146,
+        "y": 0.2321644498186215,
         "source": 3
       },
       "categories": [
         "Pachamama Jonction"
       ],
-      "tags": [],
+      "tags": [
+        "Titre de fonction: Coiffeur·euse",
+        "Titre de fonction: Coloriste végétal"
+      ],
       "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Coiffeuse, coloriste végétal</p>",
       "location": {
         "mapZoom": 12,
@@ -157,7 +169,7 @@
       "starred": false,
       "publishOn": 1796910718518,
       "addedOn": 1796910718518,
-      "updatedOn": 1796912002155,
+      "updatedOn": 1796916339638,
       "imageDimensions": {
         "width": 1200,
         "height": 1600
@@ -171,14 +183,17 @@
       "urlId": "leelou-charbonnier",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/673f30a2898cd8147625289f/12b855c7-5e14-4a91-8982-fabcef0079a5/Pachamama-Team-Leelou_Charbonnier-01.jpg",
       "mediaFocalPoint": {
-        "x": 0.5,
-        "y": 0.5,
+        "x": 0.48414914076555615,
+        "y": 0.28574086131522647,
         "source": 3
       },
       "categories": [
         "Pachamama Jonction"
       ],
-      "tags": [],
+      "tags": [
+        "Titre de fonction: Esthéticienne",
+        "Titre de fonction: Styliste ongulaire"
+      ],
       "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Esthéticienne, Styliste ongulaire</p>",
       "location": {
         "mapZoom": 12,
@@ -195,7 +210,7 @@
       "starred": false,
       "publishOn": 1796910656855,
       "addedOn": 1796910656855,
-      "updatedOn": 1796912029478,
+      "updatedOn": 1796916323297,
       "imageDimensions": {
         "width": 1440,
         "height": 1920
@@ -209,14 +224,17 @@
       "urlId": "jeremy-hoffe",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/673f30a2898cd8147625289f/140dbaa5-16b0-4222-8eb8-aea32334343c/Pachamama-Team-03.jpg",
       "mediaFocalPoint": {
-        "x": 0.5,
-        "y": 0.5,
+        "x": 0.5079719585582232,
+        "y": 0.2321644498186215,
         "source": 3
       },
       "categories": [
         "Pachamama Jonction"
       ],
-      "tags": [],
+      "tags": [
+        "Titre de fonction: Coiffeur·euse",
+        "Titre de fonction: Coloriste végétal"
+      ],
       "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Coiffeur, coloriste végétal</p>",
       "location": {
         "mapZoom": 12,
@@ -233,7 +251,7 @@
       "starred": false,
       "publishOn": 1796910594423,
       "addedOn": 1796910594423,
-      "updatedOn": 1796912060197,
+      "updatedOn": 1796916270444,
       "imageDimensions": {
         "width": 1200,
         "height": 1600
@@ -247,14 +265,17 @@
       "urlId": "maeyva-servioles",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/673f30a2898cd8147625289f/ce716d15-f567-4008-be1b-52149b3bd869/Pachamama-Team-11.jpg",
       "mediaFocalPoint": {
-        "x": 0.5,
-        "y": 0.5,
+        "x": 0.4365035051802221,
+        "y": 0.23811738442935537,
         "source": 3
       },
       "categories": [
         "Pachamama Jonction"
       ],
-      "tags": [],
+      "tags": [
+        "Titre de fonction: Coiffeur·euse",
+        "Titre de fonction: Coloriste végétal"
+      ],
       "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Coiffeuse, coloriste végétal</p>",
       "location": {
         "mapZoom": 12,
@@ -271,7 +292,7 @@
       "starred": false,
       "publishOn": 1796910505909,
       "addedOn": 1796910505909,
-      "updatedOn": 1796912089049,
+      "updatedOn": 1796916245147,
       "imageDimensions": {
         "width": 1200,
         "height": 1600
@@ -285,14 +306,18 @@
       "urlId": "anais-rose",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/673f30a2898cd8147625289f/45bb9fba-93eb-45e1-9c82-c33ed03deac0/Pachamama-Team-Anais_Rose-01.jpg",
       "mediaFocalPoint": {
-        "x": 0.5,
-        "y": 0.5,
+        "x": 0.4285625659159997,
+        "y": 0.26788205748302485,
         "source": 3
       },
       "categories": [
         "Pachamama Eaux-Vives"
       ],
-      "tags": [],
+      "tags": [
+        "Titre de fonction: Coiffeur·euse",
+        "Titre de fonction: Coloriste végétal",
+        "Rôle: Manager"
+      ],
       "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Coiffeuse, coloriste végétal</p>",
       "location": {
         "mapZoom": 12,
@@ -309,7 +334,7 @@
       "starred": false,
       "publishOn": 1796910422814,
       "addedOn": 1796910422814,
-      "updatedOn": 1796912113688,
+      "updatedOn": 1796916227043,
       "imageDimensions": {
         "width": 1440,
         "height": 1920
@@ -323,14 +348,18 @@
       "urlId": "audrey-helf",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/673f30a2898cd8147625289f/392cf493-7e12-46fe-91b6-2bbdf3658aff/Pachamama-Team-Audrey_Helf-01.jpg",
       "mediaFocalPoint": {
-        "x": 0.5,
-        "y": 0.5,
+        "x": 0.4603263229728891,
+        "y": 0.22025858059715375,
         "source": 3
       },
       "categories": [
         "Pachamama Jonction"
       ],
-      "tags": [],
+      "tags": [
+        "Titre de fonction: Coiffeur·euse",
+        "Titre de fonction: Coloriste végétal",
+        "Rôle: Manager"
+      ],
       "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Coiffeuse, coloriste végétal</p>",
       "location": {
         "mapZoom": 12,
@@ -347,7 +376,7 @@
       "starred": false,
       "publishOn": 1796910208514,
       "addedOn": 1796910208514,
-      "updatedOn": 1796912137807,
+      "updatedOn": 1796916192836,
       "imageDimensions": {
         "width": 1440,
         "height": 1920
