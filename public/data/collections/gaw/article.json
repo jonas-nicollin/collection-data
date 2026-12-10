@@ -5,8 +5,8 @@
   "id": "article",
   "path": "/article",
   "sourceUrl": "https://genevaartweek.com/article?format=json",
-  "updatedAt": "2026-10-21T10:25:56.726Z",
-  "sourceHash": "265cca39eb814acde9263567fbdbd07f7027f675b715664c4241469e63180505",
+  "updatedAt": "2026-12-10T12:27:47.257Z",
+  "sourceHash": "1ca5f0208be1c023fe14b564dd25796ace025dd7c00128717f63eccb32bf66e5",
   "count": 37,
   "pages": 2,
   "items": [
@@ -28,9 +28,7 @@
         "Membre: FMAC – Fonds d’art contemporain de la Ville de Genève",
         "Sujet: Sculpture",
         "Sujet: Genève",
-        "Sélection: Homepage",
-        "Catégorie: Art Public",
-        "Sélection: Hero"
+        "Catégorie: Art Public"
       ],
       "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Art Public,  une séléction d’oeuvres à travers l’espace public genevois. </p>",
       "location": {
@@ -48,7 +46,7 @@
       "starred": true,
       "publishOn": 1786570399120,
       "addedOn": 1786570399120,
-      "updatedOn": 1788723351439,
+      "updatedOn": 1796905304321,
       "imageDimensions": {
         "width": 1500,
         "height": 2262
@@ -69,11 +67,9 @@
         "Trajectoires"
       ],
       "tags": [
-        "Sélection: Homepage",
         "Catégorie: Entretien",
         "Sujet: Leonie Herweg",
-        "Catégorie: Trajectoires",
-        "Sélection: Une homepage"
+        "Catégorie: Trajectoires"
       ],
       "excerpt": "<p style=\"text-align: start; ; white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Arrivée à Genève en&nbsp;2017 pour étudier les relations internationales, Leonie Herweg ne rejoint pas la ville par le biais de l’art</p>",
       "location": {
@@ -91,7 +87,7 @@
       "starred": false,
       "publishOn": 1786487956444,
       "addedOn": 1786487956444,
-      "updatedOn": 1792571152624,
+      "updatedOn": 1796905319886,
       "imageDimensions": {
         "width": 1800,
         "height": 2662
@@ -156,8 +152,7 @@
       ],
       "tags": [
         "Catégorie: L’Œuvre de",
-        "Sujet: Anne Lamunière",
-        "Sélection: Homepage"
+        "Sujet: Anne Lamunière"
       ],
       "excerpt": "<p class=\"\" style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Une oeuvre ou un artiste qui a marqué la carrière d’un marchand. Anne Lamunière est une spécialiste du marché de l’art basée à&nbsp;Genève, avec une longue expérience dans l’art d’après-guerre et contemporain. En&nbsp;2020, elle a&nbsp;fondé Rat Art, une société de conseil qui accompagne collectionneurs, fondations et musées.</p>",
       "location": {
@@ -176,7 +171,7 @@
       "starred": false,
       "publishOn": 1786401666309,
       "addedOn": 1786401666309,
-      "updatedOn": 1788724081096,
+      "updatedOn": 1796905304377,
       "imageDimensions": {
         "width": 1670,
         "height": 2346
@@ -197,11 +192,9 @@
         "L’Entretien"
       ],
       "tags": [
-        "Sélection: Homepage",
         "Catégorie: Entretien",
         "Sujet: Louise Bonnet",
-        "Artiste: Louise Bonnet",
-        "Sélection: Hero"
+        "Artiste: Louise Bonnet"
       ],
       "excerpt": "<p style=\"text-align: start; ; white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Comment Louise Bonnet vit-elle son succès américain et son attachement à la Suisse à travers son parcours artistique?</p>",
       "location": {
@@ -219,7 +212,7 @@
       "starred": false,
       "publishOn": 1786399228551,
       "addedOn": 1786399228551,
-      "updatedOn": 1788723748859,
+      "updatedOn": 1796905304206,
       "imageDimensions": {
         "width": 1875,
         "height": 2500
@@ -281,9 +274,7 @@
         "Tour by"
       ],
       "tags": [
-        "Sélection: Homepage",
         "Catégorie: Tour by",
-        "Sélection: Hero",
         "Sujet: Rexhep Rexhepi",
         "Quartier: Vieille-Ville"
       ],
@@ -303,7 +294,7 @@
       "starred": false,
       "publishOn": 1786371981789,
       "addedOn": 1786371981789,
-      "updatedOn": 1788816485269,
+      "updatedOn": 1796905304188,
       "imageDimensions": {
         "width": 2000,
         "height": 3000
@@ -325,8 +316,6 @@
       ],
       "tags": [
         "Catégorie: Studio Visit",
-        "Sélection: Homepage",
-        "Sélection: Hero",
         "Sujet: Denis Savary",
         "Artiste: Denis Savary"
       ],
@@ -346,7 +335,7 @@
       "starred": false,
       "publishOn": 1786370766249,
       "addedOn": 1786370766249,
-      "updatedOn": 1788816453616,
+      "updatedOn": 1796905304146,
       "imageDimensions": {
         "width": 1487,
         "height": 2000
@@ -579,7 +568,6 @@
         "Sujet: Natacha De Oliveira",
         "Membre: Dimanche",
         "Quartier: Plainpalais",
-        "Sélection: Hero",
         "Membre: MAMCO"
       ],
       "excerpt": "",
@@ -598,7 +586,7 @@
       "starred": false,
       "publishOn": 1779482904105,
       "addedOn": 1779482904105,
-      "updatedOn": 1788722281412,
+      "updatedOn": 1796905288357,
       "imageDimensions": {
         "width": 1400,
         "height": 2100
@@ -832,9 +820,7 @@
       "tags": [
         "Sujet: Caroline Bachmann",
         "Artiste: Caroline Bachmann",
-        "Catégorie: Studio Visit",
-        "Sélection: Homepage",
-        "Sélection: Hero"
+        "Catégorie: Studio Visit"
       ],
       "excerpt": "",
       "location": {
@@ -852,7 +838,7 @@
       "starred": false,
       "publishOn": 1760107939226,
       "addedOn": 1760107939226,
-      "updatedOn": 1785504309281,
+      "updatedOn": 1796905304341,
       "imageDimensions": {
         "width": 1200,
         "height": 1600
@@ -916,7 +902,6 @@
       ],
       "tags": [
         "Sujet: Mai-Thu Perret",
-        "Sélection: Homepage",
         "Catégorie: Entretien",
         "Artiste: Mai-Thu Perret"
       ],
@@ -936,7 +921,7 @@
       "starred": false,
       "publishOn": 1759843424606,
       "addedOn": 1759843424606,
-      "updatedOn": 1786399602777,
+      "updatedOn": 1796905304170,
       "imageDimensions": {
         "width": 1280,
         "height": 1920
@@ -960,7 +945,6 @@
         "Membre: FMAC – Fonds d’art contemporain de la Ville de Genève",
         "Sujet: Sculpture",
         "Sujet: Genève",
-        "Sélection: Homepage",
         "Catégorie: Art Public"
       ],
       "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Art Public,  une séléction d’oeuvres à travers l’espace public genevois. </p>",
@@ -979,7 +963,7 @@
       "starred": true,
       "publishOn": 1757519858105,
       "addedOn": 1757519858105,
-      "updatedOn": 1779458044093,
+      "updatedOn": 1796905304302,
       "imageDimensions": {
         "width": 1280,
         "height": 1920
@@ -1003,8 +987,7 @@
         "Catégorie: Rencontre Avec",
         "Sujet: Frédéric Ormond",
         "Membre: Ormond Editions",
-        "Quartier: Eaux-Vives Cité",
-        "Sélection: Homepage"
+        "Quartier: Eaux-Vives Cité"
       ],
       "excerpt": "",
       "location": {
@@ -1022,7 +1005,7 @@
       "starred": false,
       "publishOn": 1757418070832,
       "addedOn": 1757418070832,
-      "updatedOn": 1785700371131,
+      "updatedOn": 1796905304357,
       "imageDimensions": {
         "width": 1620,
         "height": 2160
@@ -1432,7 +1415,6 @@
         "Tour by"
       ],
       "tags": [
-        "Sélection: Homepage",
         "Sujet: Florian Le Bouhec",
         "Catégorie: Tour by",
         "Membre: Dimanche",
@@ -1455,7 +1437,7 @@
       "starred": false,
       "publishOn": 1754485785054,
       "addedOn": 1754485785054,
-      "updatedOn": 1782224928797,
+      "updatedOn": 1796905304268,
       "imageDimensions": {
         "width": 1280,
         "height": 1920
@@ -1478,7 +1460,6 @@
       "tags": [
         "Quartier: Quartier des Bains",
         "Sujet: Markus Amm",
-        "Sélection: Homepage",
         "Catégorie: Studio Visit"
       ],
       "excerpt": "",
@@ -1497,7 +1478,7 @@
       "starred": true,
       "publishOn": 1754400899108,
       "addedOn": 1754400899108,
-      "updatedOn": 1779374061423,
+      "updatedOn": 1796905304247,
       "imageDimensions": {
         "width": 1280,
         "height": 1920
@@ -1521,7 +1502,6 @@
         "Quartier: Quartier des Bains",
         "Sujet: Balthazar Lovay",
         "Membre: Lovay Fine Arts",
-        "Sélection: Homepage",
         "Catégorie: Entretien"
       ],
       "excerpt": "<p class=\"\" style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Balthazar Lovay fonde la galerie Lovay Fine Arts à Genève en 2022. Il nous raconte ici son parcours et comment il a vu la scène genevoise et le Quartier des Bains évoluer.</p>",
@@ -1541,7 +1521,7 @@
       "starred": true,
       "publishOn": 1754031600616,
       "addedOn": 1754031600616,
-      "updatedOn": 1786399258728,
+      "updatedOn": 1796905304223,
       "imageDimensions": {
         "width": 1800,
         "height": 2700
