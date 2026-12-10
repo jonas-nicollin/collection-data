@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "type": "collection-data-manifest",
-  "updatedAt": "2026-12-03T15:07:53.823Z",
+  "updatedAt": "2026-12-10T11:26:02.543Z",
   "files": {
     "anouck-mutsaerts/work-index.json": {
       "sourceHash": "58a798c3c4755fd15fc94d14a332a7a6aaa5c83cd089ea3a9b1281b67a7f0c45",
@@ -109,6 +109,18 @@
       "sourceHash": "982130c3224fd4559015ec1b182c2ab3356fc7e4c93bca6a739eafd16978376c",
       "updatedAt": "2026-10-21T10:25:39.787Z",
       "count": 2,
+      "pages": 1
+    },
+    "pachamama/cta.json": {
+      "sourceHash": "390149de05b5af10975d28206e78c3f2708ab793c56f191712c72b4f4d4fe40f",
+      "updatedAt": "2026-12-10T11:26:02.501Z",
+      "count": 4,
+      "pages": 1
+    },
+    "pachamama/team.json": {
+      "sourceHash": "5c736fb35395233ae6f60ebc30bbab7067dd3b076e5364957825ab35dcf54c3d",
+      "updatedAt": "2026-12-10T11:26:02.543Z",
+      "count": 9,
       "pages": 1
     }
   }
