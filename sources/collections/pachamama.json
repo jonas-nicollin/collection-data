@@ -2,7 +2,15 @@
   "schemaVersion": 1,
   "site": "pachamama",
   "collections": [
-    { "id": "cta", "path": "/cta", "url": "https://pachamama.care/cta?format=json" },
-    { "id": "team", "path": "/team", "url": "https://pachamama.care/team?format=json" }
+    {
+      "id": "cta",
+      "path": "/cta",
+      "url": "https://pachamama.care/cta?format=json"
+    },
+    {
+      "id": "team",
+      "path": "/equipe",
+      "url": "https://pachamama.care/equipe?format=json"
+    }
   ]
 }

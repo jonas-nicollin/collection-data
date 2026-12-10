@@ -3,210 +3,18 @@
   "type": "squarespace-collection",
   "site": "pachamama",
   "id": "team",
-  "path": "/team",
-  "sourceUrl": "https://pachamama.care/team?format=json",
-  "updatedAt": "2026-12-10T11:26:02.543Z",
-  "sourceHash": "5c736fb35395233ae6f60ebc30bbab7067dd3b076e5364957825ab35dcf54c3d",
+  "path": "/equipe",
+  "sourceUrl": "https://pachamama.care/equipe?format=json",
+  "updatedAt": "2026-12-10T14:21:27.543Z",
+  "sourceHash": "95b098112fa00f58c897d4e2ff05ac1fa73c88e88679e4185b8e6894f0e14e0f",
   "count": 9,
   "pages": 1,
   "items": [
     {
-      "id": "680a541b68fbef19aa841257",
-      "title": "Audrey Helf",
-      "fullUrl": "/team/audrey-helf",
-      "sourceUrl": "",
-      "urlId": "audrey-helf",
-      "assetUrl": "https://images.squarespace-cdn.com/content/v1/673f30a2898cd8147625289f/392cf493-7e12-46fe-91b6-2bbdf3658aff/Pachamama-Team-Audrey_Helf-01.jpg",
-      "mediaFocalPoint": {
-        "x": 0.5,
-        "y": 0.5,
-        "source": 3
-      },
-      "excerpt": "",
-      "displayIndex": 0,
-      "workflowState": 1,
-      "starred": false,
-      "publishOn": 1562077927498,
-      "addedOn": 1562077927498,
-      "updatedOn": 1781031247797,
-      "imageDimensions": {
-        "width": 1440,
-        "height": 1920
-      }
-    },
-    {
-      "id": "680a555ecda93f566e31a6dc",
-      "title": "Anaïs Rose",
-      "fullUrl": "/team/anais-rose",
-      "sourceUrl": "",
-      "urlId": "anais-rose",
-      "assetUrl": "https://images.squarespace-cdn.com/content/v1/673f30a2898cd8147625289f/45bb9fba-93eb-45e1-9c82-c33ed03deac0/Pachamama-Team-Anais_Rose-01.jpg",
-      "mediaFocalPoint": {
-        "x": 0.5,
-        "y": 0.5,
-        "source": 3
-      },
-      "excerpt": "",
-      "displayIndex": 1,
-      "workflowState": 1,
-      "starred": false,
-      "publishOn": 1562077927498,
-      "addedOn": 1562077927498,
-      "updatedOn": 1781031436753,
-      "imageDimensions": {
-        "width": 1440,
-        "height": 1920
-      }
-    },
-    {
-      "id": "680a55079c17ba4355ec3130",
-      "title": "Maeyva Servioles",
-      "fullUrl": "/team/maeyva-servioles",
-      "sourceUrl": "",
-      "urlId": "maeyva-servioles",
-      "assetUrl": "https://images.squarespace-cdn.com/content/v1/673f30a2898cd8147625289f/ce716d15-f567-4008-be1b-52149b3bd869/Pachamama-Team-11.jpg",
-      "mediaFocalPoint": {
-        "x": 0.5,
-        "y": 0.5,
-        "source": 3
-      },
-      "excerpt": "",
-      "displayIndex": 2,
-      "workflowState": 1,
-      "starred": false,
-      "publishOn": 1562077927498,
-      "addedOn": 1562077927498,
-      "updatedOn": 1781031271624,
-      "imageDimensions": {
-        "width": 1200,
-        "height": 1600
-      }
-    },
-    {
-      "id": "680a539d10fd8b6246c1db15",
-      "title": "Jérémy Hoffe",
-      "fullUrl": "/team/jeremy-hoffe",
-      "sourceUrl": "",
-      "urlId": "jeremy-hoffe",
-      "assetUrl": "https://images.squarespace-cdn.com/content/v1/673f30a2898cd8147625289f/140dbaa5-16b0-4222-8eb8-aea32334343c/Pachamama-Team-03.jpg",
-      "mediaFocalPoint": {
-        "x": 0.5,
-        "y": 0.5,
-        "source": 3
-      },
-      "excerpt": "",
-      "displayIndex": 3,
-      "workflowState": 1,
-      "starred": false,
-      "publishOn": 1562077927498,
-      "addedOn": 1562077927498,
-      "updatedOn": 1781031331391,
-      "imageDimensions": {
-        "width": 1200,
-        "height": 1600
-      }
-    },
-    {
-      "id": "680a55c3563cb4401b594cc7",
-      "title": "Leelou Charbonnier",
-      "fullUrl": "/team/leelou-charbonnier",
-      "sourceUrl": "",
-      "urlId": "leelou-charbonnier",
-      "assetUrl": "https://images.squarespace-cdn.com/content/v1/673f30a2898cd8147625289f/12b855c7-5e14-4a91-8982-fabcef0079a5/Pachamama-Team-Leelou_Charbonnier-01.jpg",
-      "mediaFocalPoint": {
-        "x": 0.5,
-        "y": 0.5,
-        "source": 3
-      },
-      "excerpt": "",
-      "displayIndex": 4,
-      "workflowState": 1,
-      "starred": false,
-      "publishOn": 1562077927498,
-      "addedOn": 1562077927498,
-      "updatedOn": 1781031351595,
-      "imageDimensions": {
-        "width": 1440,
-        "height": 1920
-      }
-    },
-    {
-      "id": "680fa1fa880842596893090d",
-      "title": "Éléonore Germain",
-      "fullUrl": "/team/eleonore-germain",
-      "sourceUrl": "",
-      "urlId": "eleonore-germain",
-      "assetUrl": "https://images.squarespace-cdn.com/content/v1/673f30a2898cd8147625289f/4564cf3d-95b2-4800-bcf2-2f4b2097e032/Pachamama-Team-04.jpg",
-      "mediaFocalPoint": {
-        "x": 0.5,
-        "y": 0.5,
-        "source": 3
-      },
-      "excerpt": "",
-      "displayIndex": 5,
-      "workflowState": 1,
-      "starred": false,
-      "publishOn": 1562077927498,
-      "addedOn": 1562077927498,
-      "updatedOn": 1781031373897,
-      "imageDimensions": {
-        "width": 1200,
-        "height": 1600
-      }
-    },
-    {
-      "id": "6810743183f9a510c9dd5b03",
-      "title": "Caroline Vallois",
-      "fullUrl": "/team/caroline-vallois",
-      "sourceUrl": "",
-      "urlId": "caroline-vallois",
-      "assetUrl": "https://images.squarespace-cdn.com/content/v1/673f30a2898cd8147625289f/8580e6a9-2621-42ac-aecd-16c87e502f2c/Pachamama-Team-06.jpg",
-      "mediaFocalPoint": {
-        "x": 0.5,
-        "y": 0.5,
-        "source": 3
-      },
-      "excerpt": "",
-      "displayIndex": 6,
-      "workflowState": 1,
-      "starred": false,
-      "publishOn": 1562077927498,
-      "addedOn": 1562077927498,
-      "updatedOn": 1781031400595,
-      "imageDimensions": {
-        "width": 1200,
-        "height": 1600
-      }
-    },
-    {
-      "id": "680fa185ca94aa26c4e8f771",
-      "title": "Winny Calderon",
-      "fullUrl": "/team/winny-calderon",
-      "sourceUrl": "",
-      "urlId": "winny-calderon",
-      "assetUrl": "https://images.squarespace-cdn.com/content/v1/673f30a2898cd8147625289f/63ec7442-703f-4695-a839-383ba8802058/Pachamama-Team-Winny_Calderon-01.jpg",
-      "mediaFocalPoint": {
-        "x": 0.5,
-        "y": 0.5,
-        "source": 3
-      },
-      "excerpt": "",
-      "displayIndex": 7,
-      "workflowState": 1,
-      "starred": false,
-      "publishOn": 1562077927498,
-      "addedOn": 1562077927498,
-      "updatedOn": 1796741155386,
-      "imageDimensions": {
-        "width": 1440,
-        "height": 1920
-      }
-    },
-    {
-      "id": "6b1818233cd74f7ec256c25d",
+      "id": "6b1aaf2088ef111434a333ff",
       "title": "Célia Lafontaine",
-      "fullUrl": "/team/celia-lafontaine",
-      "sourceUrl": "",
+      "fullUrl": "/equipe/celia-lafontaine",
+      "sourceUrl": "https://salonkee.ch/salon/pachamama-eaux-vives/widget/service",
       "urlId": "celia-lafontaine",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/673f30a2898cd8147625289f/4bd3deca-282d-4679-a39a-4e365ba880c7/222bee05-c0c9-4dbe-be13-e9331a85a1e2.jpg",
       "mediaFocalPoint": {
@@ -214,16 +22,335 @@
         "y": 0.5,
         "source": 3
       },
-      "excerpt": "",
-      "displayIndex": 8,
+      "categories": [
+        "Pachamama Eaux-Vives",
+        "Pachamama Jonction"
+      ],
+      "tags": [],
+      "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Coiffeuse, coloriste végétal</p>",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
       "workflowState": 1,
       "starred": false,
-      "publishOn": 1796741155333,
-      "addedOn": 1562077927498,
-      "updatedOn": 1796741724672,
+      "publishOn": 1796910880143,
+      "addedOn": 1796910880143,
+      "updatedOn": 1796911755928,
       "imageDimensions": {
         "width": 1035,
         "height": 1381
+      }
+    },
+    {
+      "id": "6b1aaee9e62d586d1f97ebf6",
+      "title": "Winny Calderon",
+      "fullUrl": "/equipe/winny-calderon",
+      "sourceUrl": "https://salonkee.ch/salon/pachamama-eaux-vives/widget/service",
+      "urlId": "winny-calderon",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/673f30a2898cd8147625289f/63ec7442-703f-4695-a839-383ba8802058/Pachamama-Team-Winny_Calderon-01.jpg",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [
+        "Pachamama Eaux-Vives"
+      ],
+      "tags": [],
+      "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Coiffeuse, coloriste végétal</p>",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1796910825503,
+      "addedOn": 1796910825503,
+      "updatedOn": 1796911822958,
+      "imageDimensions": {
+        "width": 1440,
+        "height": 1920
+      }
+    },
+    {
+      "id": "6b1aaeb54de00c1c5da529ac",
+      "title": "Caroline Vallois",
+      "fullUrl": "/equipe/caroline-vallois",
+      "sourceUrl": "https://salonkee.ch/salon/pachamama-jonction/widget/service",
+      "urlId": "caroline-vallois",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/673f30a2898cd8147625289f/8580e6a9-2621-42ac-aecd-16c87e502f2c/Pachamama-Team-06.jpg",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [
+        "Pachamama Jonction"
+      ],
+      "tags": [],
+      "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Coiffeuse, coloriste végétal</p>",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1796910773562,
+      "addedOn": 1796910773562,
+      "updatedOn": 1796911965443,
+      "imageDimensions": {
+        "width": 1200,
+        "height": 1600
+      }
+    },
+    {
+      "id": "6b1aae7e88d47a6092b45039",
+      "title": "Éléonore Germain",
+      "fullUrl": "/equipe/eleonore-germain",
+      "sourceUrl": "https://salonkee.ch/salon/pachamama-jonction/widget/service",
+      "urlId": "eleonore-germain",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/673f30a2898cd8147625289f/4564cf3d-95b2-4800-bcf2-2f4b2097e032/Pachamama-Team-04.jpg",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [
+        "Pachamama Jonction"
+      ],
+      "tags": [],
+      "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Coiffeuse, coloriste végétal</p>",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1796910718518,
+      "addedOn": 1796910718518,
+      "updatedOn": 1796912002155,
+      "imageDimensions": {
+        "width": 1200,
+        "height": 1600
+      }
+    },
+    {
+      "id": "6b1aae41fd9bb511d8f812c1",
+      "title": "Leelou Charbonnier",
+      "fullUrl": "/equipe/leelou-charbonnier",
+      "sourceUrl": "https://salonkee.ch/salon/pachamama-jonction/widget/service",
+      "urlId": "leelou-charbonnier",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/673f30a2898cd8147625289f/12b855c7-5e14-4a91-8982-fabcef0079a5/Pachamama-Team-Leelou_Charbonnier-01.jpg",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [
+        "Pachamama Jonction"
+      ],
+      "tags": [],
+      "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Esthéticienne, Styliste ongulaire</p>",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1796910656855,
+      "addedOn": 1796910656855,
+      "updatedOn": 1796912029478,
+      "imageDimensions": {
+        "width": 1440,
+        "height": 1920
+      }
+    },
+    {
+      "id": "6b1aae021cb6783d2c731c8a",
+      "title": "Jérémy Hoffe",
+      "fullUrl": "/equipe/jeremy-hoffe",
+      "sourceUrl": "https://salonkee.ch/salon/pachamama-jonction/widget/service",
+      "urlId": "jeremy-hoffe",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/673f30a2898cd8147625289f/140dbaa5-16b0-4222-8eb8-aea32334343c/Pachamama-Team-03.jpg",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [
+        "Pachamama Jonction"
+      ],
+      "tags": [],
+      "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Coiffeur, coloriste végétal</p>",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1796910594423,
+      "addedOn": 1796910594423,
+      "updatedOn": 1796912060197,
+      "imageDimensions": {
+        "width": 1200,
+        "height": 1600
+      }
+    },
+    {
+      "id": "6b1aadaa8b978f2fea8812f6",
+      "title": "Maeyva Servioles",
+      "fullUrl": "/equipe/maeyva-servioles",
+      "sourceUrl": "https://salonkee.ch/salon/pachamama-jonction/widget/service",
+      "urlId": "maeyva-servioles",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/673f30a2898cd8147625289f/ce716d15-f567-4008-be1b-52149b3bd869/Pachamama-Team-11.jpg",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [
+        "Pachamama Jonction"
+      ],
+      "tags": [],
+      "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Coiffeuse, coloriste végétal</p>",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1796910505909,
+      "addedOn": 1796910505909,
+      "updatedOn": 1796912089049,
+      "imageDimensions": {
+        "width": 1200,
+        "height": 1600
+      }
+    },
+    {
+      "id": "6b1aad57ebd0c76e2aaa1d97",
+      "title": "Anaïs Rose (manager)",
+      "fullUrl": "/equipe/anais-rose",
+      "sourceUrl": "https://salonkee.ch/salon/pachamama-eaux-vives/widget/service",
+      "urlId": "anais-rose",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/673f30a2898cd8147625289f/45bb9fba-93eb-45e1-9c82-c33ed03deac0/Pachamama-Team-Anais_Rose-01.jpg",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [
+        "Pachamama Eaux-Vives"
+      ],
+      "tags": [],
+      "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Coiffeuse, coloriste végétal</p>",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1796910422814,
+      "addedOn": 1796910422814,
+      "updatedOn": 1796912113688,
+      "imageDimensions": {
+        "width": 1440,
+        "height": 1920
+      }
+    },
+    {
+      "id": "6b1aac8189b57711f25fac9f",
+      "title": "Audrey Helf (manager)",
+      "fullUrl": "/equipe/audrey-helf",
+      "sourceUrl": "https://salonkee.ch/salon/pachamama-jonction/widget/service",
+      "urlId": "audrey-helf",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/673f30a2898cd8147625289f/392cf493-7e12-46fe-91b6-2bbdf3658aff/Pachamama-Team-Audrey_Helf-01.jpg",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [
+        "Pachamama Jonction"
+      ],
+      "tags": [],
+      "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Coiffeuse, coloriste végétal</p>",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1796910208514,
+      "addedOn": 1796910208514,
+      "updatedOn": 1796912137807,
+      "imageDimensions": {
+        "width": 1440,
+        "height": 1920
       }
     }
   ]
