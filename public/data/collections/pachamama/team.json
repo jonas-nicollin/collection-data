@@ -5,8 +5,8 @@
   "id": "team",
   "path": "/equipe",
   "sourceUrl": "https://pachamama.care/equipe?format=json",
-  "updatedAt": "2026-12-10T14:21:27.543Z",
-  "sourceHash": "95b098112fa00f58c897d4e2ff05ac1fa73c88e88679e4185b8e6894f0e14e0f",
+  "updatedAt": "2026-12-10T15:17:38.017Z",
+  "sourceHash": "f364d2e1ce46acb3e2e6441f535e3d32d598932ac5b322fc4e9ad7cebc84e26a",
   "count": 9,
   "pages": 1,
   "items": [
@@ -119,7 +119,7 @@
       "starred": false,
       "publishOn": 1796910773562,
       "addedOn": 1796910773562,
-      "updatedOn": 1796911965443,
+      "updatedOn": 1796915293710,
       "imageDimensions": {
         "width": 1200,
         "height": 1600
