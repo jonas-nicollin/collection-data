@@ -5,8 +5,8 @@
   "id": "article",
   "path": "/article",
   "sourceUrl": "https://genevaartweek.com/article?format=json",
-  "updatedAt": "2026-12-11T15:37:55.362Z",
-  "sourceHash": "fbad8fe0d4a282e6f1a798b9e32edbc8c16f54600964f20ee135aabe11d76d55",
+  "updatedAt": "2026-12-11T15:47:37.758Z",
+  "sourceHash": "3feb0cf66547def190b98e8288c70fb49e47d1742477e91a391fed65f91eae86",
   "count": 37,
   "pages": 2,
   "items": [
@@ -200,7 +200,10 @@
       "tags": [
         "Catégorie: Entretien",
         "Sujet: Louise Bonnet",
-        "Artiste: Louise Bonnet"
+        "Artiste: Louise Bonnet",
+        "Rédaction: Emmanuel Grandjean",
+        "Photographie: Jeff McLane (courtesy Gagosian)",
+        "Photographie: Charlie White"
       ],
       "excerpt": "<p style=\"text-align: start; ; white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Comment Louise Bonnet vit-elle son succès américain et son attachement à la Suisse à travers son parcours artistique?</p>",
       "location": {
@@ -218,7 +221,7 @@
       "starred": false,
       "publishOn": 1786399228551,
       "addedOn": 1786399228551,
-      "updatedOn": 1796905304206,
+      "updatedOn": 1797003474255,
       "imageDimensions": {
         "width": 1875,
         "height": 2500
@@ -241,7 +244,8 @@
       "tags": [
         "Catégorie: L'Objet de",
         "Sujet: Lou Masduraud",
-        "Membre: Galerie Mezzanin"
+        "Membre: Galerie Mezzanin",
+        "Rédaction: Yann Abrecht"
       ],
       "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Un.e artiste nous parle d’un objet qui lui est cher, l’accompagne au&nbsp;quotidien, et&nbsp;a&nbsp;bien souvent un&nbsp;lien avec son processus créatif.</p>",
       "location": {
@@ -259,7 +263,7 @@
       "starred": false,
       "publishOn": 1786374553062,
       "addedOn": 1786374553062,
-      "updatedOn": 1788717434807,
+      "updatedOn": 1797003482272,
       "imageDimensions": {
         "width": 2865,
         "height": 2000
@@ -282,7 +286,9 @@
       "tags": [
         "Catégorie: Tour by",
         "Sujet: Rexhep Rexhepi",
-        "Quartier: Vieille-Ville"
+        "Quartier: Vieille-Ville",
+        "Rédaction: Yann Abrecht",
+        "Photographie: Alexia Maggioni"
       ],
       "excerpt": "",
       "location": {
@@ -300,7 +306,7 @@
       "starred": false,
       "publishOn": 1786371981789,
       "addedOn": 1786371981789,
-      "updatedOn": 1796999869009,
+      "updatedOn": 1797003489842,
       "imageDimensions": {
         "width": 2000,
         "height": 3000
@@ -323,7 +329,9 @@
       "tags": [
         "Catégorie: Studio Visit",
         "Sujet: Denis Savary",
-        "Artiste: Denis Savary"
+        "Artiste: Denis Savary",
+        "Rédaction: Emmanuel Grandjean",
+        "Photographie: Jonas Marguet"
       ],
       "excerpt": "",
       "location": {
@@ -341,7 +349,7 @@
       "starred": false,
       "publishOn": 1786370766249,
       "addedOn": 1786370766249,
-      "updatedOn": 1796905304146,
+      "updatedOn": 1797003542075,
       "imageDimensions": {
         "width": 1487,
         "height": 2000
@@ -406,7 +414,9 @@
       "tags": [
         "Catégorie: Perspectives",
         "Sujet: Laurence Favez",
-        "Artiste: Elias Njima"
+        "Artiste: Elias Njima",
+        "Rédaction: Laurence Favez",
+        "Photographie: Martina Nicole Garbin (courtesy Studiolo Project – Milan)"
       ],
       "excerpt": "",
       "location": {
@@ -424,7 +434,7 @@
       "starred": false,
       "publishOn": 1779573792365,
       "addedOn": 1779573792365,
-      "updatedOn": 1788723368677,
+      "updatedOn": 1797003550434,
       "imageDimensions": {
         "width": 2572,
         "height": 2000
@@ -446,7 +456,9 @@
       ],
       "tags": [
         "Catégorie: Inside",
-        "Sujet: Stéphane Ribordy"
+        "Sujet: Stéphane Ribordy",
+        "Rédaction: Emmanuel Grandjean",
+        "Photographie: Alexia Maggioni"
       ],
       "excerpt": "",
       "location": {
@@ -464,7 +476,7 @@
       "starred": false,
       "publishOn": 1779569921880,
       "addedOn": 1779569921880,
-      "updatedOn": 1779573370307,
+      "updatedOn": 1797003558166,
       "imageDimensions": {
         "width": 1280,
         "height": 1920
@@ -488,7 +500,10 @@
         "Artiste: Yann Stephane Bisso",
         "Sujet: Elise Lammer",
         "Quartier: Autre",
-        "Catégorie: Perspectives"
+        "Catégorie: Perspectives",
+        "Rédaction: Elise Lammer",
+        "Photographie: Thomas Maisonnasse",
+        "Photographie: Marjolaine Turpin"
       ],
       "excerpt": "",
       "location": {
@@ -506,7 +521,7 @@
       "starred": false,
       "publishOn": 1779567310283,
       "addedOn": 1779567310283,
-      "updatedOn": 1790775140722,
+      "updatedOn": 1797003760324,
       "imageDimensions": {
         "width": 2063,
         "height": 2000
@@ -574,7 +589,9 @@
         "Sujet: Natacha De Oliveira",
         "Membre: Dimanche",
         "Quartier: Plainpalais",
-        "Membre: MAMCO"
+        "Membre: MAMCO",
+        "Rédaction: Yann Abrecht",
+        "Photographie: Alexia Maggioni"
       ],
       "excerpt": "",
       "location": {
@@ -592,7 +609,7 @@
       "starred": false,
       "publishOn": 1779482904105,
       "addedOn": 1779482904105,
-      "updatedOn": 1796905288357,
+      "updatedOn": 1797003768737,
       "imageDimensions": {
         "width": 1400,
         "height": 2100
@@ -616,7 +633,8 @@
         "Membre: FMAC – Fonds d’art contemporain de la Ville de Genève",
         "Sujet: Sculpture",
         "Sujet: Genève",
-        "Catégorie: Art Public"
+        "Catégorie: Art Public",
+        "Photographie: Alexia Maggioni"
       ],
       "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Art Public,  une séléction d’oeuvres à travers l’espace public genevois. </p>",
       "location": {
@@ -634,7 +652,7 @@
       "starred": true,
       "publishOn": 1779458328900,
       "addedOn": 1779458328900,
-      "updatedOn": 1788723727326,
+      "updatedOn": 1797003778097,
       "imageDimensions": {
         "width": 1273,
         "height": 1920
@@ -701,7 +719,8 @@
         "Sujet: Alfredo Aceto",
         "Artiste: Alfredo Aceto",
         "Membre: Galerie Lange + Pult",
-        "Quartier: Quartier des banques"
+        "Quartier: Quartier des banques",
+        "Rédaction: Yann Abrecht"
       ],
       "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Un.e artiste nous parle d’un objet qui lui est cher, l’accompagne au&nbsp;quotidien, et&nbsp;a&nbsp;bien souvent un&nbsp;lien avec son processus créatif.</p>",
       "location": {
@@ -719,7 +738,7 @@
       "starred": false,
       "publishOn": 1779402318563,
       "addedOn": 1779402318563,
-      "updatedOn": 1786374553090,
+      "updatedOn": 1797003790536,
       "imageDimensions": {
         "width": 1440,
         "height": 1920
@@ -742,7 +761,8 @@
       "tags": [
         "Catégorie: L’Œuvre de",
         "Sujet: Philippe Davet",
-        "Quartier: Plainpalais"
+        "Quartier: Plainpalais",
+        "Rédaction: Pol Le Vaillant"
       ],
       "excerpt": "<p class=\"\" style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Une oeuvre ou un artiste qui a marqué la carrière d’un marchand. Philippe Davet, directeur associé de Blondeau &amp; Cie à Genève, conseille collectionneurs et institutions en art moderne et contemporain. Il nous présente ici son souvenir autour d’une œuvre de Louise Lawler.</p>",
       "location": {
@@ -761,7 +781,7 @@
       "starred": false,
       "publishOn": 1779400398909,
       "addedOn": 1779400398909,
-      "updatedOn": 1786401666338,
+      "updatedOn": 1797003797817,
       "imageDimensions": {
         "width": 1706,
         "height": 1920
@@ -826,7 +846,10 @@
       "tags": [
         "Sujet: Caroline Bachmann",
         "Artiste: Caroline Bachmann",
-        "Catégorie: Studio Visit"
+        "Catégorie: Studio Visit",
+        "Rédaction: Yann Abrecht",
+        "Rédaction: Pol Le Vaillant",
+        "Photographie: Jonas Marguet"
       ],
       "excerpt": "",
       "location": {
@@ -844,7 +867,7 @@
       "starred": false,
       "publishOn": 1760107939226,
       "addedOn": 1760107939226,
-      "updatedOn": 1796905304341,
+      "updatedOn": 1797003805332,
       "imageDimensions": {
         "width": 1200,
         "height": 1600
@@ -909,7 +932,9 @@
       "tags": [
         "Sujet: Mai-Thu Perret",
         "Catégorie: Entretien",
-        "Artiste: Mai-Thu Perret"
+        "Artiste: Mai-Thu Perret",
+        "Rédaction: Emmanuel Grandjean",
+        "Photographie: Alexia Maggioni"
       ],
       "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Elle est entrée dans l’art à la grande époque des squats. Galeries, marché, Quartier des Bains… Comment Mai-Thu Perret a-t-elle vu évoluer la scène artistique genevoise.</p>",
       "location": {
@@ -927,7 +952,7 @@
       "starred": false,
       "publishOn": 1759843424606,
       "addedOn": 1759843424606,
-      "updatedOn": 1796905304170,
+      "updatedOn": 1797003812477,
       "imageDimensions": {
         "width": 1280,
         "height": 1920
@@ -951,7 +976,8 @@
         "Membre: FMAC – Fonds d’art contemporain de la Ville de Genève",
         "Sujet: Sculpture",
         "Sujet: Genève",
-        "Catégorie: Art Public"
+        "Catégorie: Art Public",
+        "Photographie: Alexia Maggioni"
       ],
       "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Art Public,  une séléction d’oeuvres à travers l’espace public genevois. </p>",
       "location": {
@@ -969,7 +995,7 @@
       "starred": true,
       "publishOn": 1757519858105,
       "addedOn": 1757519858105,
-      "updatedOn": 1796905304302,
+      "updatedOn": 1797003827184,
       "imageDimensions": {
         "width": 1280,
         "height": 1920
@@ -1035,7 +1061,8 @@
         "Membre: Galerie Fabienne Levy",
         "Quartier: Quartier des Bains",
         "Catégorie: Rencontre Avec",
-        "Sujet: Fabienne Levy"
+        "Sujet: Fabienne Levy",
+        "Photographie: Catherine Gailloud"
       ],
       "excerpt": "<p style=\"text-align: start; ; white-space:pre-wrap;\" data-rte-preserve-empty=\"true\"></p>",
       "location": {
@@ -1054,7 +1081,7 @@
       "starred": false,
       "publishOn": 1754923910778,
       "addedOn": 1754923910778,
-      "updatedOn": 1779407861371,
+      "updatedOn": 1797003834599,
       "imageDimensions": {
         "width": 1500,
         "height": 1000
@@ -1078,7 +1105,8 @@
         "Sujet: Pierre-Henri Jaccaud",
         "Membre: Skopia / P.-H. Jaccaud",
         "Quartier: Quartier des Bains",
-        "Catégorie: Rencontre Avec"
+        "Catégorie: Rencontre Avec",
+        "Photographie: Guillaume Megevand"
       ],
       "excerpt": "<p style=\"text-align: start; ; white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Rencontre avec Pierre-Henri Jaccaud, fondateur de la galerie Skopia. </p>",
       "location": {
@@ -1097,7 +1125,7 @@
       "starred": false,
       "publishOn": 1754921867065,
       "addedOn": 1754921867065,
-      "updatedOn": 1779573405840,
+      "updatedOn": 1797003841949,
       "imageDimensions": {
         "width": 960,
         "height": 960
@@ -1210,7 +1238,8 @@
         "Membre: Centre de la Photographie Genève",
         "Quartier: Quartier des Bains",
         "Sujet: Danaé Panchaud",
-        "Catégorie: Rencontre Avec"
+        "Catégorie: Rencontre Avec",
+        "Photographie: Anne Morgenstern"
       ],
       "excerpt": "<p class=\"\" style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Rencontre avec Danae Panchaud, directrice du Centre de la Photographie Genève. </p>",
       "location": {
@@ -1229,7 +1258,7 @@
       "starred": false,
       "publishOn": 1754914517849,
       "addedOn": 1754914517849,
-      "updatedOn": 1779407724914,
+      "updatedOn": 1797003849728,
       "imageDimensions": {
         "width": 1440,
         "height": 1920
@@ -1296,7 +1325,9 @@
       "tags": [
         "Sujet: Denis Savary",
         "Artiste: Denis Savary",
-        "Catégorie: L'Objet de"
+        "Catégorie: L'Objet de",
+        "Rédaction: Yann Abrecht",
+        "Photographie: Denis Savary"
       ],
       "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Un.e artiste nous parle d’un objet qui lui est cher, l’accompagne au&nbsp;quotidien, et&nbsp;a&nbsp;bien souvent un&nbsp;lien avec son processus créatif.</p>",
       "location": {
@@ -1314,7 +1345,7 @@
       "starred": false,
       "publishOn": 1754907803883,
       "addedOn": 1754907803883,
-      "updatedOn": 1779400640428,
+      "updatedOn": 1797003856919,
       "imageDimensions": {
         "width": 1440,
         "height": 1920
@@ -1339,7 +1370,8 @@
         "Membre: Galerie Latham",
         "Catégorie: L’Œuvre de",
         "Quartier: Quartier des banques",
-        "Quartier: Autre"
+        "Quartier: Autre",
+        "Rédaction: Pol Le Vaillant"
       ],
       "excerpt": "<p class=\"\" style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Une oeuvre ou un artiste qui a marqué la carrière d’un marchand. Lionel Latham évoque sa&nbsp;rencontre décisive avec Edouard Chapallaz (1921-2016), l’une des personnalités majeures de&nbsp;la céramique suisse de&nbsp;la&nbsp;seconde moitié du&nbsp;20e&nbsp;siècle.</p>",
       "location": {
@@ -1358,7 +1390,7 @@
       "starred": false,
       "publishOn": 1754660029817,
       "addedOn": 1754660029817,
-      "updatedOn": 1786401639050,
+      "updatedOn": 1797003867969,
       "imageDimensions": {
         "width": 1440,
         "height": 1920
@@ -1382,7 +1414,9 @@
         "Sujet: Anne Minazio",
         "Membre: Kissed Then Burned",
         "Quartier: Grottes Saint-Gervais",
-        "Catégorie: La Bibliothèque"
+        "Catégorie: La Bibliothèque",
+        "Rédaction: Yann Abrecht",
+        "Photographie: Yann Abrecht"
       ],
       "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">En&nbsp;2013, Anne Minazio transforme son ancien atelier en&nbsp;y&nbsp;ouvrant l’espace HIT : l’un des&nbsp;Artist-run spaces les plus stimulants et&nbsp;dynamiques que&nbsp;la&nbsp;ville ait&nbsp;connu ces dernières&nbsp;années. En&nbsp;janvier 2025, le&nbsp;lieu change d’orientation pour devenir une galerie sous le&nbsp;nom de&nbsp;Kissed then Burned</p>",
       "location": {
@@ -1400,7 +1434,7 @@
       "starred": false,
       "publishOn": 1754645615969,
       "addedOn": 1754645615969,
-      "updatedOn": 1779484134404,
+      "updatedOn": 1797003876067,
       "imageDimensions": {
         "width": 1365,
         "height": 1706
@@ -1425,7 +1459,9 @@
         "Catégorie: Tour by",
         "Membre: Dimanche",
         "Membre: MAMCO",
-        "Membre: Galerie Mezzanin"
+        "Membre: Galerie Mezzanin",
+        "Rédaction: Yann Abrecht",
+        "Photographie: Alexia Maggioni"
       ],
       "excerpt": "",
       "location": {
@@ -1443,7 +1479,7 @@
       "starred": false,
       "publishOn": 1754485785054,
       "addedOn": 1754485785054,
-      "updatedOn": 1796905304268,
+      "updatedOn": 1797003883664,
       "imageDimensions": {
         "width": 1280,
         "height": 1920
@@ -1466,7 +1502,10 @@
       "tags": [
         "Quartier: Quartier des Bains",
         "Sujet: Markus Amm",
-        "Catégorie: Studio Visit"
+        "Catégorie: Studio Visit",
+        "Rédaction: Yann Abrecht",
+        "Rédaction: Pol Le Vaillant",
+        "Photographie: Alexia Maggioni"
       ],
       "excerpt": "",
       "location": {
@@ -1484,7 +1523,7 @@
       "starred": true,
       "publishOn": 1754400899108,
       "addedOn": 1754400899108,
-      "updatedOn": 1796905304247,
+      "updatedOn": 1797003892343,
       "imageDimensions": {
         "width": 1280,
         "height": 1920
@@ -1508,7 +1547,9 @@
         "Quartier: Quartier des Bains",
         "Sujet: Balthazar Lovay",
         "Membre: Lovay Fine Arts",
-        "Catégorie: Entretien"
+        "Catégorie: Entretien",
+        "Rédaction: Emmanuel Grandjean",
+        "Photographie: Alexia Maggioni"
       ],
       "excerpt": "<p class=\"\" style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Balthazar Lovay fonde la galerie Lovay Fine Arts à Genève en 2022. Il nous raconte ici son parcours et comment il a vu la scène genevoise et le Quartier des Bains évoluer.</p>",
       "location": {
@@ -1527,7 +1568,7 @@
       "starred": true,
       "publishOn": 1754031600616,
       "addedOn": 1754031600616,
-      "updatedOn": 1796905304223,
+      "updatedOn": 1797003899911,
       "imageDimensions": {
         "width": 1800,
         "height": 2700
