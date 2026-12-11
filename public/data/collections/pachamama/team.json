@@ -5,8 +5,8 @@
   "id": "team",
   "path": "/equipe",
   "sourceUrl": "https://pachamama.care/equipe?format=json",
-  "updatedAt": "2026-12-10T15:27:26.230Z",
-  "sourceHash": "c0a9109974c2e9474b6bc02591e22892c97299e21ff597ceebcba345513b98e7",
+  "updatedAt": "2026-12-11T14:57:28.257Z",
+  "sourceHash": "9d0e16fc45e937a2eca49be9cb04f24a7854caa4db04fd028804094cad2e36bc",
   "count": 9,
   "pages": 1,
   "items": [
@@ -30,7 +30,7 @@
         "Titre de fonction: Coiffeur·euse",
         "Titre de fonction: Coloriste végétal"
       ],
-      "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Coiffeuse, coloriste végétal</p>",
+      "excerpt": "",
       "location": {
         "mapZoom": 12,
         "mapLat": 40.7207559,
@@ -46,7 +46,7 @@
       "starred": false,
       "publishOn": 1796910880143,
       "addedOn": 1796910880143,
-      "updatedOn": 1796916431509,
+      "updatedOn": 1797000827011,
       "imageDimensions": {
         "width": 1035,
         "height": 1381
@@ -71,7 +71,7 @@
         "Titre de fonction: Coiffeur·euse",
         "Titre de fonction: Coloriste végétal"
       ],
-      "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Coiffeuse, coloriste végétal</p>",
+      "excerpt": "",
       "location": {
         "mapZoom": 12,
         "mapLat": 40.7207559,
@@ -87,7 +87,7 @@
       "starred": false,
       "publishOn": 1796910825503,
       "addedOn": 1796910825503,
-      "updatedOn": 1796916367415,
+      "updatedOn": 1797000833155,
       "imageDimensions": {
         "width": 1440,
         "height": 1920
@@ -112,7 +112,7 @@
         "Titre de fonction: Coiffeur·euse",
         "Titre de fonction: Coloriste végétal"
       ],
-      "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Coiffeuse, coloriste végétal</p>",
+      "excerpt": "",
       "location": {
         "mapZoom": 12,
         "mapLat": 40.7207559,
@@ -128,7 +128,7 @@
       "starred": false,
       "publishOn": 1796910773562,
       "addedOn": 1796910773562,
-      "updatedOn": 1796916052985,
+      "updatedOn": 1797000838530,
       "imageDimensions": {
         "width": 1200,
         "height": 1600
@@ -153,7 +153,7 @@
         "Titre de fonction: Coiffeur·euse",
         "Titre de fonction: Coloriste végétal"
       ],
-      "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Coiffeuse, coloriste végétal</p>",
+      "excerpt": "",
       "location": {
         "mapZoom": 12,
         "mapLat": 40.7207559,
@@ -169,7 +169,7 @@
       "starred": false,
       "publishOn": 1796910718518,
       "addedOn": 1796910718518,
-      "updatedOn": 1796916339638,
+      "updatedOn": 1797000844144,
       "imageDimensions": {
         "width": 1200,
         "height": 1600
@@ -194,7 +194,7 @@
         "Titre de fonction: Esthéticienne",
         "Titre de fonction: Styliste ongulaire"
       ],
-      "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Esthéticienne, Styliste ongulaire</p>",
+      "excerpt": "",
       "location": {
         "mapZoom": 12,
         "mapLat": 40.7207559,
@@ -210,7 +210,7 @@
       "starred": false,
       "publishOn": 1796910656855,
       "addedOn": 1796910656855,
-      "updatedOn": 1796916323297,
+      "updatedOn": 1797000851492,
       "imageDimensions": {
         "width": 1440,
         "height": 1920
@@ -235,7 +235,7 @@
         "Titre de fonction: Coiffeur·euse",
         "Titre de fonction: Coloriste végétal"
       ],
-      "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Coiffeur, coloriste végétal</p>",
+      "excerpt": "",
       "location": {
         "mapZoom": 12,
         "mapLat": 40.7207559,
@@ -251,7 +251,7 @@
       "starred": false,
       "publishOn": 1796910594423,
       "addedOn": 1796910594423,
-      "updatedOn": 1796916270444,
+      "updatedOn": 1797000863561,
       "imageDimensions": {
         "width": 1200,
         "height": 1600
@@ -276,7 +276,7 @@
         "Titre de fonction: Coiffeur·euse",
         "Titre de fonction: Coloriste végétal"
       ],
-      "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Coiffeuse, coloriste végétal</p>",
+      "excerpt": "",
       "location": {
         "mapZoom": 12,
         "mapLat": 40.7207559,
@@ -292,7 +292,7 @@
       "starred": false,
       "publishOn": 1796910505909,
       "addedOn": 1796910505909,
-      "updatedOn": 1796916245147,
+      "updatedOn": 1797000870383,
       "imageDimensions": {
         "width": 1200,
         "height": 1600
@@ -300,7 +300,7 @@
     },
     {
       "id": "6b1aad57ebd0c76e2aaa1d97",
-      "title": "Anaïs Rose (manager)",
+      "title": "Anaïs Rose",
       "fullUrl": "/equipe/anais-rose",
       "sourceUrl": "https://salonkee.ch/salon/pachamama-eaux-vives/widget/service",
       "urlId": "anais-rose",
@@ -318,7 +318,7 @@
         "Titre de fonction: Coloriste végétal",
         "Rôle: Manager"
       ],
-      "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Coiffeuse, coloriste végétal</p>",
+      "excerpt": "",
       "location": {
         "mapZoom": 12,
         "mapLat": 40.7207559,
@@ -334,7 +334,7 @@
       "starred": false,
       "publishOn": 1796910422814,
       "addedOn": 1796910422814,
-      "updatedOn": 1796916227043,
+      "updatedOn": 1797000878425,
       "imageDimensions": {
         "width": 1440,
         "height": 1920
@@ -342,7 +342,7 @@
     },
     {
       "id": "6b1aac8189b57711f25fac9f",
-      "title": "Audrey Helf (manager)",
+      "title": "Audrey Helf",
       "fullUrl": "/equipe/audrey-helf",
       "sourceUrl": "https://salonkee.ch/salon/pachamama-jonction/widget/service",
       "urlId": "audrey-helf",
@@ -360,7 +360,7 @@
         "Titre de fonction: Coloriste végétal",
         "Rôle: Manager"
       ],
-      "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Coiffeuse, coloriste végétal</p>",
+      "excerpt": "",
       "location": {
         "mapZoom": 12,
         "mapLat": 40.7207559,
@@ -376,7 +376,7 @@
       "starred": false,
       "publishOn": 1796910208514,
       "addedOn": 1796910208514,
-      "updatedOn": 1796916192836,
+      "updatedOn": 1797000885183,
       "imageDimensions": {
         "width": 1440,
         "height": 1920
