@@ -5,8 +5,8 @@
   "id": "article",
   "path": "/article",
   "sourceUrl": "https://genevaartweek.com/article?format=json",
-  "updatedAt": "2026-12-11T12:27:43.497Z",
-  "sourceHash": "73202368f0b3dcd7777c516089c501c0a08651d48f34c1d4cda2b85259408b9f",
+  "updatedAt": "2026-12-11T14:47:44.046Z",
+  "sourceHash": "796823d657c15c0ac10add66b41b025a15f778131a67981e4d5b56d60f971a52",
   "count": 37,
   "pages": 2,
   "items": [
@@ -296,7 +296,7 @@
       "starred": false,
       "publishOn": 1786371981789,
       "addedOn": 1786371981789,
-      "updatedOn": 1796905304188,
+      "updatedOn": 1796999869009,
       "imageDimensions": {
         "width": 2000,
         "height": 3000
