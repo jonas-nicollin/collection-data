@@ -5,8 +5,8 @@
   "id": "exhibition",
   "path": "/exhibition",
   "sourceUrl": "https://sebastienbertrand.com/exhibition?format=json",
-  "updatedAt": "2026-11-24T12:58:16.249Z",
-  "sourceHash": "48d2ef5ddcb49e79f8bf860bb2c8fb727d593ed6e2c0241106e38cc800d573d5",
+  "updatedAt": "2026-12-11T22:07:43.074Z",
+  "sourceHash": "e1f1d2de5c60f228ae34fe26864ab154e098d20013538c56c04a78d592db61a0",
   "count": 107,
   "pages": 1,
   "items": [
@@ -28,8 +28,8 @@
       "tags": [
         "Opening: 2026-10-07",
         "Year: 2026",
-        "Date: 2026-10-08/2026-11-21",
-        "Exhibition: Solo Show"
+        "Exhibition: Solo Show",
+        "Date : 2026-10-08/2027-01-15"
       ],
       "excerpt": "<p class=\"p2\" style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Opening, Wednesday 07 October 2026</p><p class=\"p2\" style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\"></p>",
       "location": {
@@ -48,7 +48,7 @@
       "starred": true,
       "publishOn": 1790777228100,
       "addedOn": 1790777228100,
-      "updatedOn": 1792674648056,
+      "updatedOn": 1797026430663,
       "imageDimensions": {
         "width": 3543,
         "height": 4724
