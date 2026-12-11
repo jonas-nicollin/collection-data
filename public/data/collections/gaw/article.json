@@ -5,8 +5,8 @@
   "id": "article",
   "path": "/article",
   "sourceUrl": "https://genevaartweek.com/article?format=json",
-  "updatedAt": "2026-12-11T14:47:44.046Z",
-  "sourceHash": "796823d657c15c0ac10add66b41b025a15f778131a67981e4d5b56d60f971a52",
+  "updatedAt": "2026-12-11T15:37:55.362Z",
+  "sourceHash": "fbad8fe0d4a282e6f1a798b9e32edbc8c16f54600964f20ee135aabe11d76d55",
   "count": 37,
   "pages": 2,
   "items": [
@@ -28,7 +28,8 @@
         "Membre: FMAC – Fonds d’art contemporain de la Ville de Genève",
         "Sujet: Sculpture",
         "Sujet: Genève",
-        "Catégorie: Art Public"
+        "Catégorie: Art Public",
+        "Photographie: Alexia Maggioni"
       ],
       "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Art Public,  une séléction d’oeuvres à travers l’espace public genevois. </p>",
       "location": {
@@ -46,7 +47,7 @@
       "starred": true,
       "publishOn": 1786570399120,
       "addedOn": 1786570399120,
-      "updatedOn": 1796905304321,
+      "updatedOn": 1797003320968,
       "imageDimensions": {
         "width": 1500,
         "height": 2262
@@ -114,7 +115,9 @@
         "Artiste: Théa Giglio",
         "Sujet: Clara Chavan",
         "Sujet: Camille Zaerpour",
-        "Membre: Forde"
+        "Membre: Forde",
+        "Rédaction: Clara Chavan",
+        "Rédaction: Camille Zaerpour"
       ],
       "excerpt": "",
       "location": {
@@ -132,7 +135,7 @@
       "starred": false,
       "publishOn": 1786403334110,
       "addedOn": 1786403334110,
-      "updatedOn": 1788816526101,
+      "updatedOn": 1797003411760,
       "imageDimensions": {
         "width": 3242,
         "height": 2316
@@ -154,7 +157,8 @@
       ],
       "tags": [
         "Catégorie: L’Œuvre de",
-        "Sujet: Anne Lamunière"
+        "Sujet: Anne Lamunière",
+        "Rédaction: Pol Le Vaillant"
       ],
       "excerpt": "<p class=\"\" style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Une oeuvre ou un artiste qui a marqué la carrière d’un marchand. Anne Lamunière est une spécialiste du marché de l’art basée à&nbsp;Genève, avec une longue expérience dans l’art d’après-guerre et contemporain. En&nbsp;2020, elle a&nbsp;fondé Rat Art, une société de conseil qui accompagne collectionneurs, fondations et musées.</p>",
       "location": {
@@ -173,7 +177,7 @@
       "starred": false,
       "publishOn": 1786401666309,
       "addedOn": 1786401666309,
-      "updatedOn": 1796905304377,
+      "updatedOn": 1797003458176,
       "imageDimensions": {
         "width": 1670,
         "height": 2346
