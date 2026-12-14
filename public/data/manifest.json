@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "type": "collection-data-manifest",
-  "updatedAt": "2026-12-14T10:27:39.602Z",
+  "updatedAt": "2026-12-14T10:37:44.914Z",
   "files": {
     "anouck-mutsaerts/work-index.json": {
       "sourceHash": "58a798c3c4755fd15fc94d14a332a7a6aaa5c83cd089ea3a9b1281b67a7f0c45",
@@ -16,8 +16,8 @@
       "pages": 3
     },
     "gaw/article.json": {
-      "sourceHash": "ad984c330ca35b364a712438d3fd2af0eaac88f0f1a232cf1b942429dfde7aa6",
-      "updatedAt": "2026-12-14T10:27:39.602Z",
+      "sourceHash": "3c63edc147593357fa54e9aeae30ce6cfe6b62984b90217aa2fc750a565a95f3",
+      "updatedAt": "2026-12-14T10:37:44.914Z",
       "count": 37,
       "pages": 2
     },
