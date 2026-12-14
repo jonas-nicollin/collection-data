@@ -5,8 +5,8 @@
   "id": "article",
   "path": "/article",
   "sourceUrl": "https://genevaartweek.com/article?format=json",
-  "updatedAt": "2026-12-11T15:47:37.758Z",
-  "sourceHash": "3feb0cf66547def190b98e8288c70fb49e47d1742477e91a391fed65f91eae86",
+  "updatedAt": "2026-12-14T10:27:39.602Z",
+  "sourceHash": "ad984c330ca35b364a712438d3fd2af0eaac88f0f1a232cf1b942429dfde7aa6",
   "count": 37,
   "pages": 2,
   "items": [
@@ -47,7 +47,7 @@
       "starred": true,
       "publishOn": 1786570399120,
       "addedOn": 1786570399120,
-      "updatedOn": 1797003320968,
+      "updatedOn": 1797243768566,
       "imageDimensions": {
         "width": 1500,
         "height": 2262
@@ -90,7 +90,7 @@
       "starred": false,
       "publishOn": 1786487956444,
       "addedOn": 1786487956444,
-      "updatedOn": 1796991756960,
+      "updatedOn": 1797243721258,
       "imageDimensions": {
         "width": 1800,
         "height": 2662
@@ -135,7 +135,7 @@
       "starred": false,
       "publishOn": 1786403334110,
       "addedOn": 1786403334110,
-      "updatedOn": 1797003411760,
+      "updatedOn": 1797243822252,
       "imageDimensions": {
         "width": 3242,
         "height": 2316
@@ -177,7 +177,7 @@
       "starred": false,
       "publishOn": 1786401666309,
       "addedOn": 1786401666309,
-      "updatedOn": 1797003458176,
+      "updatedOn": 1797243653221,
       "imageDimensions": {
         "width": 1670,
         "height": 2346
@@ -221,7 +221,7 @@
       "starred": false,
       "publishOn": 1786399228551,
       "addedOn": 1786399228551,
-      "updatedOn": 1797003474255,
+      "updatedOn": 1797243784784,
       "imageDimensions": {
         "width": 1875,
         "height": 2500
@@ -306,7 +306,7 @@
       "starred": false,
       "publishOn": 1786371981789,
       "addedOn": 1786371981789,
-      "updatedOn": 1797003489842,
+      "updatedOn": 1797243963583,
       "imageDimensions": {
         "width": 2000,
         "height": 3000
@@ -349,7 +349,7 @@
       "starred": false,
       "publishOn": 1786370766249,
       "addedOn": 1786370766249,
-      "updatedOn": 1797003542075,
+      "updatedOn": 1797243721747,
       "imageDimensions": {
         "width": 1487,
         "height": 2000
@@ -434,7 +434,7 @@
       "starred": false,
       "publishOn": 1779573792365,
       "addedOn": 1779573792365,
-      "updatedOn": 1797003550434,
+      "updatedOn": 1797243965128,
       "imageDimensions": {
         "width": 2572,
         "height": 2000
@@ -476,7 +476,7 @@
       "starred": false,
       "publishOn": 1779569921880,
       "addedOn": 1779569921880,
-      "updatedOn": 1797003558166,
+      "updatedOn": 1797244054260,
       "imageDimensions": {
         "width": 1280,
         "height": 1920
@@ -521,7 +521,7 @@
       "starred": false,
       "publishOn": 1779567310283,
       "addedOn": 1779567310283,
-      "updatedOn": 1797003760324,
+      "updatedOn": 1797244053974,
       "imageDimensions": {
         "width": 2063,
         "height": 2000
