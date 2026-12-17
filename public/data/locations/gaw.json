@@ -3,8 +3,8 @@
   "type": "locations",
   "site": "gaw",
   "id": "gaw-locations",
-  "updatedAt": "2026-11-17T16:07:24.884Z",
-  "sourceHash": "851606b7122bbe49aa07f48c338883e4ede08522015217450907629282eb414f",
+  "updatedAt": "2026-12-17T19:14:26.061Z",
+  "sourceHash": "c30b822e9b215013fd6067e37313f196c4c5b3c6e45d9fa4c998e6eedf14aff2",
   "count": 93,
   "items": [
     {
@@ -65,7 +65,7 @@
       "longitude": "6.1586818",
       "phone": "+41 22 700 13 60",
       "email": "veronicasaxer@arcadiameubles.ch",
-      "website": "https://arcadiameubles.ch/art-et-design/design/expo-eileen-gray",
+      "website": "https://arcadiameubles.ch/",
       "instagram": "https://www.instagram.com/arcadiameubles/",
       "facebook": "https://www.facebook.com/Arcadiameubles/?locale=fr_FR",
       "x": "",
