@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "type": "squarespace-collection",
+  "site": "gaw",
+  "id": "parcours-2027",
+  "path": "/parcours-2027",
+  "sourceUrl": "https://genevaartweek.com/parcours-2027?format=json",
+  "updatedAt": "2026-12-18T11:39:55.353Z",
+  "sourceHash": "3f28e1a4d264041977932854c775bbe8d27509ad118176e36019aef7f233d2e6",
+  "count": 3,
+  "pages": 1,
+  "items": [
+    {
+      "id": "6ae8a0e6acb3255f459fb858",
+      "title": "Pipilotti Rist",
+      "fullUrl": "/parcours-2027/pipilotti-rist",
+      "urlId": "pipilotti-rist",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1795695405696-FCL5GTO1F2YWVLL6GNH3/Freunde-von-Freunden-Joanna-Laajisto_0624-2000x1333.webp",
+      "mediaFocalPoint": {
+        "x": 0.5475718533201189,
+        "y": 0.3988280705017905,
+        "source": 3
+      },
+      "categories": [
+        "Parcours"
+      ],
+      "tags": [
+        "Fonction: Artiste",
+        "Nom de famille: Rist",
+        "Parcours: Pipilotti Rist"
+      ],
+      "excerpt": "",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1793630437860,
+      "addedOn": 1793630437860,
+      "updatedOn": 1795782484375,
+      "imageDimensions": {
+        "width": 2000,
+        "height": 1333
+      }
+    },
+    {
+      "id": "6ae8928c4fe7ba63402ea879",
+      "title": "Mighela Shama",
+      "fullUrl": "/parcours-2027/mighela-shama",
+      "urlId": "mighela-shama",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1795527474042-PS9U7U7GPLRI0V4DTPF6/Freunde-von-Freunden-ShannonKone-SamChermayeff-AuswahlKlein-59-1-1200x1800.jpg",
+      "mediaFocalPoint": {
+        "x": 0.49107142857142855,
+        "y": 0.375,
+        "source": 3
+      },
+      "categories": [
+        "Parcours"
+      ],
+      "tags": [
+        "Fonction: Fondatrice de SOMA",
+        "Nom de famille: Shama",
+        "Parcours: Mighela Shama"
+      ],
+      "excerpt": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Peinture, textile et installation se répondent dans trois expositions. Une visite d’atelier et une conversation sur les scènes genevoises prolongent la découverte au contact des artistes et des lieux.</p>",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1793626764415,
+      "addedOn": 1793626764415,
+      "updatedOn": 1795782500720,
+      "imageDimensions": {
+        "width": 1200,
+        "height": 1800
+      }
+    },
+    {
+      "id": "6ae4eba75d5f4f27d279f1b4",
+      "title": "Lionel Bovier",
+      "fullUrl": "/parcours-2027/lionel-bovier",
+      "urlId": "lionel-bovier",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1795695367349-U5NAVYLUX11Y7LAWG9ZJ/Freunde-von-Freunden_Shannon-Kone-Gustav-Dusing-Aufmacher1-1200x1800.jpg",
+      "mediaFocalPoint": {
+        "x": 0.6696428571428571,
+        "y": 0.42261904761904767,
+        "source": 3
+      },
+      "categories": [
+        "Parcours"
+      ],
+      "tags": [
+        "Fonction: Historien de l’art et commissaire d’exposition",
+        "Nom de famille: Bovier",
+        "Parcours: Lionel Bovier"
+      ],
+      "excerpt": "<h3 style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">D’un langage à l’autre</h3><p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Des signes de Rammellzee aux assemblages d’Aldo Locatelli, de la céramique de Claire Mayet à une rencontre avec Olaf Holzapfel et une performance sonore : cinq étapes entre les langages artistiques.</p>",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1793387455366,
+      "addedOn": 1793387455366,
+      "updatedOn": 1795782509979,
+      "imageDimensions": {
+        "width": 1200,
+        "height": 1800
+      }
+    }
+  ]
+}
