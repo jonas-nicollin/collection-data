@@ -5,165 +5,1671 @@
   "id": "art-geneve-2027",
   "path": "/art-genve-2027",
   "sourceUrl": "https://genevaartweek.com/art-genve-2027?format=json",
-  "updatedAt": "2026-12-18T12:58:11.717Z",
-  "sourceHash": "2094a2ea17271fd97d58ac2e790fadbca86289d9e3184e443e948edff4fab65b",
-  "count": 4,
-  "pages": 1,
+  "updatedAt": "2026-12-18T15:28:26.376Z",
+  "sourceHash": "d1ed480a7a2c95dce54b695289481314c9e059e6562887aaa853766b6af2904f",
+  "count": 27,
+  "pages": 2,
   "items": [
     {
-      "id": "6b23f52ba616ae37bc94faac",
-      "title": "Redéfinir la réussite",
-      "fullUrl": "/art-genve-2027/Blog Post Title One-3zaa9-zlxng-84atn",
-      "urlId": "Blog Post Title One-3zaa9-zlxng-84atn",
-      "assetUrl": "https://images.squarespace-cdn.com/content/v1/63187f342b1f891348394c33/1768301762184-997MVLCR78G0LPJX4R4A/imgg-demo-Mp7JMOJ2.png",
+      "id": "6b2533a84d2b230d8a4986dd",
+      "title": "Sous la surface · Exemple fictif",
+      "fullUrl": "/art-genve-2027/sous-la-surface-exemple-fictif",
+      "urlId": "sous-la-surface-exemple-fictif",
+      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b2533a84d2b230d8a4986dd/1797607453792/",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
         "source": 3
       },
-      "excerpt": "<p class=\"\" style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Tout commence ici</p>",
+      "categories": [],
+      "tags": [
+        "Member: Le Salon Vert",
+        "Date: 2027-01-21/2027-03-06",
+        "Artiste: Noé Delarive",
+        "Statut: Exemple fictif"
+      ],
+      "excerpt": "",
       "location": {
         "mapZoom": 12,
         "mapLat": 40.7207559,
-        "mapLng": -74.00076130000002,
+        "mapLng": -74.0007613,
         "markerLat": 40.7207559,
-        "markerLng": -74.00076130000002,
+        "markerLng": -74.0007613,
         "addressTitle": "",
         "addressLine1": "",
         "addressLine2": "",
         "addressCountry": ""
       },
-      "displayIndex": 0,
       "workflowState": 1,
       "starred": false,
-      "publishOn": 1559056390536,
-      "addedOn": 1559056390536,
-      "updatedOn": 1773192901096,
-      "imageDimensions": {
-        "width": 2560,
-        "height": 1792
-      },
-      "venueMatch": {
-        "status": "unresolved",
-        "matchedBy": "",
-        "values": []
+      "publishOn": 1797600167905,
+      "addedOn": 1797600167905,
+      "updatedOn": 1797607453792,
+      "venue": {
+        "key": "le-salon-vert",
+        "title": "Le Salon Vert",
+        "matchedBy": "Member",
+        "location": {
+          "addressTitle": "Le Salon Vert",
+          "addressLine1": "Rue Ancienne 15",
+          "addressLine2": "1227 Carouge",
+          "addressCountry": "Suisse",
+          "mapLat": 46.18253379999999,
+          "mapLng": 6.1413501,
+          "placeId": "ChIJr73JpN56jEcRCRxjzQ-DnQg"
+        },
+        "openingHours": {
+          "weekly": {
+            "lundi": "",
+            "mardi": "",
+            "mercredi": "",
+            "jeudi": "",
+            "vendredi": "",
+            "samedi": "14h–17h et sur rendez-vous",
+            "dimanche": ""
+          },
+          "dates": {}
+        }
       }
     },
     {
-      "id": "6b23f52ba616ae37bc94fab2",
-      "title": "De petits pas pour de grands changements ",
-      "fullUrl": "/art-genve-2027/blog-post-title-two-t5my5-k4xmd-nnflw",
-      "urlId": "blog-post-title-two-t5my5-k4xmd-nnflw",
-      "assetUrl": "https://images.squarespace-cdn.com/content/v1/63187f342b1f891348394c33/1768301762255-8IQNK51G58TQ6BXCTVE6/imgg-demo-MdIkhwVg.png",
+      "id": "6b2533a27f02cd7d1fd05bd3",
+      "title": "Lignes de fuite · Exemple fictif",
+      "fullUrl": "/art-genve-2027/lignes-de-fuite-exemple-fictif",
+      "urlId": "lignes-de-fuite-exemple-fictif",
+      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b2533a27f02cd7d1fd05bd3/1797607453859/",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
         "source": 3
       },
-      "excerpt": "<p class=\"\" style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Tout commence ici</p>",
+      "categories": [],
+      "tags": [
+        "Member: Analix Forever",
+        "Date: 2027-01-14/2027-02-20",
+        "Artiste: Iris Montval",
+        "Statut: Exemple fictif"
+      ],
+      "excerpt": "",
       "location": {
         "mapZoom": 12,
         "mapLat": 40.7207559,
-        "mapLng": -74.00076130000002,
+        "mapLng": -74.0007613,
         "markerLat": 40.7207559,
-        "markerLng": -74.00076130000002,
+        "markerLng": -74.0007613,
         "addressTitle": "",
         "addressLine1": "",
         "addressLine2": "",
         "addressCountry": ""
       },
-      "displayIndex": 1,
       "workflowState": 1,
       "starred": false,
-      "publishOn": 1559056375011,
-      "addedOn": 1559056375011,
-      "updatedOn": 1773192901123,
-      "imageDimensions": {
-        "width": 2560,
-        "height": 1792
-      },
-      "venueMatch": {
-        "status": "unresolved",
-        "matchedBy": "",
-        "values": []
+      "publishOn": 1797600162463,
+      "addedOn": 1797600162463,
+      "updatedOn": 1797607453859,
+      "venue": {
+        "key": "analix-forever",
+        "title": "Analix Forever",
+        "matchedBy": "Member",
+        "location": {
+          "addressTitle": "Analix Forever",
+          "addressLine1": "Rue du Gothard 10",
+          "addressLine2": "1225 Chêne-Bourg",
+          "addressCountry": "Suisse",
+          "mapLat": 46.1948072,
+          "mapLng": 6.1918804,
+          "placeId": "ChIJl67azhdxjEcRTJg9rFYqHaQ"
+        },
+        "openingHours": {
+          "weekly": {
+            "lundi": "Fermé",
+            "mardi": "14h–19h",
+            "mercredi": "14h–19h",
+            "jeudi": "14h–19h",
+            "vendredi": "14h–19h",
+            "samedi": "Fermé",
+            "dimanche": "Fermé"
+          },
+          "dates": {}
+        }
       }
     },
     {
-      "id": "6b23f52ba616ae37bc94fab0",
-      "title": "Passer de l’intention à l’action",
-      "fullUrl": "/art-genve-2027/blog-post-title-three-y3peb-4lwnz-lmw6k",
-      "urlId": "blog-post-title-three-y3peb-4lwnz-lmw6k",
-      "assetUrl": "https://images.squarespace-cdn.com/content/v1/63187f342b1f891348394c33/1768301762237-KDRAGLFC3PHMHZ3A3PN5/imgg-demo-lL9FvXrw.png",
+      "id": "6b25339d4d2b230d8a498611",
+      "title": "Masques à démasquer",
+      "fullUrl": "/art-genve-2027/masques-a-demasquer",
+      "urlId": "masques-a-demasquer",
+      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b25339d4d2b230d8a498611/1797607425773/",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
         "source": 3
       },
-      "excerpt": "<p class=\"\" style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Tout commence ici</p>",
+      "categories": [],
+      "tags": [
+        "Member: Musée Barbier-Mueller",
+        "Date: 2026-10-27/2027-02-28",
+        "Artiste: Romuald Hazoumè",
+        "Artiste: Jean Tinguely"
+      ],
+      "excerpt": "",
       "location": {
         "mapZoom": 12,
         "mapLat": 40.7207559,
-        "mapLng": -74.00076130000002,
+        "mapLng": -74.0007613,
         "markerLat": 40.7207559,
-        "markerLng": -74.00076130000002,
+        "markerLng": -74.0007613,
         "addressTitle": "",
         "addressLine1": "",
         "addressLine2": "",
         "addressCountry": ""
       },
-      "displayIndex": 2,
       "workflowState": 1,
       "starred": false,
-      "publishOn": 1559056329706,
-      "addedOn": 1559056329706,
-      "updatedOn": 1773192901115,
-      "imageDimensions": {
-        "width": 2560,
-        "height": 1792
-      },
-      "venueMatch": {
-        "status": "unresolved",
-        "matchedBy": "",
-        "values": []
+      "publishOn": 1797600157276,
+      "addedOn": 1797600157276,
+      "updatedOn": 1797607425773,
+      "venue": {
+        "key": "musee-barbier-mueller",
+        "title": "Musée Barbier-Mueller",
+        "matchedBy": "Member",
+        "location": {
+          "addressTitle": "Musée Barbier-Mueller",
+          "addressLine1": "Rue Jean-Calvin 10",
+          "addressLine2": "1204 Genève",
+          "addressCountry": "Suisse",
+          "mapLat": 46.2020534,
+          "mapLng": 6.1465231,
+          "placeId": "ChIJy-xuASxljEcRYQoGOZqz-RY"
+        },
+        "openingHours": {
+          "weekly": {
+            "lundi": "11h–17h",
+            "mardi": "11h–17h",
+            "mercredi": "11h–17h",
+            "jeudi": "11h–17h",
+            "vendredi": "11h–17h",
+            "samedi": "11h–17h",
+            "dimanche": "11h–17h"
+          },
+          "dates": {}
+        }
       }
     },
     {
-      "id": "6b23f52ba616ae37bc94faae",
-      "title": "Faire de la place pour l’épanouissement",
-      "fullUrl": "/art-genve-2027/blog-post-title-four-lr658-tcthp-a2ps5",
-      "urlId": "blog-post-title-four-lr658-tcthp-a2ps5",
-      "assetUrl": "https://images.squarespace-cdn.com/content/v1/63187f342b1f891348394c33/1768301762201-40OIR4ES1X8BDJAZI3KY/imgg-demo-JBF3SmQJ.png",
+      "id": "6b2533986f63f152fe3018a7",
+      "title": "Artistes de l’École genevoise",
+      "fullUrl": "/art-genve-2027/artistes-de-lcole-genevoise",
+      "urlId": "artistes-de-lcole-genevoise",
+      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b2533986f63f152fe3018a7/1797607425757/",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
         "source": 3
       },
-      "excerpt": "<p class=\"\" style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Tout commence ici</p>",
+      "categories": [],
+      "tags": [
+        "Member: Collection du Crest",
+        "Artiste: Ferdinand Hodler",
+        "Artiste: François Bocion",
+        "Artiste: John Torcapel",
+        "Artiste: Alexandre Perrier",
+        "Artiste: Felix Vallotton",
+        "Artiste: Alexandre Cingria",
+        "Artiste: Jean Roll",
+        "Date: 2026-06-27/2027-06-30"
+      ],
+      "excerpt": "",
       "location": {
         "mapZoom": 12,
         "mapLat": 40.7207559,
-        "mapLng": -74.00076130000002,
+        "mapLng": -74.0007613,
         "markerLat": 40.7207559,
-        "markerLng": -74.00076130000002,
+        "markerLng": -74.0007613,
         "addressTitle": "",
         "addressLine1": "",
         "addressLine2": "",
         "addressCountry": ""
       },
-      "displayIndex": 3,
       "workflowState": 1,
       "starred": false,
-      "publishOn": 1559056309962,
-      "addedOn": 1559056309962,
-      "updatedOn": 1773192901107,
-      "imageDimensions": {
-        "width": 2560,
-        "height": 1792
+      "publishOn": 1797600151915,
+      "addedOn": 1797600151915,
+      "updatedOn": 1797607425757,
+      "venue": {
+        "key": "collection-du-crest",
+        "title": "Collection du Crest",
+        "matchedBy": "Member",
+        "location": {
+          "addressTitle": "Collection du Crest",
+          "addressLine1": "Route du Château-du-Crest 40",
+          "addressLine2": "1254 Jussy",
+          "addressCountry": "Suisse",
+          "mapLat": 46.2369152,
+          "mapLng": 6.2561596,
+          "placeId": "ChIJ-9evKXNvjEcRISxKsa-kRJI"
+        },
+        "openingHours": {
+          "weekly": {
+            "lundi": "Fermé",
+            "mardi": "Fermé",
+            "mercredi": "10h–17h",
+            "jeudi": "Fermé",
+            "vendredi": "Fermé",
+            "samedi": "10h–17h",
+            "dimanche": "Fermé"
+          },
+          "dates": {}
+        }
+      }
+    },
+    {
+      "id": "6b253393043a2d6465d0b425",
+      "title": "Xippas",
+      "fullUrl": "/art-genve-2027/xippas",
+      "urlId": "xippas",
+      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b253393043a2d6465d0b425/1797607181203/",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
       },
-      "venueMatch": {
-        "status": "unresolved",
-        "matchedBy": "",
-        "values": []
+      "categories": [],
+      "tags": [
+        "Member: Xippas",
+        "Date: 2027-01-28/2027-01-31",
+        "Booth: C37"
+      ],
+      "excerpt": "",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1797600146855,
+      "addedOn": 1797600146855,
+      "updatedOn": 1797607181203,
+      "venue": {
+        "key": "xippas",
+        "title": "Xippas",
+        "matchedBy": "Member",
+        "location": {
+          "addressTitle": "Xippas",
+          "addressLine1": "Rue des Sablons 6",
+          "addressLine2": "1205 Genève",
+          "addressCountry": "Suisse",
+          "mapLat": 46.2009528,
+          "mapLng": 6.137029,
+          "placeId": "ChIJPTrvUtRkjEcRC7wq5qUF5kQ"
+        },
+        "openingHours": {
+          "weekly": {
+            "lundi": "Fermé",
+            "mardi": "Fermé",
+            "mercredi": "10h–13h, 14h–21h",
+            "jeudi": "10h–13h, 14h–21h",
+            "vendredi": "10h–13h, 14h–18h30",
+            "samedi": "11h–17h",
+            "dimanche": "11h–17h"
+          },
+          "dates": {}
+        }
+      }
+    },
+    {
+      "id": "6b253359ae5a617c417b67d6",
+      "title": "Wilde",
+      "fullUrl": "/art-genve-2027/wilde",
+      "urlId": "wilde",
+      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b253359ae5a617c417b67d6/1797607227865/",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [],
+      "tags": [
+        "Member: Wilde",
+        "Date: 2027-01-28/2027-01-31",
+        "Booth: C36",
+        "Booth: C36S"
+      ],
+      "excerpt": "",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1797600089445,
+      "addedOn": 1797600089445,
+      "updatedOn": 1797607227865,
+      "venue": {
+        "key": "wilde",
+        "title": "Wilde",
+        "matchedBy": "Member",
+        "location": {
+          "addressTitle": "Wilde",
+          "addressLine1": "Boulevard Georges-Favon 19",
+          "addressLine2": "1204 Genève",
+          "addressCountry": "Suisse",
+          "mapLat": 46.2016042,
+          "mapLng": 6.140503799999999,
+          "placeId": "ChIJH4t0yyN7jEcRnjGlZdlm1AA"
+        },
+        "openingHours": {
+          "weekly": {
+            "lundi": "Fermé",
+            "mardi": "14h–18h",
+            "mercredi": "14h–18h",
+            "jeudi": "14h–18h",
+            "vendredi": "14h–18h",
+            "samedi": "11h–17h",
+            "dimanche": "Fermé"
+          },
+          "dates": {}
+        }
+      }
+    },
+    {
+      "id": "6b253354889c386b101115c4",
+      "title": "Taste Contemporary",
+      "fullUrl": "/art-genve-2027/taste-contemporary",
+      "urlId": "taste-contemporary",
+      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b253354889c386b101115c4/1797607259908/",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [],
+      "tags": [
+        "Member: Taste Contemporary",
+        "Date: 2027-01-28/2027-01-31",
+        "Booth: C50"
+      ],
+      "excerpt": "",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1797600084010,
+      "addedOn": 1797600084010,
+      "updatedOn": 1797607259908,
+      "venue": {
+        "key": "taste-contemporary",
+        "title": "Taste Contemporary",
+        "matchedBy": "Member",
+        "location": {
+          "addressTitle": "Taste Contemporary",
+          "addressLine1": "Rue du Vieux-Billard 7",
+          "addressLine2": "1205 Genève",
+          "addressCountry": "Suisse",
+          "mapLat": 46.200413,
+          "mapLng": 6.138135699999999,
+          "placeId": "ChIJ-ZreMs16jEcRSvA48Mo4uNc"
+        },
+        "openingHours": {
+          "weekly": {
+            "lundi": "Fermé",
+            "mardi": "Sur rendez-vous",
+            "mercredi": "11h–18h30",
+            "jeudi": "11h–18h30",
+            "vendredi": "11h–18h30",
+            "samedi": "12h–17h30",
+            "dimanche": "Sur rendez-vous"
+          },
+          "dates": {}
+        }
+      }
+    },
+    {
+      "id": "6b25334f4d2b230d8a497fe1",
+      "title": "Skopia / P.-H. Jaccaud",
+      "fullUrl": "/art-genve-2027/skopia-p-h-jaccaud",
+      "urlId": "skopia-p-h-jaccaud",
+      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b25334f4d2b230d8a497fe1/1797607260572/",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [],
+      "tags": [
+        "Member: Skopia / P.-H. Jaccaud",
+        "Date: 2027-01-28/2027-01-31",
+        "Booth: A25",
+        "Booth: A25S"
+      ],
+      "excerpt": "",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1797600078846,
+      "addedOn": 1797600078846,
+      "updatedOn": 1797607260572,
+      "venue": {
+        "key": "skopia-p-h-jaccaud",
+        "title": "Skopia / P.-H. Jaccaud",
+        "matchedBy": "Member",
+        "location": {
+          "addressTitle": "Skopia / P.-H. Jaccaud",
+          "addressLine1": "Rue des Vieux-Grenadiers 9",
+          "addressLine2": "1205 Genève",
+          "addressCountry": "Suisse",
+          "mapLat": 46.1984082,
+          "mapLng": 6.1380007,
+          "placeId": "ChIJsZ-iMNVkjEcREyhLXIQOoVc"
+        },
+        "openingHours": {
+          "weekly": {
+            "lundi": "Fermé",
+            "mardi": "11h–18h30",
+            "mercredi": "11h–18h30",
+            "jeudi": "11h–18h30",
+            "vendredi": "11h–18h30",
+            "samedi": "11h–17h",
+            "dimanche": "Fermé"
+          },
+          "dates": {}
+        }
+      }
+    },
+    {
+      "id": "6b253349aab9fb382ea642f6",
+      "title": "Société des Arts de Genève",
+      "fullUrl": "/art-genve-2027/socit-des-arts-de-genve",
+      "urlId": "socit-des-arts-de-genve",
+      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b253349aab9fb382ea642f6/1797607305573/",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [],
+      "tags": [
+        "Member: Société des Arts de Genève",
+        "Date: 2027-01-28/2027-01-31",
+        "Booth: D13"
+      ],
+      "excerpt": "",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1797600073495,
+      "addedOn": 1797600073495,
+      "updatedOn": 1797607305573,
+      "venue": {
+        "key": "societe-des-arts-de-geneve",
+        "title": "Société des Arts de Genève",
+        "matchedBy": "Member",
+        "location": {
+          "addressTitle": "Société des Arts de Genève",
+          "addressLine1": "Rue de l'Athénée 2",
+          "addressLine2": "1205 Genève",
+          "addressCountry": "Suisse",
+          "mapLat": 46.198555,
+          "mapLng": 6.1482245,
+          "placeId": "ChIJvwFU5yxljEcR1AhtWqN7jHI"
+        },
+        "openingHours": {
+          "weekly": {
+            "lundi": "Fermé",
+            "mardi": "Fermé",
+            "mercredi": "15h–19h",
+            "jeudi": "15h–19h",
+            "vendredi": "15h–19h",
+            "samedi": "14h–18h",
+            "dimanche": "Fermé"
+          },
+          "dates": {}
+        }
+      }
+    },
+    {
+      "id": "6b253344116b4b631babc65a",
+      "title": "Galerie Rosa Turetsky",
+      "fullUrl": "/art-genve-2027/galerie-rosa-turetsky",
+      "urlId": "galerie-rosa-turetsky",
+      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b253344116b4b631babc65a/1797607305585/",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [],
+      "tags": [
+        "Member: Galerie Rosa Turetsky",
+        "Date: 2027-01-28/2027-01-31",
+        "Booth: D21"
+      ],
+      "excerpt": "",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1797600068023,
+      "addedOn": 1797600068023,
+      "updatedOn": 1797607305585,
+      "venue": {
+        "key": "galerie-rosa-turetsky",
+        "title": "Galerie Rosa Turetsky",
+        "matchedBy": "Member",
+        "location": {
+          "addressTitle": "Galerie Rosa Turetsky",
+          "addressLine1": "Grand-Rue 25",
+          "addressLine2": "1204 Genève",
+          "addressCountry": "Suisse",
+          "mapLat": 46.2017889,
+          "mapLng": 6.146338600000001,
+          "placeId": "ChIJVVHh-itljEcRyrllE1j0UiQ"
+        },
+        "openingHours": {
+          "weekly": {
+            "lundi": "Fermé",
+            "mardi": "Fermé",
+            "mercredi": "14h30–18h",
+            "jeudi": "14h30–18h",
+            "vendredi": "14h30–18h",
+            "samedi": "11h–17h",
+            "dimanche": "Fermé"
+          },
+          "dates": {}
+        }
+      }
+    },
+    {
+      "id": "6b25330b6acd8910cb4f04fe",
+      "title": "Philippe Cramer",
+      "fullUrl": "/art-genve-2027/philippe-cramer",
+      "urlId": "philippe-cramer",
+      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b25330b6acd8910cb4f04fe/1797607305776/",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [],
+      "tags": [
+        "Member: Philippe Cramer",
+        "Date: 2027-01-28/2027-01-31",
+        "Booth: B53"
+      ],
+      "excerpt": "",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1797600010760,
+      "addedOn": 1797600010760,
+      "updatedOn": 1797607305776,
+      "venue": {
+        "key": "philippe-cramer",
+        "title": "Philippe Cramer",
+        "matchedBy": "Member",
+        "location": {
+          "addressTitle": "Philippe Cramer",
+          "addressLine1": "Rue de la Muse 8",
+          "addressLine2": "1205 Genève",
+          "addressCountry": "Suisse",
+          "mapLat": 46.19986779999999,
+          "mapLng": 6.1388893,
+          "placeId": "ChIJQ9HQDNVkjEcRz75eIf9EKos"
+        },
+        "openingHours": {
+          "weekly": {
+            "lundi": "Fermé",
+            "mardi": "10h–18h",
+            "mercredi": "10h–18h",
+            "jeudi": "10h–18h",
+            "vendredi": "Sur RDV",
+            "samedi": "Sur RDV",
+            "dimanche": "Fermé"
+          },
+          "dates": {}
+        }
+      }
+    },
+    {
+      "id": "6b2533067f02cd7d1fd04570",
+      "title": "Olivier Varenne Art Moderne &amp; Contemporain",
+      "fullUrl": "/art-genve-2027/olivier-varenne-art-moderne-amp-contemporain",
+      "urlId": "olivier-varenne-art-moderne-amp-contemporain",
+      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b2533067f02cd7d1fd04570/1797607319714/",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [],
+      "tags": [
+        "Member: Olivier Varenne Art Moderne & Contemporain",
+        "Date: 2027-01-28/2027-01-31",
+        "Booth: C6"
+      ],
+      "excerpt": "",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1797600006012,
+      "addedOn": 1797600006012,
+      "updatedOn": 1797607319714,
+      "venue": {
+        "key": "olivier-varenne-art-moderne-contemporain",
+        "title": "Olivier Varenne Art Moderne & Contemporain",
+        "matchedBy": "Member",
+        "location": {
+          "addressTitle": "Olivier Varenne Art Moderne & Contemporain",
+          "addressLine1": "Rue des Bains 37-39",
+          "addressLine2": "1205 Genève",
+          "addressCountry": "Suisse",
+          "mapLat": 46.1990342,
+          "mapLng": 6.1371521,
+          "placeId": "ChIJ5cDQEUdljEcRXzlRnB9WuvE"
+        },
+        "openingHours": {
+          "weekly": {
+            "lundi": "10h–18h",
+            "mardi": "10h–18h",
+            "mercredi": "10h–18h",
+            "jeudi": "10h–18h",
+            "vendredi": "10h–18h",
+            "samedi": "Sur rendez-vous",
+            "dimanche": "Fermé"
+          },
+          "dates": {}
+        }
+      }
+    },
+    {
+      "id": "6b253301db90b568d34437ec",
+      "title": "MAH – Musée d’Art et d’Histoire de Genève",
+      "fullUrl": "/art-genve-2027/mah-muse-dart-et-dhistoire-de-genve",
+      "urlId": "mah-muse-dart-et-dhistoire-de-genve",
+      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b253301db90b568d34437ec/1797607319734/",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [],
+      "tags": [
+        "Member: MAH – Musée d’Art et d’Histoire de Genève",
+        "Date: 2027-01-28/2027-01-31",
+        "Booth: D17"
+      ],
+      "excerpt": "",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1797600001028,
+      "addedOn": 1797600001028,
+      "updatedOn": 1797607319734,
+      "venue": {
+        "key": "mah-musee-d-art-et-d-histoire-de-geneve",
+        "title": "MAH – Musée d’Art et d’Histoire de Genève",
+        "matchedBy": "Member",
+        "location": {
+          "addressTitle": "MAH – Musée d’Art et d’Histoire de Genève",
+          "addressLine1": "Rue Charles-Galland 2",
+          "addressLine2": "1206 Genève",
+          "addressCountry": "Suisse",
+          "mapLat": 46.199284,
+          "mapLng": 6.1515081,
+          "placeId": "ChIJBThVgTJljEcRjOWvPKrMhUg"
+        },
+        "openingHours": {
+          "weekly": {
+            "lundi": "Fermé",
+            "mardi": "11h–18h",
+            "mercredi": "11h–18h",
+            "jeudi": "12h–21h",
+            "vendredi": "11h–18h",
+            "samedi": "11h–18h",
+            "dimanche": "11h–18h"
+          },
+          "dates": {}
+        }
+      }
+    },
+    {
+      "id": "6b2532de5318f70857c70eb5",
+      "title": "Galerie Mezzanin",
+      "fullUrl": "/art-genve-2027/galerie-mezzanin",
+      "urlId": "galerie-mezzanin",
+      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b2532de5318f70857c70eb5/1797607319758/",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [],
+      "tags": [
+        "Member: Galerie Mezzanin",
+        "Date: 2027-01-28/2027-01-31",
+        "Booth: C21",
+        "Booth: C21S"
+      ],
+      "excerpt": "",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1797599965416,
+      "addedOn": 1797599965416,
+      "updatedOn": 1797607319758,
+      "venue": {
+        "key": "galerie-mezzanin",
+        "title": "Galerie Mezzanin",
+        "matchedBy": "Member",
+        "location": {
+          "addressTitle": "Galerie Mezzanin",
+          "addressLine1": "Rue des Maraîchers 63",
+          "addressLine2": "1205 Genève",
+          "addressCountry": "Suisse",
+          "mapLat": 46.1976103,
+          "mapLng": 6.1382699,
+          "placeId": "ChIJ44KxFdRvqkER5H_UzfOAM7A"
+        },
+        "openingHours": {
+          "weekly": {
+            "lundi": "Fermé",
+            "mardi": "12h–17h",
+            "mercredi": "14h–17h",
+            "jeudi": "12h–17h",
+            "vendredi": "12h–17h",
+            "samedi": "14h–17h",
+            "dimanche": "Fermé"
+          },
+          "dates": {}
+        }
+      }
+    },
+    {
+      "id": "6b25328ae5cd3305d830b560",
+      "title": "MAMCO",
+      "fullUrl": "/art-genve-2027/mamco",
+      "urlId": "mamco",
+      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b25328ae5cd3305d830b560/1797607325144/",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [],
+      "tags": [
+        "Member: MAMCO",
+        "Date: 2027-01-28/2027-01-31",
+        "Booth: D19",
+        "Booth: D52"
+      ],
+      "excerpt": "",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1797599882675,
+      "addedOn": 1797599882675,
+      "updatedOn": 1797607325144,
+      "venue": {
+        "key": "mamco",
+        "title": "MAMCO",
+        "matchedBy": "Member",
+        "location": {
+          "addressTitle": "MAMCO",
+          "addressLine1": "Rue des Vieux-Grenadiers 10",
+          "addressLine2": "1205 Genève",
+          "addressCountry": "Suisse",
+          "mapLat": 46.1989327,
+          "mapLng": 6.1381708,
+          "placeId": "ChIJ2TMBfdVljEcRStnctD7tcfc"
+        },
+        "openingHours": {
+          "weekly": {
+            "lundi": "Fermé",
+            "mardi": "Fermé",
+            "mercredi": "Fermé",
+            "jeudi": "Fermé",
+            "vendredi": "Fermé",
+            "samedi": "Fermé",
+            "dimanche": "Fermé"
+          },
+          "dates": {}
+        }
+      }
+    },
+    {
+      "id": "6b253286335d6f31385d327c",
+      "title": "La Galerie 38",
+      "fullUrl": "/art-genve-2027/la-galerie-38",
+      "urlId": "la-galerie-38",
+      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b253286335d6f31385d327c/1797607324984/",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [],
+      "tags": [
+        "Member: La Galerie 38",
+        "Date: 2027-01-28/2027-01-31",
+        "Booth: B47"
+      ],
+      "excerpt": "",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1797599877816,
+      "addedOn": 1797599877816,
+      "updatedOn": 1797607324984,
+      "venue": {
+        "key": "la-galerie-38",
+        "title": "La Galerie 38",
+        "matchedBy": "Member",
+        "location": {
+          "addressTitle": "La Galerie 38",
+          "addressLine1": "Rue des Bains 24",
+          "addressLine2": "1205 Genève",
+          "addressCountry": "Suisse",
+          "mapLat": 46.1984548,
+          "mapLng": 6.1371483,
+          "placeId": "ChIJz4T5ZsBljEcRrQbvRfqSiXI"
+        },
+        "openingHours": {
+          "weekly": {
+            "lundi": "Fermé",
+            "mardi": "11h–18h30",
+            "mercredi": "11h–18h30",
+            "jeudi": "11h–18h30",
+            "vendredi": "11h–18h30",
+            "samedi": "11h–17h",
+            "dimanche": "Fermé"
+          },
+          "dates": {}
+        }
+      }
+    },
+    {
+      "id": "6b253281ae5a617c417b51c8",
+      "title": "Kissed Then Burned",
+      "fullUrl": "/art-genve-2027/kissed-then-burned",
+      "urlId": "kissed-then-burned",
+      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b253281ae5a617c417b51c8/1797607325368/",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [],
+      "tags": [
+        "Member: Kissed Then Burned",
+        "Date: 2027-01-28/2027-01-31",
+        "Booth: D34"
+      ],
+      "excerpt": "",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1797599873016,
+      "addedOn": 1797599873016,
+      "updatedOn": 1797607325368,
+      "venue": {
+        "key": "kissed-then-burned",
+        "title": "Kissed Then Burned",
+        "matchedBy": "Member",
+        "location": {
+          "addressTitle": "Kissed Then Burned",
+          "addressLine1": "Rue des Amis",
+          "addressLine2": "1201 Genève",
+          "addressCountry": "Suisse",
+          "mapLat": 46.2101883,
+          "mapLng": 6.1406021,
+          "placeId": "ChIJTaSm8NhkjEcRRnwthdoLBYM"
+        },
+        "openingHours": {
+          "weekly": {
+            "lundi": "Fermé",
+            "mardi": "Fermé",
+            "mercredi": "Fermé",
+            "jeudi": "16h–19h",
+            "vendredi": "Fermé",
+            "samedi": "Fermé",
+            "dimanche": "Fermé"
+          },
+          "dates": {}
+        }
+      }
+    },
+    {
+      "id": "6b253242d3d85f2834340841",
+      "title": "Gowen",
+      "fullUrl": "/art-genve-2027/gowen",
+      "urlId": "gowen",
+      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b253242d3d85f2834340841/1797607337115/",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [],
+      "tags": [
+        "Member: Gowen",
+        "Date: 2027-01-28/2027-01-31",
+        "Booth: D23"
+      ],
+      "excerpt": "",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1797599810443,
+      "addedOn": 1797599810443,
+      "updatedOn": 1797607337115,
+      "venue": {
+        "key": "gowen",
+        "title": "Gowen",
+        "matchedBy": "Member",
+        "location": {
+          "addressTitle": "Gowen",
+          "addressLine1": "Grand-Rue 23",
+          "addressLine2": "1204 Genève",
+          "addressCountry": "Suisse",
+          "mapLat": 46.2018792,
+          "mapLng": 6.146126499999999,
+          "placeId": "ChIJv18UAyxljEcRHduNg9QtevA"
+        },
+        "openingHours": {
+          "weekly": {
+            "lundi": "Fermé",
+            "mardi": "10h–18h30",
+            "mercredi": "10h–18h30",
+            "jeudi": "10h–18h30",
+            "vendredi": "10h–18h30",
+            "samedi": "11h–17h",
+            "dimanche": "Fermé"
+          },
+          "dates": {}
+        }
+      }
+    },
+    {
+      "id": "6b2532286f63f152fe2fd9fe",
+      "title": "Galerie Lange + Pult",
+      "fullUrl": "/art-genve-2027/galerie-lange-pult",
+      "urlId": "galerie-lange-pult",
+      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b2532286f63f152fe2fd9fe/1797607337149/",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [],
+      "tags": [
+        "Member: Galerie Lange + Pult",
+        "Date: 2027-01-28/2027-01-31",
+        "Booth: B36"
+      ],
+      "excerpt": "",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1797599784549,
+      "addedOn": 1797599784549,
+      "updatedOn": 1797607337149,
+      "venue": {
+        "key": "galerie-lange-pult",
+        "title": "Galerie Lange + Pult",
+        "matchedBy": "Member",
+        "location": {
+          "addressTitle": "Galerie Lange + Pult",
+          "addressLine1": "Rue des Bains 22",
+          "addressLine2": "1205 Genève",
+          "addressCountry": "Suisse",
+          "mapLat": 46.1983213,
+          "mapLng": 6.1370313,
+          "placeId": "ChIJH7-ivvdljEcRpuaanJG8JOc"
+        },
+        "openingHours": {
+          "weekly": {
+            "lundi": "Fermé",
+            "mardi": "11h–18h",
+            "mercredi": "11h–18h",
+            "jeudi": "11h–18h",
+            "vendredi": "11h–18h",
+            "samedi": "12h–17h",
+            "dimanche": "Fermé"
+          },
+          "dates": {}
+        }
+      }
+    },
+    {
+      "id": "6b253223e5cd3305d830a8d3",
+      "title": "Galerie Fabienne Levy",
+      "fullUrl": "/art-genve-2027/galerie-fabienne-levy",
+      "urlId": "galerie-fabienne-levy",
+      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b253223e5cd3305d830a8d3/1797607337218/",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [],
+      "tags": [
+        "Member: Galerie Fabienne Levy",
+        "Date: 2027-01-28/2027-01-31",
+        "Booth: C48"
+      ],
+      "excerpt": "",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1797599778803,
+      "addedOn": 1797599778803,
+      "updatedOn": 1797607337218,
+      "venue": {
+        "key": "galerie-fabienne-levy",
+        "title": "Galerie Fabienne Levy",
+        "matchedBy": "Member",
+        "location": {
+          "addressTitle": "Galerie Fabienne Levy",
+          "addressLine1": "Rue des Vieux-Grenadiers 2",
+          "addressLine2": "1205 Genève",
+          "addressCountry": "Suisse",
+          "mapLat": 46.1985036,
+          "mapLng": 6.1388396,
+          "placeId": "ChIJW0KJUDFljEcRt5xEoeULR2U"
+        },
+        "openingHours": {
+          "weekly": {
+            "lundi": "Fermé",
+            "mardi": "10h–18h30",
+            "mercredi": "10h–18h30",
+            "jeudi": "10h–18h30",
+            "vendredi": "10h–18h30",
+            "samedi": "11h–17h30",
+            "dimanche": "Fermé"
+          },
+          "dates": {}
+        }
+      }
+    },
+    {
+      "id": "6b253062060a270ffd1a6d2c",
+      "title": "Espace_L",
+      "fullUrl": "/art-genve-2027/espacel",
+      "urlId": "espacel",
+      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b253062060a270ffd1a6d2c/1797607425769/",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [],
+      "tags": [
+        "Member: Espace_L",
+        "Date: 2027-01-28/2027-01-31",
+        "Booth: C51"
+      ],
+      "excerpt": "",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1797599330270,
+      "addedOn": 1797599330270,
+      "updatedOn": 1797607425769,
+      "venue": {
+        "key": "espace-l",
+        "title": "Espace_L",
+        "matchedBy": "Member",
+        "location": {
+          "addressTitle": "Espace_L",
+          "addressLine1": "Rue des Bains 23",
+          "addressLine2": "1205 Genève",
+          "addressCountry": "Suisse",
+          "mapLat": 46.198065,
+          "mapLng": 6.136406,
+          "placeId": "ChIJQxfE0tRkjEcRu3orr3ajGbA"
+        },
+        "openingHours": {
+          "weekly": {
+            "lundi": "Fermé",
+            "mardi": "11h–18h",
+            "mercredi": "11h–18h",
+            "jeudi": "11h–18h",
+            "vendredi": "11h–18h",
+            "samedi": "11h–18h",
+            "dimanche": "Fermé"
+          },
+          "dates": {}
+        }
+      }
+    },
+    {
+      "id": "6b2530385318f70857c6bb11",
+      "title": "FMAC – Fonds d’art contemporain de la Ville de Genève",
+      "fullUrl": "/art-genve-2027/fmac-fonds-dart-contemporain-de-la-ville-de-genve",
+      "urlId": "fmac-fonds-dart-contemporain-de-la-ville-de-genve",
+      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b2530385318f70857c6bb11/1797607440206/",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [],
+      "tags": [
+        "Member: FMAC – Fonds d’art contemporain de la Ville de Genève",
+        "Date: 2027-01-28/2027-01-31",
+        "Booth: C2",
+        "Booth: C4"
+      ],
+      "excerpt": "",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1797599288674,
+      "addedOn": 1797599288674,
+      "updatedOn": 1797607440206,
+      "venue": {
+        "key": "fmac-fonds-d-art-contemporain-de-la-ville-de-geneve",
+        "title": "FMAC – Fonds d’art contemporain de la Ville de Genève",
+        "matchedBy": "Member",
+        "location": {
+          "addressTitle": "FMAC – Fonds d’art contemporain de la Ville de Genève",
+          "addressLine1": "Chemin du 23-Août 5",
+          "addressLine2": "1205 Genève",
+          "addressCountry": "Suisse",
+          "mapLat": 46.2025598,
+          "mapLng": 6.1350337,
+          "placeId": "ChIJVWPHHtVkjEcRQHSuJgWAC1I"
+        },
+        "openingHours": {
+          "weekly": {
+            "lundi": "Fermé",
+            "mardi": "Fermé",
+            "mercredi": "12h–18h",
+            "jeudi": "Fermé",
+            "vendredi": "Fermé",
+            "samedi": "Fermé",
+            "dimanche": "12h–18h"
+          },
+          "dates": {}
+        }
+      }
+    },
+    {
+      "id": "6b252fffaab9fb382ea5e4ae",
+      "title": "Centre de la photographie Genève",
+      "fullUrl": "/art-genve-2027/centre-de-la-photographie-genve",
+      "urlId": "centre-de-la-photographie-genve",
+      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b252fffaab9fb382ea5e4ae/1797607439758/",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [],
+      "tags": [
+        "Member: Centre de la photographie Genève",
+        "Date: 2027-01-28/2027-01-31",
+        "Booth: A4"
+      ],
+      "excerpt": "",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1797599231105,
+      "addedOn": 1797599231105,
+      "updatedOn": 1797607439758,
+      "venue": {
+        "key": "centre-de-la-photographie-geneve",
+        "title": "Centre de la photographie Genève",
+        "matchedBy": "Member",
+        "location": {
+          "addressTitle": "Centre de la photographie Genève",
+          "addressLine1": "Promenade des Bastions 8",
+          "addressLine2": "1205 Genève",
+          "addressCountry": "Suisse",
+          "mapLat": 46.19890213,
+          "mapLng": 6.145166397,
+          "placeId": "ChIJn67fJtVkjEcRfCOpE503XZE"
+        },
+        "openingHours": {
+          "weekly": {
+            "lundi": "Fermé",
+            "mardi": "11h–18h",
+            "mercredi": "11h–18h",
+            "jeudi": "11h–20h",
+            "vendredi": "11h–18h",
+            "samedi": "11h–18h",
+            "dimanche": "Fermé"
+          },
+          "dates": {}
+        }
+      }
+    },
+    {
+      "id": "6b252f9caab9fb382ea5d246",
+      "title": "Centre d’édition contemporaine",
+      "fullUrl": "/art-genve-2027/centre-ddition-contemporaine",
+      "urlId": "centre-ddition-contemporaine",
+      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b252f9caab9fb382ea5d246/1797607439929/",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [],
+      "tags": [
+        "Member: Centre d’édition contemporaine",
+        "Date: 2027-01-28/2027-01-31",
+        "Booth: A47"
+      ],
+      "excerpt": "",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1797599131830,
+      "addedOn": 1797599131830,
+      "updatedOn": 1797607439929,
+      "venue": {
+        "key": "centre-d-edition-contemporaine",
+        "title": "Centre d’édition contemporaine",
+        "matchedBy": "Member",
+        "location": {
+          "addressTitle": "Centre d’édition contemporaine",
+          "addressLine1": "Rue des Rois 15",
+          "addressLine2": "1204 Genève",
+          "addressCountry": "Suisse",
+          "mapLat": 46.20222709999999,
+          "mapLng": 6.138189799999999,
+          "placeId": "ChIJl3gn99RvqkERZu2B9gmxwe4"
+        },
+        "openingHours": {
+          "weekly": {
+            "lundi": "Fermé",
+            "mardi": "13h–18h",
+            "mercredi": "13h–18h",
+            "jeudi": "13h–18h",
+            "vendredi": "13h–18h",
+            "samedi": "Fermé",
+            "dimanche": "Fermé"
+          },
+          "dates": {}
+        }
+      }
+    },
+    {
+      "id": "6b252f747cc6fd7a357a980d",
+      "title": "Centre d’Art Contemporain Genève",
+      "fullUrl": "/art-genve-2027/centre-dart-contemporain-genve",
+      "urlId": "centre-dart-contemporain-genve",
+      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b252f747cc6fd7a357a980d/1797607444165/",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [],
+      "tags": [
+        "Member: Centre d’Art Contemporain Genève",
+        "Date: 2027-01-28/2027-01-31",
+        "Booth: A30"
+      ],
+      "excerpt": "",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1797599092326,
+      "addedOn": 1797599092326,
+      "updatedOn": 1797607444165,
+      "venue": {
+        "key": "centre-d-art-contemporain-geneve",
+        "title": "Centre d’Art Contemporain Genève",
+        "matchedBy": "Member",
+        "location": {
+          "addressTitle": "Centre d’Art Contemporain Genève",
+          "addressLine1": "Rue de Chantepoulet 1-3",
+          "addressLine2": "1201 Genève",
+          "addressCountry": "Suisse",
+          "mapLat": 46.2078407,
+          "mapLng": 6.145207,
+          "placeId": "ChIJefn5JNVkjEcRY69AqqcSKAk"
+        },
+        "openingHours": {
+          "weekly": {
+            "lundi": "Fermé",
+            "mardi": "Fermé",
+            "mercredi": "13h–18h",
+            "jeudi": "13h–18h",
+            "vendredi": "13h–18h",
+            "samedi": "13h–18h",
+            "dimanche": "13h–18h"
+          },
+          "dates": {}
+        }
+      }
+    },
+    {
+      "id": "6b252edc7a7fcd3154c3dec2",
+      "title": "Sébastien Bertrand",
+      "fullUrl": "/art-genve-2027/sbastien-bertrand",
+      "urlId": "sbastien-bertrand",
+      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b252edc7a7fcd3154c3dec2/1797607443337/",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [],
+      "tags": [
+        "Member: Sébastien Bertrand",
+        "Date: 2027-01-28/2027-01-31",
+        "Booth: C30"
+      ],
+      "excerpt": "",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1797598940242,
+      "addedOn": 1797598940242,
+      "updatedOn": 1797607443337,
+      "venue": {
+        "key": "sebastien-bertrand",
+        "title": "Sébastien Bertrand",
+        "matchedBy": "Member",
+        "location": {
+          "addressTitle": "Sébastien Bertrand",
+          "addressLine1": "Rue du Cécile-Bieler Butticaz 16",
+          "addressLine2": "1207 Genève",
+          "addressCountry": "Suisse",
+          "mapLat": 46.2048237,
+          "mapLng": 6.158385399999999,
+          "placeId": "ChIJ5SaMOTdljEcRyQyALGN0x4c"
+        },
+        "openingHours": {
+          "weekly": {
+            "lundi": "Fermé",
+            "mardi": "14h–19h",
+            "mercredi": "14h–19h",
+            "jeudi": "14h–19h",
+            "vendredi": "14h–19h",
+            "samedi": "Sur rendez-vous",
+            "dimanche": "Fermé"
+          },
+          "dates": {}
+        }
+      }
+    },
+    {
+      "id": "6b252e5c986b2f7f73078446",
+      "title": "Lovay Fine Arts",
+      "fullUrl": "/art-genve-2027/lovay-fine-arts",
+      "urlId": "lovay-fine-arts",
+      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b252e5c986b2f7f73078446/1797607444005/",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [],
+      "tags": [
+        "Member: Lovay Fine Arts",
+        "Date: 2027-01-28/2027-01-31",
+        "Booth: C41",
+        "Booth: C41S"
+      ],
+      "excerpt": "",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1797598812746,
+      "addedOn": 1797598812746,
+      "updatedOn": 1797607444005,
+      "venue": {
+        "key": "lovay-fine-arts",
+        "title": "Lovay Fine Arts",
+        "matchedBy": "Member",
+        "location": {
+          "addressTitle": "Lovay Fine Arts",
+          "addressLine1": "Rue des Sablons 4",
+          "addressLine2": "1205 Genève",
+          "addressCountry": "Suisse",
+          "mapLat": 46.2010251,
+          "mapLng": 6.137069200000001,
+          "placeId": "ChIJ-3STz05ljEcR-U2OZIYLjpI"
+        },
+        "openingHours": {
+          "weekly": {
+            "lundi": "Fermé",
+            "mardi": "11h–19h",
+            "mercredi": "11h–19h",
+            "jeudi": "11h–19h",
+            "vendredi": "11h–19h",
+            "samedi": "11h–17h",
+            "dimanche": "11h–17h"
+          },
+          "dates": {}
+        }
       }
     }
   ]
