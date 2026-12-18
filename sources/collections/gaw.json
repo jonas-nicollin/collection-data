@@ -43,6 +43,18 @@
       "id": "parcours-2027",
       "path": "/parcours-2027",
       "url": "https://genevaartweek.com/parcours-2027?format=json"
+    },
+    {
+      "id": "art-geneve-2027",
+      "path": "/art-genve-2027",
+      "url": "https://genevaartweek.com/art-genve-2027?format=json",
+      "locationSource": {
+        "file": "public/data/locations/gaw.json",
+        "tagPrefixes": [
+          "Member",
+          "Membre"
+        ]
+      }
     }
   ]
 }
