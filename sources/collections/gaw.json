@@ -40,9 +40,9 @@
       "nativeGallery": true
     },
     {
-      "id": "parcours",
-      "path": "/parcours",
-      "url": "https://genevaartweek.com/parcours?format=json"
+      "id": "parcours-2027",
+      "path": "/parcours-2027",
+      "url": "https://genevaartweek.com/parcours-2027?format=json"
     }
   ]
 }
