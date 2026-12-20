@@ -5,8 +5,8 @@
   "id": "art-geneve-2027",
   "path": "/art-genve-2027",
   "sourceUrl": "https://genevaartweek.com/art-genve-2027?format=json",
-  "updatedAt": "2026-12-20T16:08:14.275Z",
-  "sourceHash": "e428e17091482c955f83b53135b0e4d8048b4a5497781fdf2138caf23dcf79ed",
+  "updatedAt": "2026-12-20T16:38:12.670Z",
+  "sourceHash": "23b7fa9248d2d2acf9322c9c922ed8417e7acf7ebbc1e7a9be9198cb648dc96a",
   "count": 27,
   "pages": 2,
   "items": [
@@ -14,6 +14,7 @@
       "id": "6b2533a84d2b230d8a4986dd",
       "title": "&amp; other stories",
       "fullUrl": "/art-genve-2027/and-other-stories",
+      "sourceUrl": "https://forde.ch/en/exhibitions/other-stories",
       "urlId": "and-other-stories",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1797780816279-89O6EKE5NI4XWRGIYXGT/Geneva_Art_Week-ArtGeneve_2027-And-others-stories-Forde..webp",
       "mediaFocalPoint": {
@@ -69,7 +70,7 @@
       "starred": false,
       "publishOn": 1797600167905,
       "addedOn": 1797600167905,
-      "updatedOn": 1797781326793,
+      "updatedOn": 1797784116179,
       "imageDimensions": {
         "width": 2250,
         "height": 3000
@@ -105,6 +106,7 @@
       "id": "6b2533a27f02cd7d1fd05bd3",
       "title": "Pascal Vonlanthen",
       "fullUrl": "/art-genve-2027/pascal-vonlanthen",
+      "sourceUrl": "https://lovay.ch/exhibitions/pascal-vonlanthen/",
       "urlId": "pascal-vonlanthen",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1797782792775-A7RLWMETGEBB4W6OJOKM/Geneva_Art_Week-ArtGeneve_2027-Lovay-Fine-Art.webp",
       "mediaFocalPoint": {
@@ -136,7 +138,7 @@
       "starred": false,
       "publishOn": 1797600162463,
       "addedOn": 1797600162463,
-      "updatedOn": 1797782830538,
+      "updatedOn": 1797784094858,
       "imageDimensions": {
         "width": 2000,
         "height": 1353
@@ -170,10 +172,11 @@
     },
     {
       "id": "6b25339d4d2b230d8a498611",
-      "title": "Masques à démasquer",
-      "fullUrl": "/art-genve-2027/masques-a-demasquer",
-      "urlId": "masques-a-demasquer",
-      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b25339d4d2b230d8a498611/1797607425773/",
+      "title": "Just for show",
+      "fullUrl": "/art-genve-2027/just-for-show",
+      "sourceUrl": "https://skopia.ch/",
+      "urlId": "just-for-show",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1797784243368-671FTODVIFZ66D1GOS8Z/Geneva_Art_Week-ArtGeneve_2027-Just-for-show.webp",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
@@ -181,50 +184,54 @@
       },
       "categories": [],
       "tags": [
-        "Member: Musée Barbier-Mueller",
-        "Date: 2026-10-27/2027-02-28",
-        "Artiste: Romuald Hazoumè",
-        "Artiste: Jean Tinguely"
+        "Membre: Skopia / P.-H. Jaccaud",
+        "Artiste: Leanne Picthall",
+        "Date: 2027-01-14/2027-02-27",
+        "Booth: A25"
       ],
       "excerpt": "",
       "location": {
         "mapZoom": 12,
-        "mapLat": 40.7207559,
-        "mapLng": -74.0007613,
-        "markerLat": 40.7207559,
-        "markerLng": -74.0007613,
-        "addressTitle": "",
-        "addressLine1": "",
-        "addressLine2": "",
-        "addressCountry": ""
+        "mapLat": 46.1984082,
+        "mapLng": 6.1380007,
+        "markerLat": 46.1984082,
+        "markerLng": 6.1380007,
+        "addressTitle": "Skopia / P.-H. Jaccaud",
+        "addressLine1": "Rue des Vieux-Grenadiers 9",
+        "addressLine2": "1205 Genève",
+        "addressCountry": "Suisse"
       },
       "workflowState": 1,
       "starred": false,
       "publishOn": 1797600157276,
       "addedOn": 1797600157276,
-      "updatedOn": 1797607425773,
+      "updatedOn": 1797784415383,
+      "imageDimensions": {
+        "width": 3543,
+        "height": 2686
+      },
       "venue": {
-        "key": "musee-barbier-mueller",
-        "title": "Musée Barbier-Mueller",
-        "matchedBy": "Member",
+        "key": "skopia-p-h-jaccaud",
+        "title": "Skopia / P.-H. Jaccaud",
+        "matchedBy": "Membre",
         "location": {
-          "addressTitle": "Musée Barbier-Mueller",
-          "addressLine1": "Rue Jean-Calvin 10",
-          "addressLine2": "1204 Genève",
+          "addressTitle": "Skopia / P.-H. Jaccaud",
+          "addressLine1": "Rue des Vieux-Grenadiers 9",
+          "addressLine2": "1205 Genève",
           "addressCountry": "Suisse",
-          "mapLat": 46.2020534,
-          "mapLng": 6.1465231,
-          "placeId": "ChIJy-xuASxljEcRYQoGOZqz-RY"
+          "mapLat": 46.1984082,
+          "mapLng": 6.1380007,
+          "placeId": "ChIJsZ-iMNVkjEcREyhLXIQOoVc"
         },
         "openingHours": {
           "weekly": {
-            "lundi": "11h–17h",
-            "mardi": "11h–17h",
-            "mercredi": "11h–17h",
-            "jeudi": "11h–17h",
-            "vendredi": "11h–17h",
+            "lundi": "Fermé",
+            "mardi": "11h–18h30",
+            "mercredi": "11h–18h30",
+            "jeudi": "11h–18h30",
+            "vendredi": "11h–18h30",
             "samedi": "11h–17h",
-            "dimanche": "11h–17h"
+            "dimanche": "Fermé"
           },
           "dates": {}
         }
