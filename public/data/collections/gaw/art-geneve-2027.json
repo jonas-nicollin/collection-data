@@ -5,8 +5,8 @@
   "id": "art-geneve-2027",
   "path": "/art-genve-2027",
   "sourceUrl": "https://genevaartweek.com/art-genve-2027?format=json",
-  "updatedAt": "2026-12-20T15:48:15.460Z",
-  "sourceHash": "a5fde301ada242143dd54b73821b279350ff89e4a3e16a66ba08feedfdc4c718",
+  "updatedAt": "2026-12-20T16:08:14.275Z",
+  "sourceHash": "e428e17091482c955f83b53135b0e4d8048b4a5497781fdf2138caf23dcf79ed",
   "count": 27,
   "pages": 2,
   "items": [
@@ -106,7 +106,7 @@
       "title": "Pascal Vonlanthen",
       "fullUrl": "/art-genve-2027/pascal-vonlanthen",
       "urlId": "pascal-vonlanthen",
-      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b2533a27f02cd7d1fd05bd3/1797781611969/",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1797782792775-A7RLWMETGEBB4W6OJOKM/Geneva_Art_Week-ArtGeneve_2027-Lovay-Fine-Art.webp",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
@@ -136,7 +136,11 @@
       "starred": false,
       "publishOn": 1797600162463,
       "addedOn": 1797600162463,
-      "updatedOn": 1797781611969,
+      "updatedOn": 1797782830538,
+      "imageDimensions": {
+        "width": 2000,
+        "height": 1353
+      },
       "venue": {
         "key": "lovay-fine-arts",
         "title": "Lovay Fine Arts",
