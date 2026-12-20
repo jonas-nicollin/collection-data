@@ -5,17 +5,17 @@
   "id": "art-geneve-2027",
   "path": "/art-genve-2027",
   "sourceUrl": "https://genevaartweek.com/art-genve-2027?format=json",
-  "updatedAt": "2026-12-18T15:28:26.376Z",
-  "sourceHash": "d1ed480a7a2c95dce54b695289481314c9e059e6562887aaa853766b6af2904f",
+  "updatedAt": "2026-12-20T15:38:09.858Z",
+  "sourceHash": "ed189ce1031eb2c36cc52410ae7c900e4bbf889bb6165ada2799911152c3b80b",
   "count": 27,
   "pages": 2,
   "items": [
     {
       "id": "6b2533a84d2b230d8a4986dd",
-      "title": "Sous la surface · Exemple fictif",
-      "fullUrl": "/art-genve-2027/sous-la-surface-exemple-fictif",
-      "urlId": "sous-la-surface-exemple-fictif",
-      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b2533a84d2b230d8a4986dd/1797607453792/",
+      "title": "&amp; other stories",
+      "fullUrl": "/art-genve-2027/and-other-stories",
+      "urlId": "and-other-stories",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1797780816279-89O6EKE5NI4XWRGIYXGT/Geneva_Art_Week-ArtGeneve_2027-And-others-stories-Forde..webp",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
@@ -44,7 +44,11 @@
       "starred": false,
       "publishOn": 1797600167905,
       "addedOn": 1797600167905,
-      "updatedOn": 1797607453792,
+      "updatedOn": 1797780820237,
+      "imageDimensions": {
+        "width": 2250,
+        "height": 3000
+      },
       "venue": {
         "key": "le-salon-vert",
         "title": "Le Salon Vert",
