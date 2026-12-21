@@ -3,8 +3,8 @@
   "type": "locations",
   "site": "gaw",
   "id": "gaw-locations",
-  "updatedAt": "2026-12-17T19:14:26.061Z",
-  "sourceHash": "c30b822e9b215013fd6067e37313f196c4c5b3c6e45d9fa4c998e6eedf14aff2",
+  "updatedAt": "2026-12-21T14:08:03.860Z",
+  "sourceHash": "1a9e0c1ca2b396f359ff050e4e9e2098384ff82c7e63bc647af79e176e45925c",
   "count": 93,
   "items": [
     {
@@ -1146,7 +1146,7 @@
       "longitude": "6.135971",
       "phone": "+33 77 160 07 47",
       "email": "mail@forde.ch",
-      "website": "https://fordz.ch/fr",
+      "website": "https://forde.ch/fr",
       "instagram": "https://www.instagram.com/forde_gva/",
       "facebook": "https://www.facebook.com/fordeartcontemporain/",
       "x": "",
