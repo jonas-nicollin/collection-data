@@ -5,14 +5,14 @@
   "id": "art-geneve-2027",
   "path": "/art-genve-2027",
   "sourceUrl": "https://genevaartweek.com/art-genve-2027?format=json",
-  "updatedAt": "2026-12-21T12:48:15.020Z",
-  "sourceHash": "7a17cdad08f65343402c07192438e5e3bea38ec6168b432f150a814693bae7f5",
+  "updatedAt": "2026-12-21T14:10:54.912Z",
+  "sourceHash": "aa7e986328c5fc20cc710b8bf94dfc4967c2d3b4a0ac33f3f745c905e75ccb93",
   "count": 27,
   "pages": 2,
   "items": [
     {
       "id": "6b2533a84d2b230d8a4986dd",
-      "title": "&amp; other stories",
+      "title": "&amp; Other stories",
       "fullUrl": "/art-genve-2027/and-other-stories",
       "sourceUrl": "https://forde.ch/en/exhibitions/other-stories",
       "urlId": "and-other-stories",
@@ -31,7 +31,6 @@
         "Artiste: Victor Delétraz",
         "Artiste: Camille Dumond",
         "Artiste: Johanna Di Dio",
-        "Artiste: Ekko, Salomé Engel",
         "Artiste: Mathilde Fenoll",
         "Artiste: Sabrina Fernández Casas",
         "Artiste: Wendy Gaze",
@@ -52,7 +51,9 @@
         "Artiste: Mina Squalli-Houssaïni",
         "Artiste: Mayotte de Saulieu",
         "Artiste: Tara Ulmann",
-        "Artiste: Jonathan Vidal"
+        "Artiste: Jonathan Vidal",
+        "Artiste: Ekko",
+        "Artiste: Salomé Engel"
       ],
       "excerpt": "",
       "location": {
@@ -70,7 +71,7 @@
       "starred": false,
       "publishOn": 1797600167905,
       "addedOn": 1797600167905,
-      "updatedOn": 1797854539239,
+      "updatedOn": 1797861822411,
       "imageDimensions": {
         "width": 2250,
         "height": 3000
