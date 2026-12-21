@@ -5,8 +5,8 @@
   "id": "art-geneve-2027",
   "path": "/art-genve-2027",
   "sourceUrl": "https://genevaartweek.com/art-genve-2027?format=json",
-  "updatedAt": "2026-12-20T16:38:12.670Z",
-  "sourceHash": "23b7fa9248d2d2acf9322c9c922ed8417e7acf7ebbc1e7a9be9198cb648dc96a",
+  "updatedAt": "2026-12-21T10:48:12.552Z",
+  "sourceHash": "57f36ca5a601ecdb928a1379f6487811d665ae322e70f917bcc8742d6cc44442",
   "count": 27,
   "pages": 2,
   "items": [
@@ -61,16 +61,16 @@
         "mapLng": 6.135971,
         "markerLat": 46.2039633,
         "markerLng": 6.135971,
-        "addressTitle": "Forde",
-        "addressLine1": "Rue de la Coulouvrenière 11",
-        "addressLine2": "1204 Genève",
-        "addressCountry": "Suisse"
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
       },
       "workflowState": 1,
       "starred": false,
       "publishOn": 1797600167905,
       "addedOn": 1797600167905,
-      "updatedOn": 1797784116179,
+      "updatedOn": 1797850004268,
       "imageDimensions": {
         "width": 2250,
         "height": 3000
@@ -196,16 +196,16 @@
         "mapLng": 6.1380007,
         "markerLat": 46.1984082,
         "markerLng": 6.1380007,
-        "addressTitle": "Skopia / P.-H. Jaccaud",
-        "addressLine1": "Rue des Vieux-Grenadiers 9",
-        "addressLine2": "1205 Genève",
-        "addressCountry": "Suisse"
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
       },
       "workflowState": 1,
       "starred": false,
       "publishOn": 1797600157276,
       "addedOn": 1797600157276,
-      "updatedOn": 1797784415383,
+      "updatedOn": 1797849972678,
       "imageDimensions": {
         "width": 3543,
         "height": 2686
