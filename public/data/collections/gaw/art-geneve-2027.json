@@ -5,8 +5,8 @@
   "id": "art-geneve-2027",
   "path": "/art-genve-2027",
   "sourceUrl": "https://genevaartweek.com/art-genve-2027?format=json",
-  "updatedAt": "2026-12-21T12:08:14.225Z",
-  "sourceHash": "0bf1c48193e57f23efc4b8f9c7891041a48acb07c41d34ab59d690b19f7c2442",
+  "updatedAt": "2026-12-21T12:28:09.897Z",
+  "sourceHash": "2b94b77819286892bfcde9aa359f3bd33e8da58d4b4d365820636652dc0f06ac",
   "count": 27,
   "pages": 2,
   "items": [
@@ -242,7 +242,7 @@
       "title": "Artistes de l’École genevoise",
       "fullUrl": "/art-genve-2027/artistes-de-lcole-genevoise",
       "urlId": "artistes-de-lcole-genevoise",
-      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b2533986f63f152fe3018a7/1797607425757/",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/10e08891-a510-4ab6-b4bd-a4a90c1c9399/Geneva_Art_Week-Exhibition_2026-Collection-du-Crest-1.webp",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
@@ -250,7 +250,6 @@
       },
       "categories": [],
       "tags": [
-        "Member: Collection du Crest",
         "Artiste: Ferdinand Hodler",
         "Artiste: François Bocion",
         "Artiste: John Torcapel",
@@ -258,7 +257,8 @@
         "Artiste: Felix Vallotton",
         "Artiste: Alexandre Cingria",
         "Artiste: Jean Roll",
-        "Date: 2026-06-27/2027-06-30"
+        "Date: 2026-06-27/2027-06-30",
+        "Membre: Collection du Crest"
       ],
       "excerpt": "",
       "location": {
@@ -276,11 +276,15 @@
       "starred": false,
       "publishOn": 1797600151915,
       "addedOn": 1797600151915,
-      "updatedOn": 1797607425757,
+      "updatedOn": 1797855773492,
+      "imageDimensions": {
+        "width": 2500,
+        "height": 1667
+      },
       "venue": {
         "key": "collection-du-crest",
         "title": "Collection du Crest",
-        "matchedBy": "Member",
+        "matchedBy": "Membre",
         "location": {
           "addressTitle": "Collection du Crest",
           "addressLine1": "Route du Château-du-Crest 40",
@@ -309,7 +313,7 @@
       "title": "Xippas",
       "fullUrl": "/art-genve-2027/xippas",
       "urlId": "xippas",
-      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b253393043a2d6465d0b425/1797607181203/",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1753614417136-ZF126ULG368V2JAAZUG7/Geneva_Art_Week-Members-Xippas-Featured_Image-001.webp",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
@@ -317,9 +321,9 @@
       },
       "categories": [],
       "tags": [
-        "Member: Xippas",
         "Date: 2027-01-28/2027-01-31",
-        "Booth: C37"
+        "Booth: C37",
+        "Membre: Xippas"
       ],
       "excerpt": "",
       "location": {
@@ -337,11 +341,15 @@
       "starred": false,
       "publishOn": 1797600146855,
       "addedOn": 1797600146855,
-      "updatedOn": 1797607181203,
+      "updatedOn": 1797855727916,
+      "imageDimensions": {
+        "width": 1280,
+        "height": 960
+      },
       "venue": {
         "key": "xippas",
         "title": "Xippas",
-        "matchedBy": "Member",
+        "matchedBy": "Membre",
         "location": {
           "addressTitle": "Xippas",
           "addressLine1": "Rue des Sablons 6",
@@ -370,7 +378,7 @@
       "title": "Wilde",
       "fullUrl": "/art-genve-2027/wilde",
       "urlId": "wilde",
-      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b253359ae5a617c417b67d6/1797607227865/",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1753370415716-SOIWP1U6HTC4OUQRYVNO/Geneva_Art_Week-Members-Wilde-Thumbnail_Image-001.webp",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
@@ -378,10 +386,10 @@
       },
       "categories": [],
       "tags": [
-        "Member: Wilde",
         "Date: 2027-01-28/2027-01-31",
         "Booth: C36",
-        "Booth: C36S"
+        "Booth: C36S",
+        "Membre: Wilde"
       ],
       "excerpt": "",
       "location": {
@@ -399,11 +407,15 @@
       "starred": false,
       "publishOn": 1797600089445,
       "addedOn": 1797600089445,
-      "updatedOn": 1797607227865,
+      "updatedOn": 1797855759020,
+      "imageDimensions": {
+        "width": 1800,
+        "height": 1200
+      },
       "venue": {
         "key": "wilde",
         "title": "Wilde",
-        "matchedBy": "Member",
+        "matchedBy": "Membre",
         "location": {
           "addressTitle": "Wilde",
           "addressLine1": "Boulevard Georges-Favon 19",
@@ -432,7 +444,7 @@
       "title": "Taste Contemporary",
       "fullUrl": "/art-genve-2027/taste-contemporary",
       "urlId": "taste-contemporary",
-      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b253354889c386b101115c4/1797607259908/",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1753615103489-C2HZ11ZSEYVEY4N9VGCC/Geneva_Art_Week-Members-Taste_Contemporary-Thumbnail_Image-001.webp",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
@@ -440,9 +452,9 @@
       },
       "categories": [],
       "tags": [
-        "Member: Taste Contemporary",
         "Date: 2027-01-28/2027-01-31",
-        "Booth: C50"
+        "Booth: C50",
+        "Membre: Taste Contemporary"
       ],
       "excerpt": "",
       "location": {
@@ -460,11 +472,15 @@
       "starred": false,
       "publishOn": 1797600084010,
       "addedOn": 1797600084010,
-      "updatedOn": 1797607259908,
+      "updatedOn": 1797855971408,
+      "imageDimensions": {
+        "width": 1800,
+        "height": 1200
+      },
       "venue": {
         "key": "taste-contemporary",
         "title": "Taste Contemporary",
-        "matchedBy": "Member",
+        "matchedBy": "Membre",
         "location": {
           "addressTitle": "Taste Contemporary",
           "addressLine1": "Rue du Vieux-Billard 7",
@@ -493,7 +509,7 @@
       "title": "Skopia / P.-H. Jaccaud",
       "fullUrl": "/art-genve-2027/skopia-p-h-jaccaud",
       "urlId": "skopia-p-h-jaccaud",
-      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b25334f4d2b230d8a497fe1/1797607260572/",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1753372816777-POILY2MHLNZLITWHB1HZ/Geneva_Art_Week-Members-Skopia-Thumbnail_Image-001.webp",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
@@ -501,10 +517,10 @@
       },
       "categories": [],
       "tags": [
-        "Member: Skopia / P.-H. Jaccaud",
         "Date: 2027-01-28/2027-01-31",
         "Booth: A25",
-        "Booth: A25S"
+        "Booth: A25S",
+        "Membre: Skopia / P.-H. Jaccaud"
       ],
       "excerpt": "",
       "location": {
@@ -522,11 +538,15 @@
       "starred": false,
       "publishOn": 1797600078846,
       "addedOn": 1797600078846,
-      "updatedOn": 1797607260572,
+      "updatedOn": 1797856001559,
+      "imageDimensions": {
+        "width": 1800,
+        "height": 1200
+      },
       "venue": {
         "key": "skopia-p-h-jaccaud",
         "title": "Skopia / P.-H. Jaccaud",
-        "matchedBy": "Member",
+        "matchedBy": "Membre",
         "location": {
           "addressTitle": "Skopia / P.-H. Jaccaud",
           "addressLine1": "Rue des Vieux-Grenadiers 9",
@@ -555,7 +575,7 @@
       "title": "Société des Arts de Genève",
       "fullUrl": "/art-genve-2027/socit-des-arts-de-genve",
       "urlId": "socit-des-arts-de-genve",
-      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b253349aab9fb382ea642f6/1797607305573/",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/626eea41-37e7-44d3-abb5-37a3991dd311/Geneva_Art_Week-Members_2026-Socie%CC%81te%CC%81-des-Arts-de-Gene%CC%80ve.webp",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
@@ -563,9 +583,9 @@
       },
       "categories": [],
       "tags": [
-        "Member: Société des Arts de Genève",
         "Date: 2027-01-28/2027-01-31",
-        "Booth: D13"
+        "Booth: D13",
+        "Membre: Société des Arts de Genève"
       ],
       "excerpt": "",
       "location": {
@@ -583,11 +603,15 @@
       "starred": false,
       "publishOn": 1797600073495,
       "addedOn": 1797600073495,
-      "updatedOn": 1797607305573,
+      "updatedOn": 1797856028629,
+      "imageDimensions": {
+        "width": 2500,
+        "height": 1667
+      },
       "venue": {
         "key": "societe-des-arts-de-geneve",
         "title": "Société des Arts de Genève",
-        "matchedBy": "Member",
+        "matchedBy": "Membre",
         "location": {
           "addressTitle": "Société des Arts de Genève",
           "addressLine1": "Rue de l'Athénée 2",
@@ -616,7 +640,7 @@
       "title": "Galerie Rosa Turetsky",
       "fullUrl": "/art-genve-2027/galerie-rosa-turetsky",
       "urlId": "galerie-rosa-turetsky",
-      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b253344116b4b631babc65a/1797607305585/",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/0f8f2c5a-0d75-409c-ab65-20ed2b604204/Geneva_Art_Week-Members-Galerie_Rosa_Turetsky-Featured_Image-001.webp",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
@@ -624,9 +648,9 @@
       },
       "categories": [],
       "tags": [
-        "Member: Galerie Rosa Turetsky",
         "Date: 2027-01-28/2027-01-31",
-        "Booth: D21"
+        "Booth: D21",
+        "Membre: Galerie Rosa Turetsky"
       ],
       "excerpt": "",
       "location": {
@@ -644,11 +668,15 @@
       "starred": false,
       "publishOn": 1797600068023,
       "addedOn": 1797600068023,
-      "updatedOn": 1797607305585,
+      "updatedOn": 1797856039635,
+      "imageDimensions": {
+        "width": 660,
+        "height": 440
+      },
       "venue": {
         "key": "galerie-rosa-turetsky",
         "title": "Galerie Rosa Turetsky",
-        "matchedBy": "Member",
+        "matchedBy": "Membre",
         "location": {
           "addressTitle": "Galerie Rosa Turetsky",
           "addressLine1": "Grand-Rue 25",
@@ -677,7 +705,7 @@
       "title": "Philippe Cramer",
       "fullUrl": "/art-genve-2027/philippe-cramer",
       "urlId": "philippe-cramer",
-      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b25330b6acd8910cb4f04fe/1797607305776/",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/9fab4cad-e7e0-48dc-b7f9-f01b9a02d019/Geneva_Art_Week-Members-Philippe_Cramer-Featured_Image-001.webp",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
@@ -685,9 +713,9 @@
       },
       "categories": [],
       "tags": [
-        "Member: Philippe Cramer",
         "Date: 2027-01-28/2027-01-31",
-        "Booth: B53"
+        "Booth: B53",
+        "Membre: Philippe Cramer"
       ],
       "excerpt": "",
       "location": {
@@ -705,11 +733,15 @@
       "starred": false,
       "publishOn": 1797600010760,
       "addedOn": 1797600010760,
-      "updatedOn": 1797607305776,
+      "updatedOn": 1797856046876,
+      "imageDimensions": {
+        "width": 1120,
+        "height": 840
+      },
       "venue": {
         "key": "philippe-cramer",
         "title": "Philippe Cramer",
-        "matchedBy": "Member",
+        "matchedBy": "Membre",
         "location": {
           "addressTitle": "Philippe Cramer",
           "addressLine1": "Rue de la Muse 8",
@@ -738,7 +770,7 @@
       "title": "Olivier Varenne Art Moderne &amp; Contemporain",
       "fullUrl": "/art-genve-2027/olivier-varenne-art-moderne-amp-contemporain",
       "urlId": "olivier-varenne-art-moderne-amp-contemporain",
-      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b2533067f02cd7d1fd04570/1797607319714/",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1754476327353-43H9O0Y0FRWGG16GZBBW/Geneva_Art_Week-Members-Olivier_Varenne-Thumbnail_Image-001.webp",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
@@ -746,9 +778,9 @@
       },
       "categories": [],
       "tags": [
-        "Member: Olivier Varenne Art Moderne & Contemporain",
         "Date: 2027-01-28/2027-01-31",
-        "Booth: C6"
+        "Booth: C6",
+        "Membre: Olivier Varenne Art Moderne & Contemporain"
       ],
       "excerpt": "",
       "location": {
@@ -766,11 +798,15 @@
       "starred": false,
       "publishOn": 1797600006012,
       "addedOn": 1797600006012,
-      "updatedOn": 1797607319714,
+      "updatedOn": 1797856052766,
+      "imageDimensions": {
+        "width": 1800,
+        "height": 1200
+      },
       "venue": {
         "key": "olivier-varenne-art-moderne-contemporain",
         "title": "Olivier Varenne Art Moderne & Contemporain",
-        "matchedBy": "Member",
+        "matchedBy": "Membre",
         "location": {
           "addressTitle": "Olivier Varenne Art Moderne & Contemporain",
           "addressLine1": "Rue des Bains 37-39",
@@ -799,7 +835,7 @@
       "title": "MAH – Musée d’Art et d’Histoire de Genève",
       "fullUrl": "/art-genve-2027/mah-muse-dart-et-dhistoire-de-genve",
       "urlId": "mah-muse-dart-et-dhistoire-de-genve",
-      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b253301db90b568d34437ec/1797607319734/",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1755612511024-XPUIWOMXVY0MOWKQVSC0/Geneva_Art_Week-Members-MAH_Musee_d_Art_et_d_Histoire_de_Geneve-Thumbnail_Image-001.webp",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
@@ -807,9 +843,9 @@
       },
       "categories": [],
       "tags": [
-        "Member: MAH – Musée d’Art et d’Histoire de Genève",
         "Date: 2027-01-28/2027-01-31",
-        "Booth: D17"
+        "Booth: D17",
+        "Membre: MAH – Musée d’Art et d’Histoire de Genève"
       ],
       "excerpt": "",
       "location": {
@@ -827,11 +863,15 @@
       "starred": false,
       "publishOn": 1797600001028,
       "addedOn": 1797600001028,
-      "updatedOn": 1797607319734,
+      "updatedOn": 1797856058903,
+      "imageDimensions": {
+        "width": 1800,
+        "height": 1200
+      },
       "venue": {
         "key": "mah-musee-d-art-et-d-histoire-de-geneve",
         "title": "MAH – Musée d’Art et d’Histoire de Genève",
-        "matchedBy": "Member",
+        "matchedBy": "Membre",
         "location": {
           "addressTitle": "MAH – Musée d’Art et d’Histoire de Genève",
           "addressLine1": "Rue Charles-Galland 2",
