@@ -5,8 +5,8 @@
   "id": "art-geneve-2027",
   "path": "/art-genve-2027",
   "sourceUrl": "https://genevaartweek.com/art-genve-2027?format=json",
-  "updatedAt": "2026-12-21T12:28:09.897Z",
-  "sourceHash": "2b94b77819286892bfcde9aa359f3bd33e8da58d4b4d365820636652dc0f06ac",
+  "updatedAt": "2026-12-21T12:38:11.244Z",
+  "sourceHash": "e22d4dad3dc239b1bfe54dc514649301897a136deadc13589bc3b4875a8fa44b",
   "count": 27,
   "pages": 2,
   "items": [
@@ -900,7 +900,7 @@
       "title": "Galerie Mezzanin",
       "fullUrl": "/art-genve-2027/galerie-mezzanin",
       "urlId": "galerie-mezzanin",
-      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b2532de5318f70857c70eb5/1797607319758/",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1753434669685-CC22V69NU4P0WGMVWVNW/Geneva_Art_Week-Members-Galerie_Mezzanin-Thumbnail_Image-001.webp",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
@@ -908,10 +908,10 @@
       },
       "categories": [],
       "tags": [
-        "Member: Galerie Mezzanin",
         "Date: 2027-01-28/2027-01-31",
         "Booth: C21",
-        "Booth: C21S"
+        "Booth: C21S",
+        "Membre: Galerie Mezzanin"
       ],
       "excerpt": "",
       "location": {
@@ -929,11 +929,15 @@
       "starred": false,
       "publishOn": 1797599965416,
       "addedOn": 1797599965416,
-      "updatedOn": 1797607319758,
+      "updatedOn": 1797856115332,
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
       "venue": {
         "key": "galerie-mezzanin",
         "title": "Galerie Mezzanin",
-        "matchedBy": "Member",
+        "matchedBy": "Membre",
         "location": {
           "addressTitle": "Galerie Mezzanin",
           "addressLine1": "Rue des Maraîchers 63",
@@ -962,7 +966,7 @@
       "title": "MAMCO",
       "fullUrl": "/art-genve-2027/mamco",
       "urlId": "mamco",
-      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b25328ae5cd3305d830b560/1797607325144/",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1755785924804-BQ7FNXCERPHXF9VJ7JW8/Geneva_Art_Week-Members-MAMCO-Thumbnail_Image-001.webp",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
@@ -970,10 +974,10 @@
       },
       "categories": [],
       "tags": [
-        "Member: MAMCO",
         "Date: 2027-01-28/2027-01-31",
         "Booth: D19",
-        "Booth: D52"
+        "Booth: D52",
+        "Membre: MAMCO"
       ],
       "excerpt": "",
       "location": {
@@ -991,11 +995,15 @@
       "starred": false,
       "publishOn": 1797599882675,
       "addedOn": 1797599882675,
-      "updatedOn": 1797607325144,
+      "updatedOn": 1797856126931,
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
       "venue": {
         "key": "mamco",
         "title": "MAMCO",
-        "matchedBy": "Member",
+        "matchedBy": "Membre",
         "location": {
           "addressTitle": "MAMCO",
           "addressLine1": "Rue des Vieux-Grenadiers 10",
@@ -1024,7 +1032,7 @@
       "title": "La Galerie 38",
       "fullUrl": "/art-genve-2027/la-galerie-38",
       "urlId": "la-galerie-38",
-      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b253286335d6f31385d327c/1797607324984/",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/fc2a6eb9-d56b-424e-9f5c-22c177bd43cb/Geneva_Art_Week-Members-Galerie38.webp",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
@@ -1032,9 +1040,9 @@
       },
       "categories": [],
       "tags": [
-        "Member: La Galerie 38",
         "Date: 2027-01-28/2027-01-31",
-        "Booth: B47"
+        "Booth: B47",
+        "Membre: La Galerie 38"
       ],
       "excerpt": "",
       "location": {
@@ -1052,11 +1060,15 @@
       "starred": false,
       "publishOn": 1797599877816,
       "addedOn": 1797599877816,
-      "updatedOn": 1797607324984,
+      "updatedOn": 1797856133783,
+      "imageDimensions": {
+        "width": 2500,
+        "height": 1875
+      },
       "venue": {
         "key": "la-galerie-38",
         "title": "La Galerie 38",
-        "matchedBy": "Member",
+        "matchedBy": "Membre",
         "location": {
           "addressTitle": "La Galerie 38",
           "addressLine1": "Rue des Bains 24",
@@ -1085,7 +1097,7 @@
       "title": "Kissed Then Burned",
       "fullUrl": "/art-genve-2027/kissed-then-burned",
       "urlId": "kissed-then-burned",
-      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b253281ae5a617c417b51c8/1797607325368/",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1755505870438-ZBU4QMX8IB0NW8VQRGSH/Geneva_Art_Week-Members-Kissed_Then_Burned-Thumbnail_Image-001.webp",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
@@ -1093,9 +1105,9 @@
       },
       "categories": [],
       "tags": [
-        "Member: Kissed Then Burned",
         "Date: 2027-01-28/2027-01-31",
-        "Booth: D34"
+        "Booth: D34",
+        "Membre: Kissed Then Burned"
       ],
       "excerpt": "",
       "location": {
@@ -1113,11 +1125,15 @@
       "starred": false,
       "publishOn": 1797599873016,
       "addedOn": 1797599873016,
-      "updatedOn": 1797607325368,
+      "updatedOn": 1797856145020,
+      "imageDimensions": {
+        "width": 1800,
+        "height": 1200
+      },
       "venue": {
         "key": "kissed-then-burned",
         "title": "Kissed Then Burned",
-        "matchedBy": "Member",
+        "matchedBy": "Membre",
         "location": {
           "addressTitle": "Kissed Then Burned",
           "addressLine1": "Rue des Amis",
@@ -1146,7 +1162,7 @@
       "title": "Gowen",
       "fullUrl": "/art-genve-2027/gowen",
       "urlId": "gowen",
-      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b253242d3d85f2834340841/1797607337115/",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1756277967339-T94JRYXR49GTUO587TC0/Geneva_Art_Week-Members-GOWEN-Thumbnail_Image-001.webp",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
@@ -1154,9 +1170,9 @@
       },
       "categories": [],
       "tags": [
-        "Member: Gowen",
         "Date: 2027-01-28/2027-01-31",
-        "Booth: D23"
+        "Booth: D23",
+        "Membre: Gowen"
       ],
       "excerpt": "",
       "location": {
@@ -1174,11 +1190,15 @@
       "starred": false,
       "publishOn": 1797599810443,
       "addedOn": 1797599810443,
-      "updatedOn": 1797607337115,
+      "updatedOn": 1797856152070,
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
       "venue": {
         "key": "gowen",
         "title": "Gowen",
-        "matchedBy": "Member",
+        "matchedBy": "Membre",
         "location": {
           "addressTitle": "Gowen",
           "addressLine1": "Grand-Rue 23",
@@ -1207,7 +1227,7 @@
       "title": "Galerie Lange + Pult",
       "fullUrl": "/art-genve-2027/galerie-lange-pult",
       "urlId": "galerie-lange-pult",
-      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b2532286f63f152fe2fd9fe/1797607337149/",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1753429723964-P6KBFC29WBSXXKL3NV99/Geneva_Art_Week-Members-Galerie_Lange_Pult-Thumbnail_Image-001.webp",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
@@ -1215,9 +1235,9 @@
       },
       "categories": [],
       "tags": [
-        "Member: Galerie Lange + Pult",
         "Date: 2027-01-28/2027-01-31",
-        "Booth: B36"
+        "Booth: B36",
+        "Membre: Galerie Lange + Pult"
       ],
       "excerpt": "",
       "location": {
@@ -1235,11 +1255,15 @@
       "starred": false,
       "publishOn": 1797599784549,
       "addedOn": 1797599784549,
-      "updatedOn": 1797607337149,
+      "updatedOn": 1797856159372,
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
       "venue": {
         "key": "galerie-lange-pult",
         "title": "Galerie Lange + Pult",
-        "matchedBy": "Member",
+        "matchedBy": "Membre",
         "location": {
           "addressTitle": "Galerie Lange + Pult",
           "addressLine1": "Rue des Bains 22",
@@ -1268,7 +1292,7 @@
       "title": "Galerie Fabienne Levy",
       "fullUrl": "/art-genve-2027/galerie-fabienne-levy",
       "urlId": "galerie-fabienne-levy",
-      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b253223e5cd3305d830a8d3/1797607337218/",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1753614254853-9U1BTTX4RKAE9BJUH4QP/Geneva_Art_Week-Members-Fabienne_Levy-Thumbnail_Image-001.webp",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
@@ -1276,9 +1300,9 @@
       },
       "categories": [],
       "tags": [
-        "Member: Galerie Fabienne Levy",
         "Date: 2027-01-28/2027-01-31",
-        "Booth: C48"
+        "Booth: C48",
+        "Membre: Galerie Fabienne Levy"
       ],
       "excerpt": "",
       "location": {
@@ -1296,11 +1320,15 @@
       "starred": false,
       "publishOn": 1797599778803,
       "addedOn": 1797599778803,
-      "updatedOn": 1797607337218,
+      "updatedOn": 1797856220004,
+      "imageDimensions": {
+        "width": 1800,
+        "height": 1200
+      },
       "venue": {
         "key": "galerie-fabienne-levy",
         "title": "Galerie Fabienne Levy",
-        "matchedBy": "Member",
+        "matchedBy": "Membre",
         "location": {
           "addressTitle": "Galerie Fabienne Levy",
           "addressLine1": "Rue des Vieux-Grenadiers 2",
@@ -1329,7 +1357,7 @@
       "title": "Espace_L",
       "fullUrl": "/art-genve-2027/espacel",
       "urlId": "espacel",
-      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b253062060a270ffd1a6d2c/1797607425769/",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1753375453766-C2JB9JGD5P2UA7RT3YH3/Geneva_Art_Week-Members-Espace_L-Thumbnail_Image-001.webp",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
@@ -1337,9 +1365,9 @@
       },
       "categories": [],
       "tags": [
-        "Member: Espace_L",
         "Date: 2027-01-28/2027-01-31",
-        "Booth: C51"
+        "Booth: C51",
+        "Membre: Espace_L"
       ],
       "excerpt": "",
       "location": {
@@ -1357,11 +1385,15 @@
       "starred": false,
       "publishOn": 1797599330270,
       "addedOn": 1797599330270,
-      "updatedOn": 1797607425769,
+      "updatedOn": 1797856227150,
+      "imageDimensions": {
+        "width": 1800,
+        "height": 1200
+      },
       "venue": {
         "key": "espace-l",
         "title": "Espace_L",
-        "matchedBy": "Member",
+        "matchedBy": "Membre",
         "location": {
           "addressTitle": "Espace_L",
           "addressLine1": "Rue des Bains 23",
@@ -1390,7 +1422,7 @@
       "title": "FMAC – Fonds d’art contemporain de la Ville de Genève",
       "fullUrl": "/art-genve-2027/fmac-fonds-dart-contemporain-de-la-ville-de-genve",
       "urlId": "fmac-fonds-dart-contemporain-de-la-ville-de-genve",
-      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b2530385318f70857c6bb11/1797607440206/",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1781133825861-GKWZ3HJTWT0J8OEI1FWP/Geneva_Art_Week-Members-FMAC.webp",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
@@ -1398,10 +1430,10 @@
       },
       "categories": [],
       "tags": [
-        "Member: FMAC – Fonds d’art contemporain de la Ville de Genève",
         "Date: 2027-01-28/2027-01-31",
         "Booth: C2",
-        "Booth: C4"
+        "Booth: C4",
+        "Membre: FMAC – Fonds d’art contemporain de la Ville de Genève"
       ],
       "excerpt": "",
       "location": {
@@ -1419,11 +1451,15 @@
       "starred": false,
       "publishOn": 1797599288674,
       "addedOn": 1797599288674,
-      "updatedOn": 1797607440206,
+      "updatedOn": 1797856232970,
+      "imageDimensions": {
+        "width": 2500,
+        "height": 1668
+      },
       "venue": {
         "key": "fmac-fonds-d-art-contemporain-de-la-ville-de-geneve",
         "title": "FMAC – Fonds d’art contemporain de la Ville de Genève",
-        "matchedBy": "Member",
+        "matchedBy": "Membre",
         "location": {
           "addressTitle": "FMAC – Fonds d’art contemporain de la Ville de Genève",
           "addressLine1": "Chemin du 23-Août 5",
@@ -1452,7 +1488,7 @@
       "title": "Centre de la photographie Genève",
       "fullUrl": "/art-genve-2027/centre-de-la-photographie-genve",
       "urlId": "centre-de-la-photographie-genve",
-      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b252fffaab9fb382ea5e4ae/1797607439758/",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1753116253397-W5YX8YZY3YCDIM89BMT9/Geneva_Art_Week-Members-Centre-de-la-photographie-Geneve-Thumbnail_Image-Annik-Wetter-001.webp",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
@@ -1460,9 +1496,9 @@
       },
       "categories": [],
       "tags": [
-        "Member: Centre de la photographie Genève",
         "Date: 2027-01-28/2027-01-31",
-        "Booth: A4"
+        "Booth: A4",
+        "Membre: Centre de la photographie Genève"
       ],
       "excerpt": "",
       "location": {
@@ -1480,11 +1516,15 @@
       "starred": false,
       "publishOn": 1797599231105,
       "addedOn": 1797599231105,
-      "updatedOn": 1797607439758,
+      "updatedOn": 1797856238591,
+      "imageDimensions": {
+        "width": 1500,
+        "height": 1000
+      },
       "venue": {
         "key": "centre-de-la-photographie-geneve",
         "title": "Centre de la photographie Genève",
-        "matchedBy": "Member",
+        "matchedBy": "Membre",
         "location": {
           "addressTitle": "Centre de la photographie Genève",
           "addressLine1": "Promenade des Bastions 8",
@@ -1513,7 +1553,7 @@
       "title": "Centre d’édition contemporaine",
       "fullUrl": "/art-genve-2027/centre-ddition-contemporaine",
       "urlId": "centre-ddition-contemporaine",
-      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b252f9caab9fb382ea5d246/1797607439929/",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/97604d1e-874d-4c37-bcaf-e597bf869f8b/Geneva_Art_Week-Members-Centre_d_edition_contemporaine-Featured_Image-001.webp",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
@@ -1521,9 +1561,9 @@
       },
       "categories": [],
       "tags": [
-        "Member: Centre d’édition contemporaine",
         "Date: 2027-01-28/2027-01-31",
-        "Booth: A47"
+        "Booth: A47",
+        "Membre: Centre d’édition contemporaine"
       ],
       "excerpt": "",
       "location": {
@@ -1541,11 +1581,15 @@
       "starred": false,
       "publishOn": 1797599131830,
       "addedOn": 1797599131830,
-      "updatedOn": 1797607439929,
+      "updatedOn": 1797856297679,
+      "imageDimensions": {
+        "width": 1920,
+        "height": 1280
+      },
       "venue": {
         "key": "centre-d-edition-contemporaine",
         "title": "Centre d’édition contemporaine",
-        "matchedBy": "Member",
+        "matchedBy": "Membre",
         "location": {
           "addressTitle": "Centre d’édition contemporaine",
           "addressLine1": "Rue des Rois 15",
@@ -1574,7 +1618,7 @@
       "title": "Centre d’Art Contemporain Genève",
       "fullUrl": "/art-genve-2027/centre-dart-contemporain-genve",
       "urlId": "centre-dart-contemporain-genve",
-      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b252f747cc6fd7a357a980d/1797607444165/",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/57d4ab0e-5bde-424e-ab63-c1bd63b06200/Geneva_Art_Week-Members_2026-L%27Arcade.webp",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
@@ -1582,9 +1626,9 @@
       },
       "categories": [],
       "tags": [
-        "Member: Centre d’Art Contemporain Genève",
         "Date: 2027-01-28/2027-01-31",
-        "Booth: A30"
+        "Booth: A30",
+        "Membre: Centre d’Art Contemporain Genève"
       ],
       "excerpt": "",
       "location": {
@@ -1602,11 +1646,15 @@
       "starred": false,
       "publishOn": 1797599092326,
       "addedOn": 1797599092326,
-      "updatedOn": 1797607444165,
+      "updatedOn": 1797856303726,
+      "imageDimensions": {
+        "width": 2500,
+        "height": 1875
+      },
       "venue": {
         "key": "centre-d-art-contemporain-geneve",
         "title": "Centre d’Art Contemporain Genève",
-        "matchedBy": "Member",
+        "matchedBy": "Membre",
         "location": {
           "addressTitle": "Centre d’Art Contemporain Genève",
           "addressLine1": "Rue de Chantepoulet 1-3",
@@ -1635,7 +1683,7 @@
       "title": "Sébastien Bertrand",
       "fullUrl": "/art-genve-2027/sbastien-bertrand",
       "urlId": "sbastien-bertrand",
-      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b252edc7a7fcd3154c3dec2/1797607443337/",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1754473408258-JYRJYATXW8X5GHRMWG3Z/Geneva_Art_Week-Members-Sebastien_Bertrand-Thumbnail_Image-001.webp",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
@@ -1643,9 +1691,9 @@
       },
       "categories": [],
       "tags": [
-        "Member: Sébastien Bertrand",
         "Date: 2027-01-28/2027-01-31",
-        "Booth: C30"
+        "Booth: C30",
+        "Membre: Sébastien Bertrand"
       ],
       "excerpt": "",
       "location": {
@@ -1663,11 +1711,15 @@
       "starred": false,
       "publishOn": 1797598940242,
       "addedOn": 1797598940242,
-      "updatedOn": 1797607443337,
+      "updatedOn": 1797856309538,
+      "imageDimensions": {
+        "width": 1800,
+        "height": 1200
+      },
       "venue": {
         "key": "sebastien-bertrand",
         "title": "Sébastien Bertrand",
-        "matchedBy": "Member",
+        "matchedBy": "Membre",
         "location": {
           "addressTitle": "Sébastien Bertrand",
           "addressLine1": "Rue du Cécile-Bieler Butticaz 16",
@@ -1696,7 +1748,7 @@
       "title": "Lovay Fine Arts",
       "fullUrl": "/art-genve-2027/lovay-fine-arts",
       "urlId": "lovay-fine-arts",
-      "assetUrl": "https://static1.squarespace.com/static/681a007f6f3cac6d5d03b4c2/6b23f52ba616ae37bc94faab/6b252e5c986b2f7f73078446/1797607444005/",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1753432261970-ALT7TMA31Z3231JEM0ZJ/Geneva_Art_Week-Members-Lovay_Fine_Arts-Thumbnail_Image-001.webp",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
@@ -1704,10 +1756,10 @@
       },
       "categories": [],
       "tags": [
-        "Member: Lovay Fine Arts",
         "Date: 2027-01-28/2027-01-31",
         "Booth: C41",
-        "Booth: C41S"
+        "Booth: C41S",
+        "Membre: Lovay Fine Arts"
       ],
       "excerpt": "",
       "location": {
@@ -1725,11 +1777,15 @@
       "starred": false,
       "publishOn": 1797598812746,
       "addedOn": 1797598812746,
-      "updatedOn": 1797607444005,
+      "updatedOn": 1797856315076,
+      "imageDimensions": {
+        "width": 1800,
+        "height": 1200
+      },
       "venue": {
         "key": "lovay-fine-arts",
         "title": "Lovay Fine Arts",
-        "matchedBy": "Member",
+        "matchedBy": "Membre",
         "location": {
           "addressTitle": "Lovay Fine Arts",
           "addressLine1": "Rue des Sablons 4",
