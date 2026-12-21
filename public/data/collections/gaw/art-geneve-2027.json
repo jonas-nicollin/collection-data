@@ -5,8 +5,8 @@
   "id": "art-geneve-2027",
   "path": "/art-genve-2027",
   "sourceUrl": "https://genevaartweek.com/art-genve-2027?format=json",
-  "updatedAt": "2026-12-21T12:38:11.244Z",
-  "sourceHash": "e22d4dad3dc239b1bfe54dc514649301897a136deadc13589bc3b4875a8fa44b",
+  "updatedAt": "2026-12-21T12:48:15.020Z",
+  "sourceHash": "7a17cdad08f65343402c07192438e5e3bea38ec6168b432f150a814693bae7f5",
   "count": 27,
   "pages": 2,
   "items": [
@@ -119,8 +119,7 @@
         "Membre: Lovay Fine Arts",
         "Artiste: Pascal Vonlanthen",
         "Artiste: Carlo Zinelli",
-        "Date: 2027-01-15/2027-03-06",
-        "Booth: C41"
+        "Date: 2027-01-15/2027-03-06"
       ],
       "excerpt": "",
       "location": {
@@ -138,7 +137,7 @@
       "starred": false,
       "publishOn": 1797600162463,
       "addedOn": 1797600162463,
-      "updatedOn": 1797784094858,
+      "updatedOn": 1797856937363,
       "imageDimensions": {
         "width": 2000,
         "height": 1353
@@ -186,8 +185,7 @@
       "tags": [
         "Membre: Skopia / P.-H. Jaccaud",
         "Artiste: Leanne Picthall",
-        "Date: 2027-01-14/2027-02-27",
-        "Booth: A25"
+        "Date: 2027-01-14/2027-02-27"
       ],
       "excerpt": "",
       "location": {
@@ -205,7 +203,7 @@
       "starred": false,
       "publishOn": 1797600157276,
       "addedOn": 1797600157276,
-      "updatedOn": 1797849972678,
+      "updatedOn": 1797856949355,
       "imageDimensions": {
         "width": 3543,
         "height": 2686
