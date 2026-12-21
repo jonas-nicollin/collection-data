@@ -5,8 +5,8 @@
   "id": "art-geneve-2027",
   "path": "/art-genve-2027",
   "sourceUrl": "https://genevaartweek.com/art-genve-2027?format=json",
-  "updatedAt": "2026-12-21T10:48:12.552Z",
-  "sourceHash": "57f36ca5a601ecdb928a1379f6487811d665ae322e70f917bcc8742d6cc44442",
+  "updatedAt": "2026-12-21T12:08:14.225Z",
+  "sourceHash": "0bf1c48193e57f23efc4b8f9c7891041a48acb07c41d34ab59d690b19f7c2442",
   "count": 27,
   "pages": 2,
   "items": [
@@ -18,8 +18,8 @@
       "urlId": "and-other-stories",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1797780816279-89O6EKE5NI4XWRGIYXGT/Geneva_Art_Week-ArtGeneve_2027-And-others-stories-Forde..webp",
       "mediaFocalPoint": {
-        "x": 0.5,
-        "y": 0.5,
+        "x": 0.5000310192940008,
+        "y": 0.35717607664403306,
         "source": 3
       },
       "categories": [],
@@ -70,7 +70,7 @@
       "starred": false,
       "publishOn": 1797600167905,
       "addedOn": 1797600167905,
-      "updatedOn": 1797850004268,
+      "updatedOn": 1797854539239,
       "imageDimensions": {
         "width": 2250,
         "height": 3000
