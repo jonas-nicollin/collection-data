@@ -5,11 +5,215 @@
   "id": "art-geneve-2027",
   "path": "/art-geneve-2027",
   "sourceUrl": "https://genevaartweek.com/art-geneve-2027?format=json",
-  "updatedAt": "2026-12-22T20:48:18.499Z",
-  "sourceHash": "2a9b211b5313fa6cde4cfbc7dfda43059752a4027c7979d84a7a368528f5d599",
-  "count": 27,
+  "updatedAt": "2026-12-22T20:58:18.046Z",
+  "sourceHash": "a9d7b718b0f198d5194a8c8459a8ac495cb422a12dd170cb879bc544b99f99bf",
+  "count": 30,
   "pages": 2,
   "items": [
+    {
+      "id": "6b2ae2ef32413a01e442db3b",
+      "title": "Cosmopolemos",
+      "fullUrl": "/art-geneve-2027/cosmopolemos",
+      "sourceUrl": "https://www.centrephotogeneve.ch/fr/exhibitions/edmund-clark-et-crofton-black-cosmopolemos",
+      "urlId": "cosmopolemos",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1797972871104-UFCL5QFMXK434Z8RSCZ4/Geneva_Art_Week-ArtGeneve_2027-Cosmopolemos.webp",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [],
+      "tags": [
+        "Membre: Centre de la photographie Genève",
+        "Date: 2026-10-29/2027-02-20",
+        "Artiste: Edmund Clark",
+        "Artiste: Crofton Black",
+        "Booth: A4"
+      ],
+      "excerpt": "",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1797972719414,
+      "addedOn": 1797972719414,
+      "updatedOn": 1797973035986,
+      "imageDimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "venue": {
+        "key": "centre-de-la-photographie-geneve",
+        "title": "Centre de la photographie Genève",
+        "matchedBy": "Membre",
+        "location": {
+          "addressTitle": "Centre de la photographie Genève",
+          "addressLine1": "Promenade des Bastions 8",
+          "addressLine2": "1205 Genève",
+          "addressCountry": "Suisse",
+          "mapLat": 46.19890213,
+          "mapLng": 6.145166397,
+          "placeId": "ChIJn67fJtVkjEcRfCOpE503XZE"
+        },
+        "openingHours": {
+          "weekly": {
+            "lundi": "Fermé",
+            "mardi": "11h–18h",
+            "mercredi": "11h–18h",
+            "jeudi": "11h–20h",
+            "vendredi": "11h–18h",
+            "samedi": "11h–18h",
+            "dimanche": "Fermé"
+          },
+          "dates": {}
+        }
+      }
+    },
+    {
+      "id": "6b2ae23ee6f89e33bdb06fa0",
+      "title": "Parfaitement Flou",
+      "fullUrl": "/art-geneve-2027/parfaitement-flou",
+      "sourceUrl": "",
+      "urlId": "parfaitement-flou",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1797972640656-3MDOI2QJEENS20VHC9LA/Geneva_Art_Week-ArtGeneve_2027-Parfaitement-Flou.webp",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [],
+      "tags": [
+        "Membre: Fondation WRP",
+        "Date: 2027-01-13/2027-02-04",
+        "Artiste: Michel Juvet"
+      ],
+      "excerpt": "",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1797972542189,
+      "addedOn": 1797972542189,
+      "updatedOn": 1797972719422,
+      "imageDimensions": {
+        "width": 2000,
+        "height": 2998
+      },
+      "venue": {
+        "key": "fondation-wrp",
+        "title": "Fondation WRP",
+        "matchedBy": "Membre",
+        "location": {
+          "addressTitle": "Fondation WRP",
+          "addressLine1": "Rue Argand 3",
+          "addressLine2": "1201 Genève",
+          "addressCountry": "Suisse",
+          "mapLat": 46.20793690000001,
+          "mapLng": 6.140896100000001,
+          "placeId": "ChIJO-jMYDFljEcRDt4Z_P8JMJQ"
+        },
+        "openingHours": {
+          "weekly": {
+            "lundi": "Fermé",
+            "mardi": "9h30–12h, 14h–17h",
+            "mercredi": "9h30–12h, 14h–17h",
+            "jeudi": "9h30–12h, 14h–17h",
+            "vendredi": "9h30–12h, 14h–17h",
+            "samedi": "14h–18h",
+            "dimanche": "14h–18h"
+          },
+          "dates": {}
+        }
+      }
+    },
+    {
+      "id": "6b2ae05a7d6ee326dc588959",
+      "title": "Joyfully Waiting • Playlist",
+      "fullUrl": "/art-geneve-2027/joyfully-waiting-playlist",
+      "sourceUrl": "https://villaduparc.org/expositions/joyfully-waiting-playlist-jardin-divers/",
+      "urlId": "joyfully-waiting-playlist",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1797972368979-51KAGMVHYQXDZDNR4Y1B/Geneva_Art_Week-ArtGeneve_2027-Joyfully-Waiting-Playlist.webp",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "categories": [],
+      "tags": [
+        "Membre: Villa du Parc",
+        "Artiste: Camila Oliveira Fairclough",
+        "Date: 2026-10-18/2027-02-13",
+        "Artiste: Hannah Weinberger",
+        "Artiste: Elisa Storelli & The Operator",
+        "Artiste: Galaxia Wang",
+        "Artiste: Thomas Julier"
+      ],
+      "excerpt": "",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 40.7207559,
+        "mapLng": -74.0007613,
+        "markerLat": 40.7207559,
+        "markerLng": -74.0007613,
+        "addressTitle": "",
+        "addressLine1": "",
+        "addressLine2": "",
+        "addressCountry": ""
+      },
+      "workflowState": 1,
+      "starred": false,
+      "publishOn": 1797972058113,
+      "addedOn": 1797972058113,
+      "updatedOn": 1797972542197,
+      "imageDimensions": {
+        "width": 2362,
+        "height": 1772
+      },
+      "venue": {
+        "key": "villa-du-parc",
+        "title": "Villa du Parc",
+        "matchedBy": "Membre",
+        "location": {
+          "addressTitle": "Villa du Parc",
+          "addressLine1": "Rue de Genève 12",
+          "addressLine2": "74100 Annemasse",
+          "addressCountry": "France",
+          "mapLat": 46.1934799,
+          "mapLng": 6.230932699999999,
+          "placeId": "ChIJS_Lrh9VxjEcR9QmQ6sZ__YI"
+        },
+        "openingHours": {
+          "weekly": {
+            "lundi": "Fermé",
+            "mardi": "Fermé",
+            "mercredi": "14h–18h",
+            "jeudi": "14h–18h",
+            "vendredi": "14h–18h",
+            "samedi": "14h–18h",
+            "dimanche": "14h–18h"
+          },
+          "dates": {}
+        }
+      }
+    },
     {
       "id": "6b2533a84d2b230d8a4986dd",
       "title": "&amp; Other stories",
