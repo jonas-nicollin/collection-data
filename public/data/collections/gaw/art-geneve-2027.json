@@ -3,17 +3,17 @@
   "type": "squarespace-collection",
   "site": "gaw",
   "id": "art-geneve-2027",
-  "path": "/art-genve-2027",
-  "sourceUrl": "https://genevaartweek.com/art-genve-2027?format=json",
-  "updatedAt": "2026-12-21T14:28:14.996Z",
-  "sourceHash": "8842f73883306dc7f25102303d2448792ed14f93387f80073fe90a31b3751b46",
+  "path": "/art-geneve-2027",
+  "sourceUrl": "https://genevaartweek.com/art-geneve-2027?format=json",
+  "updatedAt": "2026-12-22T10:24:57.133Z",
+  "sourceHash": "fedbf2c0a111ac69fb907d8ba1b2c76d5dd924161aea5c7c4efde442d0ba5ca3",
   "count": 27,
   "pages": 2,
   "items": [
     {
       "id": "6b2533a84d2b230d8a4986dd",
       "title": "&amp; Other stories",
-      "fullUrl": "/art-genve-2027/and-other-stories",
+      "fullUrl": "/art-geneve-2027/and-other-stories",
       "sourceUrl": "https://forde.ch/en/exhibitions/other-stories",
       "urlId": "and-other-stories",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1797780816279-89O6EKE5NI4XWRGIYXGT/Geneva_Art_Week-ArtGeneve_2027-And-others-stories-Forde..webp",
@@ -106,7 +106,7 @@
     {
       "id": "6b2533a27f02cd7d1fd05bd3",
       "title": "Pascal Vonlanthen",
-      "fullUrl": "/art-genve-2027/pascal-vonlanthen",
+      "fullUrl": "/art-geneve-2027/pascal-vonlanthen",
       "sourceUrl": "https://lovay.ch/exhibitions/pascal-vonlanthen/",
       "urlId": "pascal-vonlanthen",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1797782792775-A7RLWMETGEBB4W6OJOKM/Geneva_Art_Week-ArtGeneve_2027-Lovay-Fine-Art.webp",
@@ -173,7 +173,7 @@
     {
       "id": "6b25339d4d2b230d8a498611",
       "title": "Just for show",
-      "fullUrl": "/art-genve-2027/just-for-show",
+      "fullUrl": "/art-geneve-2027/just-for-show",
       "sourceUrl": "https://skopia.ch/",
       "urlId": "just-for-show",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1797784243368-671FTODVIFZ66D1GOS8Z/Geneva_Art_Week-ArtGeneve_2027-Just-for-show.webp",
@@ -239,7 +239,7 @@
     {
       "id": "6b2533986f63f152fe3018a7",
       "title": "Artistes de l’École genevoise",
-      "fullUrl": "/art-genve-2027/artistes-de-lcole-genevoise",
+      "fullUrl": "/art-geneve-2027/artistes-de-lcole-genevoise",
       "urlId": "artistes-de-lcole-genevoise",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/10e08891-a510-4ab6-b4bd-a4a90c1c9399/Geneva_Art_Week-Exhibition_2026-Collection-du-Crest-1.webp",
       "mediaFocalPoint": {
@@ -310,7 +310,7 @@
     {
       "id": "6b253393043a2d6465d0b425",
       "title": "Xippas",
-      "fullUrl": "/art-genve-2027/xippas",
+      "fullUrl": "/art-geneve-2027/xippas",
       "urlId": "xippas",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1753614417136-ZF126ULG368V2JAAZUG7/Geneva_Art_Week-Members-Xippas-Featured_Image-001.webp",
       "mediaFocalPoint": {
@@ -375,7 +375,7 @@
     {
       "id": "6b253359ae5a617c417b67d6",
       "title": "Wilde",
-      "fullUrl": "/art-genve-2027/wilde",
+      "fullUrl": "/art-geneve-2027/wilde",
       "urlId": "wilde",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1753370415716-SOIWP1U6HTC4OUQRYVNO/Geneva_Art_Week-Members-Wilde-Thumbnail_Image-001.webp",
       "mediaFocalPoint": {
@@ -441,7 +441,7 @@
     {
       "id": "6b253354889c386b101115c4",
       "title": "Taste Contemporary",
-      "fullUrl": "/art-genve-2027/taste-contemporary",
+      "fullUrl": "/art-geneve-2027/taste-contemporary",
       "urlId": "taste-contemporary",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1753615103489-C2HZ11ZSEYVEY4N9VGCC/Geneva_Art_Week-Members-Taste_Contemporary-Thumbnail_Image-001.webp",
       "mediaFocalPoint": {
@@ -506,7 +506,7 @@
     {
       "id": "6b25334f4d2b230d8a497fe1",
       "title": "Skopia / P.-H. Jaccaud",
-      "fullUrl": "/art-genve-2027/skopia-p-h-jaccaud",
+      "fullUrl": "/art-geneve-2027/skopia-p-h-jaccaud",
       "urlId": "skopia-p-h-jaccaud",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1753372816777-POILY2MHLNZLITWHB1HZ/Geneva_Art_Week-Members-Skopia-Thumbnail_Image-001.webp",
       "mediaFocalPoint": {
@@ -572,7 +572,7 @@
     {
       "id": "6b253349aab9fb382ea642f6",
       "title": "Société des Arts de Genève",
-      "fullUrl": "/art-genve-2027/socit-des-arts-de-genve",
+      "fullUrl": "/art-geneve-2027/socit-des-arts-de-genve",
       "urlId": "socit-des-arts-de-genve",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/626eea41-37e7-44d3-abb5-37a3991dd311/Geneva_Art_Week-Members_2026-Socie%CC%81te%CC%81-des-Arts-de-Gene%CC%80ve.webp",
       "mediaFocalPoint": {
@@ -637,7 +637,7 @@
     {
       "id": "6b253344116b4b631babc65a",
       "title": "Galerie Rosa Turetsky",
-      "fullUrl": "/art-genve-2027/galerie-rosa-turetsky",
+      "fullUrl": "/art-geneve-2027/galerie-rosa-turetsky",
       "urlId": "galerie-rosa-turetsky",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/0f8f2c5a-0d75-409c-ab65-20ed2b604204/Geneva_Art_Week-Members-Galerie_Rosa_Turetsky-Featured_Image-001.webp",
       "mediaFocalPoint": {
@@ -702,7 +702,7 @@
     {
       "id": "6b25330b6acd8910cb4f04fe",
       "title": "Philippe Cramer",
-      "fullUrl": "/art-genve-2027/philippe-cramer",
+      "fullUrl": "/art-geneve-2027/philippe-cramer",
       "urlId": "philippe-cramer",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/9fab4cad-e7e0-48dc-b7f9-f01b9a02d019/Geneva_Art_Week-Members-Philippe_Cramer-Featured_Image-001.webp",
       "mediaFocalPoint": {
@@ -767,7 +767,7 @@
     {
       "id": "6b2533067f02cd7d1fd04570",
       "title": "Olivier Varenne Art Moderne &amp; Contemporain",
-      "fullUrl": "/art-genve-2027/olivier-varenne-art-moderne-amp-contemporain",
+      "fullUrl": "/art-geneve-2027/olivier-varenne-art-moderne-amp-contemporain",
       "urlId": "olivier-varenne-art-moderne-amp-contemporain",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1754476327353-43H9O0Y0FRWGG16GZBBW/Geneva_Art_Week-Members-Olivier_Varenne-Thumbnail_Image-001.webp",
       "mediaFocalPoint": {
@@ -832,7 +832,7 @@
     {
       "id": "6b253301db90b568d34437ec",
       "title": "MAH – Musée d’Art et d’Histoire de Genève",
-      "fullUrl": "/art-genve-2027/mah-muse-dart-et-dhistoire-de-genve",
+      "fullUrl": "/art-geneve-2027/mah-muse-dart-et-dhistoire-de-genve",
       "urlId": "mah-muse-dart-et-dhistoire-de-genve",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1755612511024-XPUIWOMXVY0MOWKQVSC0/Geneva_Art_Week-Members-MAH_Musee_d_Art_et_d_Histoire_de_Geneve-Thumbnail_Image-001.webp",
       "mediaFocalPoint": {
@@ -897,7 +897,7 @@
     {
       "id": "6b2532de5318f70857c70eb5",
       "title": "Galerie Mezzanin",
-      "fullUrl": "/art-genve-2027/galerie-mezzanin",
+      "fullUrl": "/art-geneve-2027/galerie-mezzanin",
       "urlId": "galerie-mezzanin",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1753434669685-CC22V69NU4P0WGMVWVNW/Geneva_Art_Week-Members-Galerie_Mezzanin-Thumbnail_Image-001.webp",
       "mediaFocalPoint": {
@@ -963,7 +963,7 @@
     {
       "id": "6b25328ae5cd3305d830b560",
       "title": "MAMCO",
-      "fullUrl": "/art-genve-2027/mamco",
+      "fullUrl": "/art-geneve-2027/mamco",
       "urlId": "mamco",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1755785924804-BQ7FNXCERPHXF9VJ7JW8/Geneva_Art_Week-Members-MAMCO-Thumbnail_Image-001.webp",
       "mediaFocalPoint": {
@@ -1029,7 +1029,7 @@
     {
       "id": "6b253286335d6f31385d327c",
       "title": "La Galerie 38",
-      "fullUrl": "/art-genve-2027/la-galerie-38",
+      "fullUrl": "/art-geneve-2027/la-galerie-38",
       "urlId": "la-galerie-38",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/fc2a6eb9-d56b-424e-9f5c-22c177bd43cb/Geneva_Art_Week-Members-Galerie38.webp",
       "mediaFocalPoint": {
@@ -1094,7 +1094,7 @@
     {
       "id": "6b253281ae5a617c417b51c8",
       "title": "Kissed Then Burned",
-      "fullUrl": "/art-genve-2027/kissed-then-burned",
+      "fullUrl": "/art-geneve-2027/kissed-then-burned",
       "urlId": "kissed-then-burned",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1755505870438-ZBU4QMX8IB0NW8VQRGSH/Geneva_Art_Week-Members-Kissed_Then_Burned-Thumbnail_Image-001.webp",
       "mediaFocalPoint": {
@@ -1159,7 +1159,7 @@
     {
       "id": "6b253242d3d85f2834340841",
       "title": "Gowen",
-      "fullUrl": "/art-genve-2027/gowen",
+      "fullUrl": "/art-geneve-2027/gowen",
       "urlId": "gowen",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1756277967339-T94JRYXR49GTUO587TC0/Geneva_Art_Week-Members-GOWEN-Thumbnail_Image-001.webp",
       "mediaFocalPoint": {
@@ -1224,7 +1224,7 @@
     {
       "id": "6b2532286f63f152fe2fd9fe",
       "title": "Galerie Lange + Pult",
-      "fullUrl": "/art-genve-2027/galerie-lange-pult",
+      "fullUrl": "/art-geneve-2027/galerie-lange-pult",
       "urlId": "galerie-lange-pult",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1753429723964-P6KBFC29WBSXXKL3NV99/Geneva_Art_Week-Members-Galerie_Lange_Pult-Thumbnail_Image-001.webp",
       "mediaFocalPoint": {
@@ -1289,7 +1289,7 @@
     {
       "id": "6b253223e5cd3305d830a8d3",
       "title": "Galerie Fabienne Levy",
-      "fullUrl": "/art-genve-2027/galerie-fabienne-levy",
+      "fullUrl": "/art-geneve-2027/galerie-fabienne-levy",
       "urlId": "galerie-fabienne-levy",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1753614254853-9U1BTTX4RKAE9BJUH4QP/Geneva_Art_Week-Members-Fabienne_Levy-Thumbnail_Image-001.webp",
       "mediaFocalPoint": {
@@ -1354,7 +1354,7 @@
     {
       "id": "6b253062060a270ffd1a6d2c",
       "title": "Espace_L",
-      "fullUrl": "/art-genve-2027/espacel",
+      "fullUrl": "/art-geneve-2027/espacel",
       "urlId": "espacel",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1753375453766-C2JB9JGD5P2UA7RT3YH3/Geneva_Art_Week-Members-Espace_L-Thumbnail_Image-001.webp",
       "mediaFocalPoint": {
@@ -1419,7 +1419,7 @@
     {
       "id": "6b2530385318f70857c6bb11",
       "title": "FMAC – Fonds d’art contemporain de la Ville de Genève",
-      "fullUrl": "/art-genve-2027/fmac-fonds-dart-contemporain-de-la-ville-de-genve",
+      "fullUrl": "/art-geneve-2027/fmac-fonds-dart-contemporain-de-la-ville-de-genve",
       "urlId": "fmac-fonds-dart-contemporain-de-la-ville-de-genve",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1781133825861-GKWZ3HJTWT0J8OEI1FWP/Geneva_Art_Week-Members-FMAC.webp",
       "mediaFocalPoint": {
@@ -1485,7 +1485,7 @@
     {
       "id": "6b252fffaab9fb382ea5e4ae",
       "title": "Centre de la photographie Genève",
-      "fullUrl": "/art-genve-2027/centre-de-la-photographie-genve",
+      "fullUrl": "/art-geneve-2027/centre-de-la-photographie-genve",
       "urlId": "centre-de-la-photographie-genve",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1753116253397-W5YX8YZY3YCDIM89BMT9/Geneva_Art_Week-Members-Centre-de-la-photographie-Geneve-Thumbnail_Image-Annik-Wetter-001.webp",
       "mediaFocalPoint": {
@@ -1550,7 +1550,7 @@
     {
       "id": "6b252f9caab9fb382ea5d246",
       "title": "Centre d’édition contemporaine",
-      "fullUrl": "/art-genve-2027/centre-ddition-contemporaine",
+      "fullUrl": "/art-geneve-2027/centre-ddition-contemporaine",
       "urlId": "centre-ddition-contemporaine",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/97604d1e-874d-4c37-bcaf-e597bf869f8b/Geneva_Art_Week-Members-Centre_d_edition_contemporaine-Featured_Image-001.webp",
       "mediaFocalPoint": {
@@ -1615,7 +1615,7 @@
     {
       "id": "6b252f747cc6fd7a357a980d",
       "title": "Centre d’Art Contemporain Genève",
-      "fullUrl": "/art-genve-2027/centre-dart-contemporain-genve",
+      "fullUrl": "/art-geneve-2027/centre-dart-contemporain-genve",
       "urlId": "centre-dart-contemporain-genve",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/57d4ab0e-5bde-424e-ab63-c1bd63b06200/Geneva_Art_Week-Members_2026-L%27Arcade.webp",
       "mediaFocalPoint": {
@@ -1680,7 +1680,7 @@
     {
       "id": "6b252edc7a7fcd3154c3dec2",
       "title": "Sébastien Bertrand",
-      "fullUrl": "/art-genve-2027/sbastien-bertrand",
+      "fullUrl": "/art-geneve-2027/sbastien-bertrand",
       "urlId": "sbastien-bertrand",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1754473408258-JYRJYATXW8X5GHRMWG3Z/Geneva_Art_Week-Members-Sebastien_Bertrand-Thumbnail_Image-001.webp",
       "mediaFocalPoint": {
@@ -1745,7 +1745,7 @@
     {
       "id": "6b252e5c986b2f7f73078446",
       "title": "Lovay Fine Arts",
-      "fullUrl": "/art-genve-2027/lovay-fine-arts",
+      "fullUrl": "/art-geneve-2027/lovay-fine-arts",
       "urlId": "lovay-fine-arts",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1753432261970-ALT7TMA31Z3231JEM0ZJ/Geneva_Art_Week-Members-Lovay_Fine_Arts-Thumbnail_Image-001.webp",
       "mediaFocalPoint": {
