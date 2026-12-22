@@ -5,8 +5,8 @@
   "id": "art-geneve-2027",
   "path": "/art-geneve-2027",
   "sourceUrl": "https://genevaartweek.com/art-geneve-2027?format=json",
-  "updatedAt": "2026-12-22T10:24:57.133Z",
-  "sourceHash": "fedbf2c0a111ac69fb907d8ba1b2c76d5dd924161aea5c7c4efde442d0ba5ca3",
+  "updatedAt": "2026-12-22T12:48:35.622Z",
+  "sourceHash": "5c1d312c589efac1746f5d3cf2a0d6c50f515bfe421a214e10d5e0ec8b27d1b1",
   "count": 27,
   "pages": 2,
   "items": [
@@ -174,7 +174,7 @@
       "id": "6b25339d4d2b230d8a498611",
       "title": "Just for show",
       "fullUrl": "/art-geneve-2027/just-for-show",
-      "sourceUrl": "https://skopia.ch/",
+      "sourceUrl": "https://skopia.ch/exhibitions-all/leanne-picthall/just-for-show",
       "urlId": "just-for-show",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1797784243368-671FTODVIFZ66D1GOS8Z/Geneva_Art_Week-ArtGeneve_2027-Just-for-show.webp",
       "mediaFocalPoint": {
@@ -204,7 +204,7 @@
       "starred": false,
       "publishOn": 1797600157276,
       "addedOn": 1797600157276,
-      "updatedOn": 1797862803709,
+      "updatedOn": 1797943269658,
       "imageDimensions": {
         "width": 3543,
         "height": 2686
@@ -387,7 +387,6 @@
       "tags": [
         "Date: 2027-01-28/2027-01-31",
         "Booth: C36",
-        "Booth: C36S",
         "Membre: Wilde"
       ],
       "excerpt": "",
@@ -406,7 +405,7 @@
       "starred": false,
       "publishOn": 1797600089445,
       "addedOn": 1797600089445,
-      "updatedOn": 1797855759020,
+      "updatedOn": 1797943312338,
       "imageDimensions": {
         "width": 1800,
         "height": 1200
@@ -518,7 +517,6 @@
       "tags": [
         "Date: 2027-01-28/2027-01-31",
         "Booth: A25",
-        "Booth: A25S",
         "Membre: Skopia / P.-H. Jaccaud"
       ],
       "excerpt": "",
@@ -537,7 +535,7 @@
       "starred": false,
       "publishOn": 1797600078846,
       "addedOn": 1797600078846,
-      "updatedOn": 1797856001559,
+      "updatedOn": 1797943346263,
       "imageDimensions": {
         "width": 1800,
         "height": 1200
@@ -909,7 +907,6 @@
       "tags": [
         "Date: 2027-01-28/2027-01-31",
         "Booth: C21",
-        "Booth: C21S",
         "Membre: Galerie Mezzanin"
       ],
       "excerpt": "",
@@ -928,7 +925,7 @@
       "starred": false,
       "publishOn": 1797599965416,
       "addedOn": 1797599965416,
-      "updatedOn": 1797856115332,
+      "updatedOn": 1797943406149,
       "imageDimensions": {
         "width": 1600,
         "height": 1200
@@ -1757,8 +1754,8 @@
       "tags": [
         "Date: 2027-01-28/2027-01-31",
         "Booth: C41",
-        "Booth: C41S",
-        "Membre: Lovay Fine Arts"
+        "Membre: Lovay Fine Arts",
+        "Booth: C41S"
       ],
       "excerpt": "",
       "location": {
@@ -1776,7 +1773,7 @@
       "starred": false,
       "publishOn": 1797598812746,
       "addedOn": 1797598812746,
-      "updatedOn": 1797856315076,
+      "updatedOn": 1797943701373,
       "imageDimensions": {
         "width": 1800,
         "height": 1200
