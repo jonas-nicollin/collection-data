@@ -5,8 +5,8 @@
   "id": "art-geneve-2027",
   "path": "/art-geneve-2027",
   "sourceUrl": "https://genevaartweek.com/art-geneve-2027?format=json",
-  "updatedAt": "2026-12-22T19:58:34.009Z",
-  "sourceHash": "8df83f2d67d74520f1d6250e23ca2d771b97756904ec88aaa809789a57bd1f2a",
+  "updatedAt": "2026-12-22T20:08:11.293Z",
+  "sourceHash": "a88e4286b285bf5c3e2a24348f90fbdf29297e55aee409335817d202bc2ca198",
   "count": 27,
   "pages": 2,
   "items": [
@@ -1431,7 +1431,6 @@
       "tags": [
         "Date: 2027-01-28/2027-01-31",
         "Booth: C2",
-        "Booth: C4",
         "Membre: FMAC – Fonds d’art contemporain de la Ville de Genève"
       ],
       "excerpt": "",
@@ -1450,7 +1449,7 @@
       "starred": false,
       "publishOn": 1797599288674,
       "addedOn": 1797599288674,
-      "updatedOn": 1797856232970,
+      "updatedOn": 1797969754654,
       "imageDimensions": {
         "width": 2500,
         "height": 1668

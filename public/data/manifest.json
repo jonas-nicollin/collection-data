@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "type": "collection-data-manifest",
-  "updatedAt": "2026-12-22T19:58:34.009Z",
+  "updatedAt": "2026-12-22T20:08:11.293Z",
   "files": {
     "anouck-mutsaerts/work-index.json": {
       "sourceHash": "58a798c3c4755fd15fc94d14a332a7a6aaa5c83cd089ea3a9b1281b67a7f0c45",
@@ -16,8 +16,8 @@
       "pages": 3
     },
     "gaw/art-geneve-2027.json": {
-      "sourceHash": "8df83f2d67d74520f1d6250e23ca2d771b97756904ec88aaa809789a57bd1f2a",
-      "updatedAt": "2026-12-22T19:58:34.009Z",
+      "sourceHash": "a88e4286b285bf5c3e2a24348f90fbdf29297e55aee409335817d202bc2ca198",
+      "updatedAt": "2026-12-22T20:08:11.293Z",
       "count": 27,
       "pages": 2
     },
