@@ -5,8 +5,8 @@
   "id": "art-geneve-2027",
   "path": "/art-geneve-2027",
   "sourceUrl": "https://genevaartweek.com/art-geneve-2027?format=json",
-  "updatedAt": "2026-12-22T20:08:11.293Z",
-  "sourceHash": "a88e4286b285bf5c3e2a24348f90fbdf29297e55aee409335817d202bc2ca198",
+  "updatedAt": "2026-12-22T20:28:12.702Z",
+  "sourceHash": "5d38ffc04026a37cc4f6bf009406db758df8f20a822334dc7a1064d6e15fe79d",
   "count": 27,
   "pages": 2,
   "items": [
@@ -238,7 +238,7 @@
     },
     {
       "id": "6b2533986f63f152fe3018a7",
-      "title": "Artistes de l’École genevoise",
+      "title": "Pintura",
       "fullUrl": "/art-geneve-2027/artistes-de-lcole-genevoise",
       "urlId": "artistes-de-lcole-genevoise",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/10e08891-a510-4ab6-b4bd-a4a90c1c9399/Geneva_Art_Week-Exhibition_2026-Collection-du-Crest-1.webp",
@@ -275,7 +275,7 @@
       "starred": false,
       "publishOn": 1797600151915,
       "addedOn": 1797600151915,
-      "updatedOn": 1797855773492,
+      "updatedOn": 1797971172965,
       "imageDimensions": {
         "width": 2500,
         "height": 1667
