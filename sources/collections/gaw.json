@@ -46,8 +46,8 @@
     },
     {
       "id": "art-geneve-2027",
-      "path": "/art-genve-2027",
-      "url": "https://genevaartweek.com/art-genve-2027?format=json",
+      "path": "/art-geneve-2027",
+      "url": "https://genevaartweek.com/art-geneve-2027?format=json",
       "locationSource": {
         "file": "public/data/locations/gaw.json",
         "tagPrefixes": [
