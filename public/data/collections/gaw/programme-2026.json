@@ -5,8 +5,8 @@
   "id": "programme-2026",
   "path": "/programme-2026",
   "sourceUrl": "https://genevaartweek.com/programme-2026?format=json",
-  "updatedAt": "2026-12-22T13:48:15.027Z",
-  "sourceHash": "71bc9d96d6767871a1c6eea0fe9599eef705dd2cf7870fb8d66b6b39f314b696",
+  "updatedAt": "2026-12-22T15:18:08.787Z",
+  "sourceHash": "6c5ff18e9c6f4d29c76aaa49fb77ac96f4b603e2def8cf9c921feacb75356c94",
   "count": 156,
   "pages": 8,
   "items": [
@@ -1919,7 +1919,6 @@
         "Artiste: Reema Nubani",
         "Artiste: Dina Mimi",
         "Artiste: Jeanne Tara",
-        "Artiste: Participant·e·x·s de l’atelier Reclaiming",
         "Artiste: Asma Barchiche",
         "Artiste: Catol Texeira",
         "Artiste: Fehras Publishing Practices",
@@ -1949,7 +1948,7 @@
       "starred": false,
       "publishOn": 1786683920980,
       "addedOn": 1786683920980,
-      "updatedOn": 1792928617871,
+      "updatedOn": 1797952305020,
       "imageDimensions": {
         "width": 3000,
         "height": 1318
@@ -4572,7 +4571,6 @@
         "Quartier: Vieille-Ville",
         "Type: Exposition",
         "Membre: De Jonckheere",
-        "Artiste: Maîtres flamandes du XVe au XVIIe siècles",
         "Date: 2026-09-16/2026-11-04",
         "Vernissage: 2026-09-16T16:00",
         "Sélection: Art en Vieille-Ville",
@@ -4595,7 +4593,7 @@
       "starred": false,
       "publishOn": 1785271957995,
       "addedOn": 1785271957995,
-      "updatedOn": 1792927876456,
+      "updatedOn": 1797952284765,
       "imageDimensions": {
         "width": 2289,
         "height": 1499
@@ -5451,7 +5449,6 @@
         "Type: Exposition",
         "Artiste: Vanessa Riera",
         "Artiste: Carla da Silva",
-        "Artiste: Les jeunes de PAC(O)",
         "Thématique: Art contemporain",
         "Thématique: Photographie",
         "Thématique: Art textile",
@@ -5476,7 +5473,7 @@
       "starred": false,
       "publishOn": 1785250327475,
       "addedOn": 1785250327475,
-      "updatedOn": 1785699074193,
+      "updatedOn": 1797952353986,
       "imageDimensions": {
         "width": 1620,
         "height": 1080
@@ -8570,7 +8567,6 @@
         "Thématique: Art textile",
         "Artiste: Vanessa Riera",
         "Artiste: Carla da Silva",
-        "Artiste: Jeunes de PAC(O)",
         "Lieu: Vitrines du kiosk sur le rond-point de Plainpalais",
         "Date: 2026-09-17T18:00",
         "Membre: PAC(O) – Projets Artistiques Collaboratifs (et Orientations)"
@@ -8592,7 +8588,7 @@
       "starred": false,
       "publishOn": 1783867046945,
       "addedOn": 1783867046945,
-      "updatedOn": 1785700633621,
+      "updatedOn": 1797952357428,
       "imageDimensions": {
         "width": 1620,
         "height": 1080
