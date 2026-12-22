@@ -5,8 +5,8 @@
   "id": "art-geneve-2027",
   "path": "/art-geneve-2027",
   "sourceUrl": "https://genevaartweek.com/art-geneve-2027?format=json",
-  "updatedAt": "2026-12-22T20:58:18.046Z",
-  "sourceHash": "a9d7b718b0f198d5194a8c8459a8ac495cb422a12dd170cb879bc544b99f99bf",
+  "updatedAt": "2026-12-22T21:08:13.737Z",
+  "sourceHash": "98d3210edbfc2cc348b5671f04e5485bb7cccbe8f36daf0d7027172d5ba31f65",
   "count": 30,
   "pages": 2,
   "items": [
@@ -46,7 +46,7 @@
       "starred": false,
       "publishOn": 1797972719414,
       "addedOn": 1797972719414,
-      "updatedOn": 1797973035986,
+      "updatedOn": 1797973165456,
       "imageDimensions": {
         "width": 1536,
         "height": 1024
