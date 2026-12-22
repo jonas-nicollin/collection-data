@@ -5,8 +5,8 @@
   "id": "art-geneve-2027",
   "path": "/art-geneve-2027",
   "sourceUrl": "https://genevaartweek.com/art-geneve-2027?format=json",
-  "updatedAt": "2026-12-22T20:38:13.248Z",
-  "sourceHash": "b15ecc0409ce1f0d736fe08148d834d93c0a3917c1eb76f443d70268f63b3cfa",
+  "updatedAt": "2026-12-22T20:48:18.499Z",
+  "sourceHash": "2a9b211b5313fa6cde4cfbc7dfda43059752a4027c7979d84a7a368528f5d599",
   "count": 27,
   "pages": 2,
   "items": [
@@ -240,6 +240,7 @@
       "id": "6b2533986f63f152fe3018a7",
       "title": "Pintura",
       "fullUrl": "/art-geneve-2027/pintura",
+      "sourceUrl": "https://villaduparc.org/expositions/pintura-camila-oliveira-fairclough/",
       "urlId": "pintura",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1797971361355-E1DDHQPNDPF3PVR7DLLO/Geneva_Art_Week-ArtGeneve_2027-Pintura.webp",
       "mediaFocalPoint": {
@@ -250,8 +251,8 @@
       "categories": [],
       "tags": [
         "Membre: Villa du Parc",
-        "Date: 2026-10-28/2027-02-13",
-        "Artiste: Camila Oliveira Fairclough"
+        "Artiste: Camila Oliveira Fairclough",
+        "Date: 2026-10-18/2027-02-13"
       ],
       "excerpt": "",
       "location": {
@@ -269,7 +270,7 @@
       "starred": false,
       "publishOn": 1797600151915,
       "addedOn": 1797600151915,
-      "updatedOn": 1797971667632,
+      "updatedOn": 1797972081884,
       "imageDimensions": {
         "width": 6496,
         "height": 4871
