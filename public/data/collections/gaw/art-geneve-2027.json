@@ -5,8 +5,8 @@
   "id": "art-geneve-2027",
   "path": "/art-geneve-2027",
   "sourceUrl": "https://genevaartweek.com/art-geneve-2027?format=json",
-  "updatedAt": "2026-12-22T20:28:12.702Z",
-  "sourceHash": "5d38ffc04026a37cc4f6bf009406db758df8f20a822334dc7a1064d6e15fe79d",
+  "updatedAt": "2026-12-22T20:38:13.248Z",
+  "sourceHash": "b15ecc0409ce1f0d736fe08148d834d93c0a3917c1eb76f443d70268f63b3cfa",
   "count": 27,
   "pages": 2,
   "items": [
@@ -239,9 +239,9 @@
     {
       "id": "6b2533986f63f152fe3018a7",
       "title": "Pintura",
-      "fullUrl": "/art-geneve-2027/artistes-de-lcole-genevoise",
-      "urlId": "artistes-de-lcole-genevoise",
-      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/10e08891-a510-4ab6-b4bd-a4a90c1c9399/Geneva_Art_Week-Exhibition_2026-Collection-du-Crest-1.webp",
+      "fullUrl": "/art-geneve-2027/pintura",
+      "urlId": "pintura",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1797971361355-E1DDHQPNDPF3PVR7DLLO/Geneva_Art_Week-ArtGeneve_2027-Pintura.webp",
       "mediaFocalPoint": {
         "x": 0.5,
         "y": 0.5,
@@ -249,15 +249,9 @@
       },
       "categories": [],
       "tags": [
-        "Artiste: Ferdinand Hodler",
-        "Artiste: François Bocion",
-        "Artiste: John Torcapel",
-        "Artiste: Alexandre Perrier",
-        "Artiste: Felix Vallotton",
-        "Artiste: Alexandre Cingria",
-        "Artiste: Jean Roll",
-        "Date: 2026-06-27/2027-06-30",
-        "Membre: Collection du Crest"
+        "Membre: Villa du Parc",
+        "Date: 2026-10-28/2027-02-13",
+        "Artiste: Camila Oliveira Fairclough"
       ],
       "excerpt": "",
       "location": {
@@ -275,33 +269,33 @@
       "starred": false,
       "publishOn": 1797600151915,
       "addedOn": 1797600151915,
-      "updatedOn": 1797971172965,
+      "updatedOn": 1797971667632,
       "imageDimensions": {
-        "width": 2500,
-        "height": 1667
+        "width": 6496,
+        "height": 4871
       },
       "venue": {
-        "key": "collection-du-crest",
-        "title": "Collection du Crest",
+        "key": "villa-du-parc",
+        "title": "Villa du Parc",
         "matchedBy": "Membre",
         "location": {
-          "addressTitle": "Collection du Crest",
-          "addressLine1": "Route du Château-du-Crest 40",
-          "addressLine2": "1254 Jussy",
-          "addressCountry": "Suisse",
-          "mapLat": 46.2369152,
-          "mapLng": 6.2561596,
-          "placeId": "ChIJ-9evKXNvjEcRISxKsa-kRJI"
+          "addressTitle": "Villa du Parc",
+          "addressLine1": "Rue de Genève 12",
+          "addressLine2": "74100 Annemasse",
+          "addressCountry": "France",
+          "mapLat": 46.1934799,
+          "mapLng": 6.230932699999999,
+          "placeId": "ChIJS_Lrh9VxjEcR9QmQ6sZ__YI"
         },
         "openingHours": {
           "weekly": {
             "lundi": "Fermé",
             "mardi": "Fermé",
-            "mercredi": "10h–17h",
-            "jeudi": "Fermé",
-            "vendredi": "Fermé",
-            "samedi": "10h–17h",
-            "dimanche": "Fermé"
+            "mercredi": "14h–18h",
+            "jeudi": "14h–18h",
+            "vendredi": "14h–18h",
+            "samedi": "14h–18h",
+            "dimanche": "14h–18h"
           },
           "dates": {}
         }
