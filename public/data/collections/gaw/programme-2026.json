@@ -5,8 +5,8 @@
   "id": "programme-2026",
   "path": "/programme-2026",
   "sourceUrl": "https://genevaartweek.com/programme-2026?format=json",
-  "updatedAt": "2026-11-17T16:08:07.653Z",
-  "sourceHash": "cb8acf1d781a16a4b12f58576c853bb92d4ec5e9c363d9b991cba64e731f1db7",
+  "updatedAt": "2026-12-22T13:28:10.442Z",
+  "sourceHash": "0fb9ee90ea30d54f41f1a62960f35e10aa633e89cb9143a81700d8fc2ce3a61c",
   "count": 156,
   "pages": 8,
   "items": [
@@ -4307,7 +4307,7 @@
       "starred": false,
       "publishOn": 1785274891309,
       "addedOn": 1785274891309,
-      "updatedOn": 1792929654891,
+      "updatedOn": 1797945992638,
       "imageDimensions": {
         "width": 2600,
         "height": 1733
