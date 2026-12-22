@@ -5,8 +5,8 @@
   "id": "art-geneve-2027",
   "path": "/art-geneve-2027",
   "sourceUrl": "https://genevaartweek.com/art-geneve-2027?format=json",
-  "updatedAt": "2026-12-22T12:48:35.622Z",
-  "sourceHash": "5c1d312c589efac1746f5d3cf2a0d6c50f515bfe421a214e10d5e0ec8b27d1b1",
+  "updatedAt": "2026-12-22T19:58:34.009Z",
+  "sourceHash": "8df83f2d67d74520f1d6250e23ca2d771b97756904ec88aaa809789a57bd1f2a",
   "count": 27,
   "pages": 2,
   "items": [
@@ -387,7 +387,8 @@
       "tags": [
         "Date: 2027-01-28/2027-01-31",
         "Booth: C36",
-        "Membre: Wilde"
+        "Membre: Wilde",
+        "Booth: C36S"
       ],
       "excerpt": "",
       "location": {
@@ -405,7 +406,7 @@
       "starred": false,
       "publishOn": 1797600089445,
       "addedOn": 1797600089445,
-      "updatedOn": 1797943312338,
+      "updatedOn": 1797969259731,
       "imageDimensions": {
         "width": 1800,
         "height": 1200
@@ -517,7 +518,8 @@
       "tags": [
         "Date: 2027-01-28/2027-01-31",
         "Booth: A25",
-        "Membre: Skopia / P.-H. Jaccaud"
+        "Membre: Skopia / P.-H. Jaccaud",
+        "Booth: A25S"
       ],
       "excerpt": "",
       "location": {
@@ -535,7 +537,7 @@
       "starred": false,
       "publishOn": 1797600078846,
       "addedOn": 1797600078846,
-      "updatedOn": 1797943346263,
+      "updatedOn": 1797969224441,
       "imageDimensions": {
         "width": 1800,
         "height": 1200
@@ -907,7 +909,8 @@
       "tags": [
         "Date: 2027-01-28/2027-01-31",
         "Booth: C21",
-        "Membre: Galerie Mezzanin"
+        "Membre: Galerie Mezzanin",
+        "Booth: C21S"
       ],
       "excerpt": "",
       "location": {
@@ -925,7 +928,7 @@
       "starred": false,
       "publishOn": 1797599965416,
       "addedOn": 1797599965416,
-      "updatedOn": 1797943406149,
+      "updatedOn": 1797969147142,
       "imageDimensions": {
         "width": 1600,
         "height": 1200
