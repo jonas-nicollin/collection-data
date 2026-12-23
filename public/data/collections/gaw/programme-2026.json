@@ -5,8 +5,8 @@
   "id": "programme-2026",
   "path": "/programme-2026",
   "sourceUrl": "https://genevaartweek.com/programme-2026?format=json",
-  "updatedAt": "2026-12-22T15:18:08.787Z",
-  "sourceHash": "6c5ff18e9c6f4d29c76aaa49fb77ac96f4b603e2def8cf9c921feacb75356c94",
+  "updatedAt": "2026-12-23T10:38:06.756Z",
+  "sourceHash": "efc2ba97cd5eded1a6da05d1dcfac0aed11fd141e02654d6f62b9baa5a6a5608",
   "count": 156,
   "pages": 8,
   "items": [
@@ -1530,7 +1530,6 @@
         "Artiste: Faye Toogood",
         "Artiste: Clément Thévenot",
         "Artiste: Palma",
-        "Artiste: StudioPepe",
         "Artiste: Domingos Totora",
         "Membre: Domum",
         "Date: 2026-09-17/2026-11-11",
@@ -1556,7 +1555,7 @@
       "starred": false,
       "publishOn": 1786989395113,
       "addedOn": 1786989395113,
-      "updatedOn": 1793702068698,
+      "updatedOn": 1798021806520,
       "imageDimensions": {
         "width": 1950,
         "height": 1448
@@ -2149,12 +2148,12 @@
         "Artiste: Richard Décaillet",
         "Artiste: Aimema Úai",
         "Artiste: Julián Burgos",
-        "Artiste: 4Direction",
         "Date: 2026-09-18/2026-09-19",
         "Vernissage: 2026-09-18T19:00",
         "Membre: Studiobinichain",
         "Thématique: Peinture et dessin",
-        "Thématique: Vidéo et arts numériques"
+        "Thématique: Vidéo et arts numériques",
+        "Artiste: Diana Rico"
       ],
       "excerpt": "",
       "location": {
@@ -2173,7 +2172,7 @@
       "starred": false,
       "publishOn": 1786365457277,
       "addedOn": 1786365457277,
-      "updatedOn": 1792928025277,
+      "updatedOn": 1798021821276,
       "imageDimensions": {
         "width": 3840,
         "height": 2560
@@ -4211,7 +4210,6 @@
         "Lieu: Usine Kugler",
         "Type: Exposition",
         "Date: 2026-09-09/2026-09-20",
-        "Artiste: CFP Arts",
         "Sélection: Scène émergente",
         "Thématique: Pratiques pluridisciplinaires"
       ],
@@ -4232,7 +4230,7 @@
       "starred": false,
       "publishOn": 1785276075121,
       "addedOn": 1785276075121,
-      "updatedOn": 1792928165254,
+      "updatedOn": 1798021833101,
       "imageDimensions": {
         "width": 2800,
         "height": 1868
@@ -6703,7 +6701,6 @@
         "Membre: Galerie Sonia Zannettacci",
         "Artiste: Arman",
         "Artiste: César",
-        "Artiste: Christo et Jeanne-Claude",
         "Artiste: François Dufrêne",
         "Artiste: Yves Klein",
         "Artiste: Niki de Saint Phalle",
@@ -6713,7 +6710,9 @@
         "Date: 2026-09-16/2026-10-31",
         "Vernissage: 2026-09-16T16:00",
         "Artiste: Mimmo Rotella",
-        "Sélection: Art en Vieille-Ville"
+        "Sélection: Art en Vieille-Ville",
+        "Artiste: Christo",
+        "Artiste: Jeanne-Claude"
       ],
       "excerpt": "",
       "location": {
@@ -6732,7 +6731,7 @@
       "starred": false,
       "publishOn": 1784302444151,
       "addedOn": 1784302444151,
-      "updatedOn": 1786094970358,
+      "updatedOn": 1798021844787,
       "imageDimensions": {
         "width": 2291,
         "height": 3115
@@ -7764,7 +7763,6 @@
         "Artiste: Charlotte Clauzel",
         "Artiste: Marc Cotting",
         "Artiste: Jessica Cremone",
-        "Artiste: Wang Deng & Xiong Jinghao",
         "Artiste: Marie Epiney",
         "Artiste: Sandra Foltz",
         "Artiste: Ana Gonzalez Dominguez",
@@ -7777,7 +7775,6 @@
         "Artiste: Klemans",
         "Artiste: Florence Lemiegre",
         "Artiste: Annina Linggi",
-        "Artiste: Marco Malavolti & Lorella Morgantini",
         "Artiste: Nina Malo",
         "Artiste: Bruno Mertens",
         "Artiste: Béatrice Meunier Okumura",
@@ -7799,7 +7796,11 @@
         "Artiste: Dawid Zynda",
         "Sélection: Parcours Céramique Carouge",
         "Vernissage: 2026-09-19T09:30",
-        "Thématique: Sculpture et installation"
+        "Thématique: Sculpture et installation",
+        "Artiste: Wang Deng",
+        "Artiste: Xiong Jinghao",
+        "Artiste: Marco Malavolti",
+        "Artiste: Lorella Morgantini"
       ],
       "excerpt": "",
       "location": {
@@ -7818,7 +7819,7 @@
       "starred": false,
       "publishOn": 1783959117424,
       "addedOn": 1783959117424,
-      "updatedOn": 1792927969281,
+      "updatedOn": 1798021857907,
       "imageDimensions": {
         "width": 2592,
         "height": 1728
@@ -9484,12 +9485,12 @@
         "Date: 2026-09-17/2026-11-03",
         "Vernissage: 2026-09-17T18:00",
         "Type: Exposition",
-        "Artiste: Gregory Bourilly",
         "Thématique: Art contemporain",
         "Quartier: Quartier des Bains",
         "Sélection: Nuit des Bains",
         "Sélection: Scène artistique suisse",
-        "Thématique: Sculpture et installation"
+        "Thématique: Sculpture et installation",
+        "Artiste: Gregory Bourrilly"
       ],
       "excerpt": "",
       "location": {
@@ -9508,7 +9509,7 @@
       "starred": false,
       "publishOn": 1783631797633,
       "addedOn": 1783631797633,
-      "updatedOn": 1793702377766,
+      "updatedOn": 1798021913484,
       "imageDimensions": {
         "width": 1135,
         "height": 1500
@@ -10101,7 +10102,6 @@
         "Artiste: Nicole Eisenman",
         "Artiste: Leonor Fini",
         "Artiste: Jenna Gribbon",
-        "Artiste: Guerrilla Girls",
         "Artiste: Silvia Kolbowski",
         "Artiste: Marie Laurencin",
         "Artiste: Jacqueline Marval",
@@ -10136,7 +10136,7 @@
       "starred": false,
       "publishOn": 1783540093894,
       "addedOn": 1783540093894,
-      "updatedOn": 1793702431372,
+      "updatedOn": 1798021870200,
       "imageDimensions": {
         "width": 1564,
         "height": 999
@@ -10481,7 +10481,6 @@
         "Artiste: Richard Monnier",
         "Artiste: Jasper Morrison",
         "Artiste: Jean-Luc Moulène",
-        "Artiste: Normal Studio",
         "Artiste: Jean-Michel Othoniel",
         "Artiste: Philippe Parreno",
         "Artiste: Giuseppe Penone",
@@ -10517,7 +10516,7 @@
       "starred": false,
       "publishOn": 1783351187296,
       "addedOn": 1783351187296,
-      "updatedOn": 1793702582587,
+      "updatedOn": 1798021882224,
       "imageDimensions": {
         "width": 2500,
         "height": 1876
@@ -10724,7 +10723,6 @@
         "Artiste: Eduardo Chillida",
         "Artiste: Chérif Defraoui",
         "Artiste: Jean Fautrier",
-        "Artiste: Aline Kundig et Adrian Stiefel",
         "Artiste: Cyril Kobler",
         "Artiste: Sandra Minotti",
         "Artiste: Jacqueline Oyex",
@@ -10738,7 +10736,9 @@
         "Quartier: Plainpalais",
         "Membre: ArtHUG - Hôpitaux universitaires de Genève",
         "Date: 2026-04-29/2026-12-31",
-        "Sélection: Scène artistique suisse"
+        "Sélection: Scène artistique suisse",
+        "Artiste: Aline Kundig",
+        "Artiste: Adrian Stiefel"
       ],
       "excerpt": "",
       "location": {
@@ -10757,7 +10757,7 @@
       "starred": false,
       "publishOn": 1783336148588,
       "addedOn": 1783336148588,
-      "updatedOn": 1792928242070,
+      "updatedOn": 1798021896582,
       "imageDimensions": {
         "width": 2700,
         "height": 1800
