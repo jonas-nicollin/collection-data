@@ -5,8 +5,8 @@
   "id": "programme-2026",
   "path": "/programme-2026",
   "sourceUrl": "https://genevaartweek.com/programme-2026?format=json",
-  "updatedAt": "2026-12-23T10:48:11.496Z",
-  "sourceHash": "377b9d19b07daba4d61127725e4888c4aaf20e15e5fc011cd72d067fa0d6edc2",
+  "updatedAt": "2026-12-23T11:08:08.895Z",
+  "sourceHash": "28f9b84d7ea37d07dd7fbf4a56fbd986c0a51f724ee276438b8968b869fd50c1",
   "count": 156,
   "pages": 8,
   "items": [
@@ -392,12 +392,12 @@
       ],
       "tags": [
         "Type: Exposition",
-        "Artiste: John M Armlder",
         "Date: 2026-09-14/2026-10-19",
         "Thématique: Art contemporain",
         "Lieu: Confédération Centre",
         "Membre: MAH – Musée d’Art et d’Histoire de Genève",
-        "Quartier: Centre"
+        "Quartier: Centre",
+        "Artiste: John M Armleder"
       ],
       "excerpt": "",
       "location": {
@@ -416,7 +416,7 @@
       "starred": false,
       "publishOn": 1788255034582,
       "addedOn": 1788255034582,
-      "updatedOn": 1789474962965,
+      "updatedOn": 1798023974220,
       "imageDimensions": {
         "width": 1396,
         "height": 930
@@ -1529,7 +1529,6 @@
         "Artiste: Martin Eisler",
         "Artiste: Faye Toogood",
         "Artiste: Clément Thévenot",
-        "Artiste: Palma",
         "Artiste: Domingos Totora",
         "Membre: Domum",
         "Date: 2026-09-17/2026-11-11",
@@ -1555,7 +1554,7 @@
       "starred": false,
       "publishOn": 1786989395113,
       "addedOn": 1786989395113,
-      "updatedOn": 1798021806520,
+      "updatedOn": 1798023824266,
       "imageDimensions": {
         "width": 1950,
         "height": 1448
@@ -1920,7 +1919,6 @@
         "Artiste: Jeanne Tara",
         "Artiste: Asma Barchiche",
         "Artiste: Catol Texeira",
-        "Artiste: Fehras Publishing Practices",
         "Artiste: Vista Eskandari",
         "Artiste: Boti Behrouz",
         "Artiste: Rayya Badran",
@@ -1947,7 +1945,7 @@
       "starred": false,
       "publishOn": 1786683920980,
       "addedOn": 1786683920980,
-      "updatedOn": 1797952305020,
+      "updatedOn": 1798023832010,
       "imageDimensions": {
         "width": 3000,
         "height": 1318
@@ -6964,7 +6962,6 @@
       "tags": [
         "Type: Exposition",
         "Membre: Galerie Latham",
-        "Artiste: Loetz Witwe",
         "Artiste: Alessandro Mendini",
         "Artiste: Henri Navarre",
         "Artiste: Edouard Chapallaz",
@@ -6994,7 +6991,7 @@
       "starred": false,
       "publishOn": 1784150598383,
       "addedOn": 1784150598383,
-      "updatedOn": 1792928316335,
+      "updatedOn": 1798023839702,
       "imageDimensions": {
         "width": 2535,
         "height": 2535
@@ -8277,7 +8274,7 @@
     },
     {
       "id": "6a53d0a770bbc541a8305b1f",
-      "title": "Sixtine Jaquart – Performance",
+      "title": "Sixtine Jacquart – Performance",
       "fullUrl": "/programme-2026/performance-sixtine-jaquart",
       "urlId": "performance-sixtine-jaquart",
       "assetUrl": "https://images.squarespace-cdn.com/content/v1/681a007f6f3cac6d5d03b4c2/1280a643-a735-4917-8621-21d421c9bcb5/Geneva_Art_Week-Event_2026-Sixtine-Jacquart-Performance.webp",
@@ -8295,10 +8292,10 @@
         "Thématique: Art contemporain",
         "Membre: Fondation Bruckner",
         "Quartier: Carouge",
-        "Artiste: Sixtine Jaquart",
         "Date: 2026-09-19T15:00",
         "Lieu: Halles de la Fonderie",
-        "Thématique: Pratiques pluridisciplinaires"
+        "Thématique: Pratiques pluridisciplinaires",
+        "Artiste: Sixtine Jacquart"
       ],
       "excerpt": "",
       "location": {
@@ -8317,7 +8314,7 @@
       "starred": false,
       "publishOn": 1783877799556,
       "addedOn": 1783877799556,
-      "updatedOn": 1792928165658,
+      "updatedOn": 1798024015899,
       "imageDimensions": {
         "width": 2650,
         "height": 1767
@@ -8893,13 +8890,13 @@
       ],
       "tags": [
         "Membre: Wilde",
-        "Artiste: Gregory Bourilly",
         "Thématique: Art contemporain",
         "Type: Événement",
         "Date: 2026-09-17T14:00",
         "Quartier: Quartier des Bains",
         "Sélection: Scène artistique suisse",
-        "Thématique: Sculpture et installation"
+        "Thématique: Sculpture et installation",
+        "Artiste: Gregory Bourrilly"
       ],
       "excerpt": "",
       "location": {
@@ -8918,7 +8915,7 @@
       "starred": false,
       "publishOn": 1783715250536,
       "addedOn": 1783715250536,
-      "updatedOn": 1792927969093,
+      "updatedOn": 1798023866482,
       "imageDimensions": {
         "width": 1102,
         "height": 1456
@@ -10965,7 +10962,6 @@
         "Thématique: Art contemporain",
         "Artiste: Yuyan Wang",
         "Artiste: Claus Gunti",
-        "Artiste: Giselle’s Books",
         "Date: 2026-09-13/2026-11-08",
         "Sélection: Nuit des Bains"
       ],
@@ -10986,7 +10982,7 @@
       "starred": false,
       "publishOn": 1783330521895,
       "addedOn": 1783330521895,
-      "updatedOn": 1793702592166,
+      "updatedOn": 1798023851175,
       "imageDimensions": {
         "width": 1920,
         "height": 1440
@@ -11116,7 +11112,6 @@
         "Artiste: Mattania Bössiger",
         "Artiste: Alina Frieske",
         "Artiste: Maryam Khosrovani",
-        "Artiste: Lasser",
         "Lieu: Lasser",
         "Thématique: Art contemporain",
         "Date: 2026-09-16/2026-09-30",
@@ -11141,7 +11136,7 @@
       "starred": false,
       "publishOn": 1770443868537,
       "addedOn": 1770443868537,
-      "updatedOn": 1792928076064,
+      "updatedOn": 1798023858862,
       "imageDimensions": {
         "width": 1536,
         "height": 1024
