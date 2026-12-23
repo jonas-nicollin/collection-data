@@ -5,8 +5,8 @@
   "id": "programme-2026",
   "path": "/programme-2026",
   "sourceUrl": "https://genevaartweek.com/programme-2026?format=json",
-  "updatedAt": "2026-12-23T10:38:06.756Z",
-  "sourceHash": "efc2ba97cd5eded1a6da05d1dcfac0aed11fd141e02654d6f62b9baa5a6a5608",
+  "updatedAt": "2026-12-23T10:48:11.496Z",
+  "sourceHash": "377b9d19b07daba4d61127725e4888c4aaf20e15e5fc011cd72d067fa0d6edc2",
   "count": 156,
   "pages": 8,
   "items": [
@@ -8423,7 +8423,9 @@
         "Thématique: Céramique",
         "Artiste: Perrine Cardon",
         "Artiste: Jean-Marc Desaules",
-        "Date: 2026-09-20T13:00"
+        "Date: 2026-09-20T13:00",
+        "Mention: Gratuit",
+        "Mention: Sur inscription"
       ],
       "excerpt": "",
       "location": {
@@ -8442,7 +8444,7 @@
       "starred": false,
       "publishOn": 1783871350908,
       "addedOn": 1783871350908,
-      "updatedOn": 1785670716540,
+      "updatedOn": 1798022838609,
       "imageDimensions": {
         "width": 2600,
         "height": 1731
