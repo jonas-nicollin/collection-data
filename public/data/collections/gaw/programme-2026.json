@@ -5,8 +5,8 @@
   "id": "programme-2026",
   "path": "/programme-2026",
   "sourceUrl": "https://genevaartweek.com/programme-2026?format=json",
-  "updatedAt": "2026-12-23T11:08:08.895Z",
-  "sourceHash": "28f9b84d7ea37d07dd7fbf4a56fbd986c0a51f724ee276438b8968b869fd50c1",
+  "updatedAt": "2026-12-23T12:38:11.454Z",
+  "sourceHash": "04286c6ff3adc3b05d675f5f48396cbfd6765de6b9f9346f90e9dc8b4696469a",
   "count": 156,
   "pages": 8,
   "items": [
@@ -29,7 +29,6 @@
         "Membre: Le Trou",
         "Artiste: Clara Locherer",
         "Artiste: Divine K.",
-        "Type: Exposition",
         "Date: 2026-08-24/2026-09-20",
         "Sélection: Scène artistique suisse",
         "Thématique: Sculpture et installation",
@@ -52,7 +51,7 @@
       "starred": false,
       "publishOn": 1789650683950,
       "addedOn": 1789650683950,
-      "updatedOn": 1792928368498,
+      "updatedOn": 1798029036989,
       "imageDimensions": {
         "width": 2598,
         "height": 3897
@@ -99,14 +98,12 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Solo show",
         "Membre: Halle Nord",
         "Artiste: Marisa Cornejo",
         "Date: 2026-09-04/2026-10-10",
         "Thématique: Peinture et dessin",
         "Thématique: Sculpture et installation",
-        "Quartier: Centre",
-        "Parcours: Mighela Shama"
+        "Quartier: Centre"
       ],
       "excerpt": "",
       "location": {
@@ -125,7 +122,7 @@
       "starred": false,
       "publishOn": 1789475147918,
       "addedOn": 1789475147918,
-      "updatedOn": 1793630918139,
+      "updatedOn": 1798028971677,
       "imageDimensions": {
         "width": 2400,
         "height": 1800
@@ -173,7 +170,6 @@
       ],
       "tags": [
         "Thématique: Art contemporain",
-        "Type: Solo show",
         "Artiste: Livia de Goumoëns",
         "Membre: Kissed Then Burned",
         "Date: 2026-09-10/2026-11-15",
@@ -197,7 +193,7 @@
       "starred": false,
       "publishOn": 1788930611291,
       "addedOn": 1788930611291,
-      "updatedOn": 1792928414216,
+      "updatedOn": 1798028970869,
       "imageDimensions": {
         "width": 1281,
         "height": 1920
@@ -249,7 +245,6 @@
         "Quartier: Vieille-Ville",
         "Artiste: Vanessa Riera",
         "Thématique: Art textile",
-        "Type: Événement",
         "Date: 2026-09-18T18:00",
         "Thématique: Vidéo et arts numériques"
       ],
@@ -270,7 +265,7 @@
       "starred": false,
       "publishOn": 1788877231998,
       "addedOn": 1788877231998,
-      "updatedOn": 1797947005314,
+      "updatedOn": 1798029057426,
       "imageDimensions": {
         "width": 2560,
         "height": 1440
@@ -321,7 +316,6 @@
         "Artiste: Pauline Coquart",
         "Lieu: L’Arcade",
         "Membre: Centre d’Art Contemporain Genève",
-        "Type: Événement",
         "Date: 2026-09-20T11:00",
         "Sélection: Scène artistique suisse",
         "Sélection: Scène émergente",
@@ -344,7 +338,7 @@
       "starred": false,
       "publishOn": 1788818535411,
       "addedOn": 1788818535411,
-      "updatedOn": 1792929064698,
+      "updatedOn": 1798029055470,
       "imageDimensions": {
         "width": 4032,
         "height": 3024
@@ -391,7 +385,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Exposition",
         "Date: 2026-09-14/2026-10-19",
         "Thématique: Art contemporain",
         "Lieu: Confédération Centre",
@@ -416,7 +409,7 @@
       "starred": false,
       "publishOn": 1788255034582,
       "addedOn": 1788255034582,
-      "updatedOn": 1798023974220,
+      "updatedOn": 1798029036217,
       "imageDimensions": {
         "width": 1396,
         "height": 930
@@ -446,7 +439,6 @@
       "tags": [
         "Thématique: Art contemporain",
         "Membre: Ormond Editions",
-        "Type: Exposition",
         "Artiste: Jérémy Bajulaz",
         "Date: 2026-09-16/2026-09-20",
         "Vernissage: 2026-09-16T18:00",
@@ -470,7 +462,7 @@
       "starred": false,
       "publishOn": 1787692593037,
       "addedOn": 1787692593037,
-      "updatedOn": 1793701682165,
+      "updatedOn": 1798029036576,
       "imageDimensions": {
         "width": 1340,
         "height": 1198
@@ -590,7 +582,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Exposition",
         "Membre: L'Exemplaire",
         "Artiste: Antoni Tàpies",
         "Sélection: Art en Vieille-Ville",
@@ -617,7 +608,7 @@
       "starred": false,
       "publishOn": 1787569516926,
       "addedOn": 1787569516926,
-      "updatedOn": 1793701800929,
+      "updatedOn": 1798029037321,
       "imageDimensions": {
         "width": 1840,
         "height": 1400
@@ -664,7 +655,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Exposition",
         "Sélection: Parcours Céramique Carouge",
         "Membre: Galerie Marianne Brand",
         "Artiste: Marianne Brand",
@@ -690,7 +680,7 @@
       "starred": false,
       "publishOn": 1787558318224,
       "addedOn": 1787558318224,
-      "updatedOn": 1792927297606,
+      "updatedOn": 1798029037034,
       "imageDimensions": {
         "width": 2500,
         "height": 1875
@@ -737,7 +727,6 @@
         "Studio Visit"
       ],
       "tags": [
-        "Type: Événement",
         "Thématique: Art contemporain",
         "Artiste: Laure Marville",
         "Artiste: Yoan Mudry",
@@ -747,8 +736,7 @@
         "Date: 2026-09-18T17:30",
         "Sélection: Scène artistique suisse",
         "Thématique: Peinture et dessin",
-        "Thématique: Sculpture et installation",
-        "Parcours: Mighela Shama"
+        "Thématique: Sculpture et installation"
       ],
       "excerpt": "",
       "location": {
@@ -767,7 +755,7 @@
       "starred": false,
       "publishOn": 1787325883748,
       "addedOn": 1787325883748,
-      "updatedOn": 1793631274678,
+      "updatedOn": 1798029057121,
       "imageDimensions": {
         "width": 1800,
         "height": 1005
@@ -798,7 +786,6 @@
         "Thématique: Art contemporain",
         "Artiste: Dia al-Azzawi",
         "Membre:  La Galerie 38",
-        "Type: Événement",
         "Date: 2026-09-18T12:30",
         "Thématique: Peinture et dessin",
         "Quartier: Quartier des Bains"
@@ -820,7 +807,7 @@
       "starred": false,
       "publishOn": 1787325262257,
       "addedOn": 1787325262257,
-      "updatedOn": 1792928617759,
+      "updatedOn": 1798029057335,
       "imageDimensions": {
         "width": 1067,
         "height": 1600
@@ -869,7 +856,6 @@
       "tags": [
         "Thématique: Art contemporain",
         "Membre: FMAC – Fonds d'art contemporain de la Ville de Genève",
-        "Type: Événement",
         "Intervenante: Saskia Gesinus",
         "Date: 2026-09-20T10:30",
         "Thématique: Sculpture et installation",
@@ -893,7 +879,7 @@
       "starred": false,
       "publishOn": 1787324567853,
       "addedOn": 1787324567853,
-      "updatedOn": 1793701807093,
+      "updatedOn": 1798029056686,
       "imageDimensions": {
         "width": 1500,
         "height": 2262
@@ -947,7 +933,6 @@
         "Membre: Le Commun",
         "Membre: Centre d’Art Contemporain Genève",
         "Date: 2026-09-19T17:00",
-        "Type: Événement",
         "Sélection: Scène émergente"
       ],
       "excerpt": "",
@@ -967,7 +952,7 @@
       "starred": false,
       "publishOn": 1787323534282,
       "addedOn": 1787323534282,
-      "updatedOn": 1792927665820,
+      "updatedOn": 1798029057597,
       "imageDimensions": {
         "width": 489,
         "height": 733
@@ -1014,7 +999,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Exposition",
         "Quartier: Carouge",
         "Thématique: Céramique",
         "Date: 2026-09-19/2026-09-27",
@@ -1040,7 +1024,7 @@
       "starred": false,
       "publishOn": 1787319916305,
       "addedOn": 1787319916305,
-      "updatedOn": 1787514036837,
+      "updatedOn": 1798029036900,
       "imageDimensions": {
         "width": 2500,
         "height": 1875
@@ -1087,7 +1071,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Exposition",
         "Quartier: Carouge",
         "Artiste: Hélène Loussier",
         "Thématique: Céramique",
@@ -1113,7 +1096,7 @@
       "starred": false,
       "publishOn": 1787289608602,
       "addedOn": 1787289608602,
-      "updatedOn": 1787319916449,
+      "updatedOn": 1798029037703,
       "imageDimensions": {
         "width": 3166,
         "height": 3166
@@ -1160,7 +1143,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Exposition",
         "Membre: Musée Ariana",
         "Sélection: Parcours Céramique Carouge",
         "Thématique: Céramique",
@@ -1184,7 +1166,7 @@
       "starred": false,
       "publishOn": 1787224818526,
       "addedOn": 1787224818526,
-      "updatedOn": 1792928885168,
+      "updatedOn": 1798029037133,
       "imageDimensions": {
         "width": 1876,
         "height": 2500
@@ -1232,7 +1214,6 @@
       ],
       "tags": [
         "Quartier: Quartier des Bains",
-        "Type: Exposition",
         "Thématique: Art contemporain",
         "Membre: Galerie Heinzer Reszler",
         "Artiste: Christian Gonzenbach",
@@ -1259,7 +1240,7 @@
       "starred": false,
       "publishOn": 1787175701030,
       "addedOn": 1787175701030,
-      "updatedOn": 1787304819114,
+      "updatedOn": 1798029037771,
       "imageDimensions": {
         "width": 1719,
         "height": 1949
@@ -1298,7 +1279,6 @@
         "Intervenante: Élodie Perrelet",
         "Intervenante: Fawzia Zouari",
         "Intervenante: Béatrice Riand",
-        "Type: Événement",
         "Thématique: Peinture et dessin",
         "Thématique: Sculpture et installation",
         "Thématique: Vidéo et arts numériques"
@@ -1320,7 +1300,7 @@
       "starred": false,
       "publishOn": 1787082116372,
       "addedOn": 1787082116372,
-      "updatedOn": 1792928025365,
+      "updatedOn": 1798029056232,
       "imageDimensions": {
         "width": 2400,
         "height": 1602
@@ -1369,12 +1349,10 @@
       "tags": [
         "Quartier: Quartier des Bains",
         "Membre: Centre d’édition contemporaine",
-        "Type: Événement",
         "Date: 2026-09-17T19:00",
         "Artiste: Octave Magescas",
         "Artiste: Axelle Stiefel",
-        "Thématique: Pratiques pluridisciplinaires",
-        "Parcours: Lionel Bovier"
+        "Thématique: Pratiques pluridisciplinaires"
       ],
       "excerpt": "",
       "location": {
@@ -1393,7 +1371,7 @@
       "starred": false,
       "publishOn": 1787054727759,
       "addedOn": 1787054727759,
-      "updatedOn": 1792929813848,
+      "updatedOn": 1798029056422,
       "imageDimensions": {
         "width": 2644,
         "height": 1983
@@ -1441,7 +1419,6 @@
       ],
       "tags": [
         "Quartier: Quartier des Bains",
-        "Type: Exposition",
         "Vernissage: 2026-09-17T18:00",
         "Thématique: Art contemporain",
         "Artiste: Oskar Magescas",
@@ -1471,7 +1448,7 @@
       "starred": false,
       "publishOn": 1786990258414,
       "addedOn": 1786990258414,
-      "updatedOn": 1793701816566,
+      "updatedOn": 1798029037383,
       "imageDimensions": {
         "width": 6550,
         "height": 4912
@@ -1520,7 +1497,6 @@
       "tags": [
         "Thématique: Art contemporain",
         "Quartier: Quartier des Bains",
-        "Type: Exposition",
         "Vernissage: 2026-09-17T18:00",
         "Artiste: Antoine Philippon",
         "Artiste: Jacqueline Lecoq",
@@ -1554,7 +1530,7 @@
       "starred": false,
       "publishOn": 1786989395113,
       "addedOn": 1786989395113,
-      "updatedOn": 1798023824266,
+      "updatedOn": 1798029037941,
       "imageDimensions": {
         "width": 1950,
         "height": 1448
@@ -1604,7 +1580,6 @@
         "Thématique: Art contemporain",
         "Membre: MAMCO",
         "Sélection: Art en Vieille-Ville",
-        "Type: Événement",
         "Intervenante: Cindy Dulac",
         "Membre: SaSA – Site archéologique Saint-Antoine",
         "Date: 2026-09-16T18:45",
@@ -1631,7 +1606,7 @@
       "starred": false,
       "publishOn": 1786826254995,
       "addedOn": 1786826254995,
-      "updatedOn": 1794476610818,
+      "updatedOn": 1798029057468,
       "imageDimensions": {
         "width": 2657,
         "height": 1993
@@ -1682,7 +1657,6 @@
         "Membre: FMAC – Fonds d'art contemporain de la Ville de Genève",
         "Intervenants: Médiateur-trice et historien-ne de l'art du FMAC",
         "Date: 2026-09-20T15:00",
-        "Type: Événement",
         "Quartier: Quartier des Bains"
       ],
       "excerpt": "",
@@ -1702,7 +1676,7 @@
       "starred": false,
       "publishOn": 1786824947622,
       "addedOn": 1786824947622,
-      "updatedOn": 1792928617843,
+      "updatedOn": 1798029057527,
       "imageDimensions": {
         "width": 4000,
         "height": 2667
@@ -1751,7 +1725,6 @@
       "tags": [
         "Thématique: Art contemporain",
         "Quartier: Vieille-Ville",
-        "Type: Exposition",
         "Thématique: Art moderne",
         "Membre: Opera Gallery",
         "Artiste: Marc Chagall",
@@ -1785,7 +1758,7 @@
       "starred": false,
       "publishOn": 1786685634305,
       "addedOn": 1786685634305,
-      "updatedOn": 1787215706211,
+      "updatedOn": 1798029036364,
       "imageDimensions": {
         "width": 1028,
         "height": 1521
@@ -1833,12 +1806,10 @@
       ],
       "tags": [
         "Thématique: Art contemporain",
-        "Type: Solo show",
         "Artiste: Rammellzee",
         "Date: 2026-06-05/2026-09-21",
         "Membre: Galerie Sébastien Bertrand",
         "Quartier: Eaux-Vives",
-        "Parcours: Lionel Bovier",
         "Sélection: Hero"
       ],
       "excerpt": "",
@@ -1858,7 +1829,7 @@
       "starred": false,
       "publishOn": 1786685364902,
       "addedOn": 1786685364902,
-      "updatedOn": 1793702075265,
+      "updatedOn": 1798028971716,
       "imageDimensions": {
         "width": 1563,
         "height": 1042
@@ -1905,7 +1876,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Exposition",
         "Thématique: Art contemporain",
         "Artiste: Alfatih",
         "Artiste: Omar Ba",
@@ -1945,7 +1915,7 @@
       "starred": false,
       "publishOn": 1786683920980,
       "addedOn": 1786683920980,
-      "updatedOn": 1798023832010,
+      "updatedOn": 1798029036521,
       "imageDimensions": {
         "width": 3000,
         "height": 1318
@@ -1992,7 +1962,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Exposition",
         "Quartier: Carouge",
         "Artiste: Anne Breton",
         "Thématique: Céramique",
@@ -2018,7 +1987,7 @@
       "starred": false,
       "publishOn": 1786683535539,
       "addedOn": 1786683535539,
-      "updatedOn": 1786826755919,
+      "updatedOn": 1798029037104,
       "imageDimensions": {
         "width": 2500,
         "height": 2500
@@ -2070,7 +2039,6 @@
         "Artiste: Marius Margot",
         "Artiste: Vivianne van Singer",
         "Artiste: Vasilis Zografos",
-        "Type: Événement",
         "Date: 2026-09-18T12:00",
         "Sélection: Scène artistique suisse",
         "Thématique: Pratiques pluridisciplinaires",
@@ -2093,7 +2061,7 @@
       "starred": false,
       "publishOn": 1786369939867,
       "addedOn": 1786369939867,
-      "updatedOn": 1792928617941,
+      "updatedOn": 1798029056886,
       "imageDimensions": {
         "width": 1763,
         "height": 1173
@@ -2140,7 +2108,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Exposition",
         "Quartier: Carouge",
         "Thématique: Photographie",
         "Artiste: Richard Décaillet",
@@ -2170,7 +2137,7 @@
       "starred": false,
       "publishOn": 1786365457277,
       "addedOn": 1786365457277,
-      "updatedOn": 1798021821276,
+      "updatedOn": 1798029036763,
       "imageDimensions": {
         "width": 3840,
         "height": 2560
@@ -2218,7 +2185,6 @@
       "tags": [
         "Thématique: Art contemporain",
         "Membre: Olivier Varenne – Art Moderne & Contemporain",
-        "Type: Exposition",
         "Artiste: Jannis Kounellis",
         "Artiste: Julian Charrière",
         "Date: 2026-09-16/2026-10-31",
@@ -2243,7 +2209,7 @@
       "starred": false,
       "publishOn": 1786351723864,
       "addedOn": 1786351723864,
-      "updatedOn": 1792928617790,
+      "updatedOn": 1798029037069,
       "imageDimensions": {
         "width": 1314,
         "height": 1755
@@ -2292,7 +2258,6 @@
       "tags": [
         "Vernissage: 2026-09-17T18:00",
         "Membre: Xippas",
-        "Type: Solo show",
         "Artiste: Olaf Holzapfel",
         "Thématique: Art contemporain",
         "Date: 2026-09-18/2026-10-31",
@@ -2317,7 +2282,7 @@
       "starred": false,
       "publishOn": 1786350052871,
       "addedOn": 1786350052871,
-      "updatedOn": 1793702084664,
+      "updatedOn": 1798028971289,
       "imageDimensions": {
         "width": 768,
         "height": 512
@@ -2364,7 +2329,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Exposition",
         "Quartier: Vieille-Ville",
         "Date: 2026-09-18/2026-12-20",
         "Vernissage: 2026-09-17T18:00",
@@ -2388,7 +2352,7 @@
       "starred": false,
       "publishOn": 1786348974659,
       "addedOn": 1786348974659,
-      "updatedOn": 1792927876692,
+      "updatedOn": 1798029036635,
       "imageDimensions": {
         "width": 1650,
         "height": 1141
@@ -2438,7 +2402,6 @@
         "Thématique: Art contemporain",
         "Membre: MAMCO",
         "Sélection: Art en Vieille-Ville",
-        "Type: Événement",
         "Intervenante: Cindy Dulac",
         "Date: 2026-09-16T18:00",
         "Membre: SaSA – Site archéologique Saint-Antoine",
@@ -2465,7 +2428,7 @@
       "starred": false,
       "publishOn": 1786231103492,
       "addedOn": 1786231103492,
-      "updatedOn": 1794476671173,
+      "updatedOn": 1798029056332,
       "imageDimensions": {
         "width": 2657,
         "height": 1993
@@ -2512,7 +2475,6 @@
         "Studio Visit"
       ],
       "tags": [
-        "Type: Événement",
         "Quartier: Plainpalais",
         "Thématique: Art contemporain",
         "Lieu: Atelier Gustave Didelot",
@@ -2538,7 +2500,7 @@
       "starred": false,
       "publishOn": 1786229967222,
       "addedOn": 1786229967222,
-      "updatedOn": 1793702094047,
+      "updatedOn": 1798029056092,
       "imageDimensions": {
         "width": 2362,
         "height": 3543
@@ -2566,7 +2528,6 @@
         "Visite guidée"
       ],
       "tags": [
-        "Type: Événement",
         "Membre: Xippas",
         "Artiste: Olaf Holzapfel",
         "Intervenante: Marion Festal",
@@ -2592,7 +2553,7 @@
       "starred": false,
       "publishOn": 1786228876712,
       "addedOn": 1786228876712,
-      "updatedOn": 1792929199474,
+      "updatedOn": 1798029056387,
       "imageDimensions": {
         "width": 678,
         "height": 452
@@ -2620,14 +2581,12 @@
         "Visite guidée"
       ],
       "tags": [
-        "Type: Événement",
         "Membre: Xippas",
         "Thématique: Art contemporain",
         "Artiste: Olaf Holzapfel",
         "Date: 2026-09-17T17:30",
         "Thématique: Pratiques pluridisciplinaires",
-        "Quartier: Quartier des Bains",
-        "Parcours: Lionel Bovier"
+        "Quartier: Quartier des Bains"
       ],
       "excerpt": "",
       "location": {
@@ -2646,7 +2605,7 @@
       "starred": false,
       "publishOn": 1786228119365,
       "addedOn": 1786228119365,
-      "updatedOn": 1792929313227,
+      "updatedOn": 1798029055643,
       "imageDimensions": {
         "width": 1468,
         "height": 1418
@@ -2697,7 +2656,6 @@
         "Quartier: Plan-les-Ouates",
         "Thématique: Art contemporain",
         "Artiste: Séverin Guelpa",
-        "Type: Exposition",
         "Date: 2026-09-18/2026-10-23",
         "Vernissage: 2026-09-18T18:00",
         "Sélection: Scène artistique suisse",
@@ -2720,7 +2678,7 @@
       "starred": false,
       "publishOn": 1786093817118,
       "addedOn": 1786093817118,
-      "updatedOn": 1792928165833,
+      "updatedOn": 1798029037206,
       "imageDimensions": {
         "width": 1280,
         "height": 914
@@ -2767,7 +2725,6 @@
         "Studio Visit"
       ],
       "tags": [
-        "Type: Événement",
         "Membre: Usine Kugler",
         "Quartier: Jonction",
         "Thématique: Art contemporain",
@@ -2792,7 +2749,7 @@
       "starred": false,
       "publishOn": 1785801712130,
       "addedOn": 1785801712130,
-      "updatedOn": 1792927876593,
+      "updatedOn": 1798029057235,
       "imageDimensions": {
         "width": 1600,
         "height": 1200
@@ -2838,7 +2795,6 @@
         "Talk"
       ],
       "tags": [
-        "Type: Événement",
         "Membre: Xippas",
         "Thématique: Art contemporain",
         "Lieu: Villa du Parc",
@@ -2865,7 +2821,7 @@
       "starred": false,
       "publishOn": 1785801027302,
       "addedOn": 1785801027302,
-      "updatedOn": 1793017064207,
+      "updatedOn": 1798029057564,
       "imageDimensions": {
         "width": 1920,
         "height": 1440
@@ -2922,7 +2878,6 @@
         "Artiste: Paul Fritz",
         "Artiste: Kairaan Kika",
         "Artiste: Hugo Langlade",
-        "Type: Événement",
         "Date:2026-09-18T18:30",
         "Thématique: Vidéo et arts numériques",
         "Quartier: Lancy"
@@ -2944,7 +2899,7 @@
       "starred": false,
       "publishOn": 1785800078466,
       "addedOn": 1785800078466,
-      "updatedOn": 1792928368473,
+      "updatedOn": 1798029056923,
       "imageDimensions": {
         "width": 1666,
         "height": 2500
@@ -3049,7 +3004,6 @@
       ],
       "tags": [
         "Membre: Forde",
-        "Type: Événement",
         "Artiste: Salomé Engel",
         "Artiste: Clara Roumégoux",
         "Artiste: Niels Hung",
@@ -3077,7 +3031,7 @@
       "starred": false,
       "publishOn": 1785710833796,
       "addedOn": 1785710833796,
-      "updatedOn": 1785711585328,
+      "updatedOn": 1798029055778,
       "imageDimensions": {
         "width": 480,
         "height": 640
@@ -3105,7 +3059,6 @@
         "Studio Visit"
       ],
       "tags": [
-        "Type: Événement",
         "Membre: Usine Kugler",
         "Quartier: Jonction",
         "Thématique: Art contemporain",
@@ -3131,7 +3084,7 @@
       "starred": false,
       "publishOn": 1785710279227,
       "addedOn": 1785710279227,
-      "updatedOn": 1792928165128,
+      "updatedOn": 1798029056992,
       "imageDimensions": {
         "width": 4032,
         "height": 3024
@@ -3177,7 +3130,6 @@
         "Studio Visit"
       ],
       "tags": [
-        "Type: Événement",
         "Membre: Usine Kugler",
         "Quartier: Jonction",
         "Thématique: Art contemporain",
@@ -3202,7 +3154,7 @@
       "starred": false,
       "publishOn": 1785709814905,
       "addedOn": 1785709814905,
-      "updatedOn": 1792927876857,
+      "updatedOn": 1798029057085,
       "imageDimensions": {
         "width": 4032,
         "height": 3024
@@ -3248,7 +3200,6 @@
         "Studio Visit"
       ],
       "tags": [
-        "Type: Événement",
         "Membre: Usine Kugler",
         "Quartier: Jonction",
         "Artiste: Tami Ichino",
@@ -3273,7 +3224,7 @@
       "starred": false,
       "publishOn": 1785708922694,
       "addedOn": 1785708922694,
-      "updatedOn": 1792927876356,
+      "updatedOn": 1798029056300,
       "imageDimensions": {
         "width": 2500,
         "height": 1667
@@ -3323,7 +3274,6 @@
         "Membre: Musée Barbier-Mueller",
         "Quartier: Vieille-Ville",
         "Date: 2026-09-20T11:00",
-        "Type: Événement",
         "Thématique: Sculpture et installation"
       ],
       "excerpt": "",
@@ -3343,7 +3293,7 @@
       "starred": false,
       "publishOn": 1785708275116,
       "addedOn": 1785708275116,
-      "updatedOn": 1792927969069,
+      "updatedOn": 1798029055431,
       "imageDimensions": {
         "width": 2048,
         "height": 1638
@@ -3392,7 +3342,6 @@
       "tags": [
         "Membre: Kreëmart",
         "Artiste: Rachel Marks",
-        "Type: Événement",
         "Date: 2026-09-19T18:00",
         "Sélection: Scène émergente",
         "Thématique: Pratiques pluridisciplinaires"
@@ -3414,7 +3363,7 @@
       "starred": false,
       "publishOn": 1785707881377,
       "addedOn": 1785707881377,
-      "updatedOn": 1792928165627,
+      "updatedOn": 1798029056842,
       "imageDimensions": {
         "width": 2560,
         "height": 1440
@@ -3459,7 +3408,6 @@
       ],
       "tags": [
         "Thématique: Céramique",
-        "Type: Exposition",
         "Quartier: Chêne-Bourg",
         "Artiste: Rachel Labastie",
         "Artiste: Robert Montgomery",
@@ -3485,7 +3433,7 @@
       "starred": false,
       "publishOn": 1785417641800,
       "addedOn": 1785417641800,
-      "updatedOn": 1793702134751,
+      "updatedOn": 1798029036547,
       "imageDimensions": {
         "width": 2312,
         "height": 1734
@@ -3533,7 +3481,6 @@
       ],
       "tags": [
         "Thématique: Céramique",
-        "Type: Exposition",
         "Membre: Espace_L",
         "Thématique: Art contemporain",
         "Date: 2026-09-17/2026-10-24",
@@ -3564,7 +3511,7 @@
       "starred": false,
       "publishOn": 1785417338667,
       "addedOn": 1785417338667,
-      "updatedOn": 1792928617680,
+      "updatedOn": 1798029036823,
       "imageDimensions": {
         "width": 2429,
         "height": 1622
@@ -3615,7 +3562,6 @@
         "Quartier: Carouge",
         "Date: 2026-09-19/2026-09-27",
         "Vernissage: 2026-09-19T11:30",
-        "Type: Exposition",
         "Artiste: Sandrine Ramona",
         "Artiste: Chris Murner",
         "Sélection: Parcours Céramique Carouge",
@@ -3638,7 +3584,7 @@
       "starred": false,
       "publishOn": 1785416253781,
       "addedOn": 1785416253781,
-      "updatedOn": 1786360504636,
+      "updatedOn": 1798029037413,
       "imageDimensions": {
         "width": 1417,
         "height": 945
@@ -3689,7 +3635,6 @@
         "Quartier: Carouge",
         "Date: 2026-09-19/2026-09-27",
         "Vernissage: 2026-09-19T11:30",
-        "Type: Solo show",
         "Artiste: Linda Ouhbi",
         "Membre: Poesis",
         "Sélection: Parcours Céramique Carouge"
@@ -3711,7 +3656,7 @@
       "starred": false,
       "publishOn": 1785360475156,
       "addedOn": 1785360475156,
-      "updatedOn": 1785697294992,
+      "updatedOn": 1798028971898,
       "imageDimensions": {
         "width": 1855,
         "height": 1236
@@ -3761,7 +3706,6 @@
         "Quartier: Carouge",
         "Date: 2026-09-19/2026-09-27",
         "Vernissage: 2026-09-19T11:30",
-        "Type: Solo show",
         "Membre: NOV Gallery",
         "Artiste: Natascha Madeiski",
         "Sélection: Parcours Céramique Carouge"
@@ -3783,7 +3727,7 @@
       "starred": false,
       "publishOn": 1785359986682,
       "addedOn": 1785359986682,
-      "updatedOn": 1785698752502,
+      "updatedOn": 1798028971599,
       "imageDimensions": {
         "width": 3024,
         "height": 4032
@@ -3835,7 +3779,6 @@
         "Date: 2026-09-19/2026-09-27",
         "Vernissage: 2026-09-19T11:30",
         "Thématique: Photographie",
-        "Type: Exposition",
         "Membre: Espace Jörg Brockmann",
         "Artiste: Youlichka Fioramonti",
         "Artiste: Jörg Brockmann",
@@ -3858,7 +3801,7 @@
       "starred": false,
       "publishOn": 1785359187398,
       "addedOn": 1785359187398,
-      "updatedOn": 1785488306702,
+      "updatedOn": 1798029037734,
       "imageDimensions": {
         "width": 4032,
         "height": 3024
@@ -3906,7 +3849,6 @@
       ],
       "tags": [
         "Thématique: Céramique",
-        "Type: Solo show",
         "Quartier: Carouge",
         "Membre: Atelier Nicolas Perrottet",
         "Artiste: Léonie Chauchat",
@@ -3931,7 +3873,7 @@
       "starred": false,
       "publishOn": 1785358548203,
       "addedOn": 1785358548203,
-      "updatedOn": 1785686855968,
+      "updatedOn": 1798028971778,
       "imageDimensions": {
         "width": 4032,
         "height": 3024
@@ -3979,7 +3921,6 @@
       ],
       "tags": [
         "Thématique: Céramique",
-        "Type: Solo show",
         "Thématique: Art contemporain",
         "Membre: Les Insolites",
         "Quartier: Carouge",
@@ -4006,7 +3947,7 @@
       "starred": false,
       "publishOn": 1785357911137,
       "addedOn": 1785357911137,
-      "updatedOn": 1792927969223,
+      "updatedOn": 1798028970558,
       "imageDimensions": {
         "width": 6720,
         "height": 4480
@@ -4053,7 +3994,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Exposition",
         "Thématique: Céramique",
         "Membre: Musée Barbier-Mueller",
         "Quartier: Vieille-Ville",
@@ -4080,7 +4020,7 @@
       "starred": false,
       "publishOn": 1785357575955,
       "addedOn": 1785357575955,
-      "updatedOn": 1792927969336,
+      "updatedOn": 1798029037643,
       "imageDimensions": {
         "width": 6047,
         "height": 7559
@@ -4127,7 +4067,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Solo show",
         "Thématique: Art contemporain",
         "Artiste: Dia al-Azzawi",
         "Membre:  La Galerie 38",
@@ -4155,7 +4094,7 @@
       "starred": false,
       "publishOn": 1785277285132,
       "addedOn": 1785277285132,
-      "updatedOn": 1792928617730,
+      "updatedOn": 1798028971870,
       "imageDimensions": {
         "width": 1600,
         "height": 1014
@@ -4206,7 +4145,6 @@
         "Thématique: Art contemporain",
         "Quartier: Jonction",
         "Lieu: Usine Kugler",
-        "Type: Exposition",
         "Date: 2026-09-09/2026-09-20",
         "Sélection: Scène émergente",
         "Thématique: Pratiques pluridisciplinaires"
@@ -4228,7 +4166,7 @@
       "starred": false,
       "publishOn": 1785276075121,
       "addedOn": 1785276075121,
-      "updatedOn": 1798021833101,
+      "updatedOn": 1798029036291,
       "imageDimensions": {
         "width": 2800,
         "height": 1868
@@ -4274,7 +4212,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Solo show",
         "Membre: Usine Kugler",
         "Thématique: Art contemporain",
         "Artiste: Aldo Locatelli",
@@ -4282,8 +4219,7 @@
         "Quartier: Jonction",
         "Vernissage: 2026-09-16T18:00",
         "Thématique: Peinture et dessin",
-        "Thématique: Pratiques pluridisciplinaires",
-        "Parcours: Lionel Bovier"
+        "Thématique: Pratiques pluridisciplinaires"
       ],
       "excerpt": "",
       "location": {
@@ -4302,7 +4238,7 @@
       "starred": false,
       "publishOn": 1785274891309,
       "addedOn": 1785274891309,
-      "updatedOn": 1797946106202,
+      "updatedOn": 1798029363715,
       "imageDimensions": {
         "width": 2600,
         "height": 1733
@@ -4349,7 +4285,6 @@
       ],
       "tags": [
         "Membre: Kreëmart",
-        "Type: Solo show",
         "Artiste: Rachel Marks",
         "Date: 2026-09-16/2027-07-19",
         "Sélection: Scène émergente",
@@ -4372,7 +4307,7 @@
       "starred": false,
       "publishOn": 1785274127210,
       "addedOn": 1785274127210,
-      "updatedOn": 1793702144339,
+      "updatedOn": 1798028971747,
       "imageDimensions": {
         "width": 2560,
         "height": 1440
@@ -4419,7 +4354,6 @@
         "Thématique: Art contemporain",
         "Membre: Ormond Editions",
         "Artiste: Jérémy Bajulaz",
-        "Type: Événement",
         "Date: 2026-09-19T15:00",
         "Thématique: Peinture et dessin",
         "Quartier: Eaux-Vives",
@@ -4442,7 +4376,7 @@
       "starred": false,
       "publishOn": 1785273385742,
       "addedOn": 1785273385742,
-      "updatedOn": 1793702150661,
+      "updatedOn": 1798029055878,
       "imageDimensions": {
         "width": 952,
         "height": 710
@@ -4490,7 +4424,6 @@
       ],
       "tags": [
         "Quartier: Vieille-Ville",
-        "Type: Solo show",
         "Thématique: Art contemporain",
         "Thématique: Art textile",
         "Artiste: Roméo Mivekannin",
@@ -4517,7 +4450,7 @@
       "starred": false,
       "publishOn": 1785272480475,
       "addedOn": 1785272480475,
-      "updatedOn": 1792928165419,
+      "updatedOn": 1798028970898,
       "imageDimensions": {
         "width": 1510,
         "height": 1600
@@ -4565,7 +4498,6 @@
       ],
       "tags": [
         "Quartier: Vieille-Ville",
-        "Type: Exposition",
         "Membre: De Jonckheere",
         "Date: 2026-09-16/2026-11-04",
         "Vernissage: 2026-09-16T16:00",
@@ -4589,7 +4521,7 @@
       "starred": false,
       "publishOn": 1785271957995,
       "addedOn": 1785271957995,
-      "updatedOn": 1797952284765,
+      "updatedOn": 1798029037908,
       "imageDimensions": {
         "width": 2289,
         "height": 1499
@@ -4638,7 +4570,6 @@
       "tags": [
         "Quartier: Vieille-Ville",
         "Membre: MAH – Musée d’Art et d’Histoire de Genève",
-        "Type: Exposition",
         "Date: 2026-04-03/2030-07-01",
         "Artiste: Ugo Rondinone",
         "Sélection: Art en Vieille-Ville",
@@ -4661,7 +4592,7 @@
       "starred": false,
       "publishOn": 1785266926043,
       "addedOn": 1785266926043,
-      "updatedOn": 1792928165529,
+      "updatedOn": 1798029037473,
       "imageDimensions": {
         "width": 2560,
         "height": 1440
@@ -4711,7 +4642,6 @@
         "Quartier: Vieille-Ville",
         "Membre: MAH – Musée d’Art et d’Histoire de Genève",
         "Thématique: Art contemporain",
-        "Type: Exposition",
         "Artiste: Jakob Lena Knebl",
         "Date: 2026-07-04/2030-07-01",
         "Sélection: Art en Vieille-Ville"
@@ -4733,7 +4663,7 @@
       "starred": false,
       "publishOn": 1785266651867,
       "addedOn": 1785266651867,
-      "updatedOn": 1785686088696,
+      "updatedOn": 1798029037442,
       "imageDimensions": {
         "width": 2560,
         "height": 1440
@@ -4783,7 +4713,6 @@
         "Quartier: Vieille-Ville",
         "Membre: MAH – Musée d’Art et d’Histoire de Genève",
         "Thématique: Art contemporain",
-        "Type: Exposition",
         "Artiste: Wim Delvoye",
         "Date: 2026-06-16/2030-06-01",
         "Sélection: Art en Vieille-Ville",
@@ -4806,7 +4735,7 @@
       "starred": false,
       "publishOn": 1785266148402,
       "addedOn": 1785266148402,
-      "updatedOn": 1793702157311,
+      "updatedOn": 1798029036796,
       "imageDimensions": {
         "width": 2560,
         "height": 1440
@@ -4856,7 +4785,6 @@
         "Quartier: Vieille-Ville",
         "Membre: MAH – Musée d’Art et d’Histoire de Genève",
         "Thématique: Art contemporain",
-        "Type: Exposition",
         "Artiste: Daniel Dewar",
         "Artiste: Grégory Gicquel",
         "Date: 2026-07-16/2030-07-16",
@@ -4879,7 +4807,7 @@
       "starred": false,
       "publishOn": 1785254855637,
       "addedOn": 1785254855637,
-      "updatedOn": 1786977381052,
+      "updatedOn": 1798029037349,
       "imageDimensions": {
         "width": 505,
         "height": 721
@@ -4929,7 +4857,6 @@
         "Quartier: Vieille-Ville",
         "Thématique: Art contemporain",
         "Membre: MAH – Musée d’Art et d’Histoire de Genève",
-        "Type: Exposition",
         "Date: 2026-01-30/2026-10-25",
         "Artiste: John M Armleder",
         "Artiste: Olivier Mosset",
@@ -4979,7 +4906,7 @@
       "starred": false,
       "publishOn": 1785254093749,
       "addedOn": 1785254093749,
-      "updatedOn": 1785685743711,
+      "updatedOn": 1798029036130,
       "imageDimensions": {
         "width": 605,
         "height": 769
@@ -5028,7 +4955,6 @@
       "tags": [
         "Membre: MABE Gallery",
         "Quartier: Vieille-Ville",
-        "Type: Solo show",
         "Artiste: Gisèle Bonin",
         "Date: 2026-09-16/2026-10-03",
         "Vernissage: 2026-09-16T16:00",
@@ -5052,7 +4978,7 @@
       "starred": false,
       "publishOn": 1785253296379,
       "addedOn": 1785253296379,
-      "updatedOn": 1792927876508,
+      "updatedOn": 1798028970836,
       "imageDimensions": {
         "width": 3658,
         "height": 2590
@@ -5102,7 +5028,6 @@
         "Thématique: Art contemporain",
         "Membre: Galerie Mezzanin",
         "Artiste: Lou Masduraud",
-        "Type: Exposition",
         "Date: 2026-09-18/2026-11-07",
         "Vernissage: 2026-09-17T18:00",
         "Sélection: Nuit des Bains",
@@ -5127,7 +5052,7 @@
       "starred": false,
       "publishOn": 1785252808179,
       "addedOn": 1785252808179,
-      "updatedOn": 1793702166779,
+      "updatedOn": 1798029037289,
       "imageDimensions": {
         "width": 2990,
         "height": 3997
@@ -5174,7 +5099,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Exposition",
         "Membre: Wisteria",
         "Thématique: Art contemporain",
         "Vernissage: 2026-09-16T18:00",
@@ -5212,7 +5136,7 @@
       "starred": false,
       "publishOn": 1785252152442,
       "addedOn": 1785252152442,
-      "updatedOn": 1792928368528,
+      "updatedOn": 1798029037835,
       "imageDimensions": {
         "width": 3300,
         "height": 2200
@@ -5260,7 +5184,6 @@
       "tags": [
         "Quartier: Carouge",
         "Thématique: Céramique",
-        "Type: Exposition",
         "Date: 2026-09-19/2026-09-27",
         "Vernissage: 2026-09-19T11:30",
         "Lieu: Maison Pertin",
@@ -5284,7 +5207,7 @@
       "starred": false,
       "publishOn": 1785251753825,
       "addedOn": 1785251753825,
-      "updatedOn": 1797947026254,
+      "updatedOn": 1798029037610,
       "imageDimensions": {
         "width": 2950,
         "height": 1969
@@ -5314,7 +5237,6 @@
       "tags": [
         "Quartier: Carouge",
         "Thématique: Céramique",
-        "Type: Exposition",
         "Lieu: Hotel Ibis Styles Carouge",
         "Date: 2026-09-19/2026-09-27",
         "Vernissage: 2026-09-19T11:30",
@@ -5338,7 +5260,7 @@
       "starred": false,
       "publishOn": 1785251368764,
       "addedOn": 1785251368764,
-      "updatedOn": 1797947037265,
+      "updatedOn": 1798029037547,
       "imageDimensions": {
         "width": 2000,
         "height": 1333
@@ -5369,7 +5291,6 @@
         "Quartier: Carouge",
         "Thématique: Art contemporain",
         "Membre:  Atelier Maison Potter",
-        "Type: Solo show",
         "Artiste: Marie Gueydon de Dives",
         "Thématique: Céramique",
         "Vernissage: 2026-09-19T11:30",
@@ -5394,7 +5315,7 @@
       "starred": false,
       "publishOn": 1785250918918,
       "addedOn": 1785250918918,
-      "updatedOn": 1792927968961,
+      "updatedOn": 1798028970429,
       "imageDimensions": {
         "width": 2495,
         "height": 1667
@@ -5442,7 +5363,6 @@
       ],
       "tags": [
         "Quartier: Carouge",
-        "Type: Exposition",
         "Artiste: Vanessa Riera",
         "Artiste: Carla da Silva",
         "Thématique: Art contemporain",
@@ -5469,7 +5389,7 @@
       "starred": false,
       "publishOn": 1785250327475,
       "addedOn": 1785250327475,
-      "updatedOn": 1797952353986,
+      "updatedOn": 1798029036671,
       "imageDimensions": {
         "width": 1620,
         "height": 1080
@@ -5497,7 +5417,6 @@
         "Autre"
       ],
       "tags": [
-        "Type: Événement",
         "Membre: Collection du Crest",
         "Quartier: Jussy",
         "Date: 2026-09-19T10:00",
@@ -5521,7 +5440,7 @@
       "starred": false,
       "publishOn": 1785148683617,
       "addedOn": 1785148683617,
-      "updatedOn": 1792927969582,
+      "updatedOn": 1798029057192,
       "imageDimensions": {
         "width": 2700,
         "height": 1800
@@ -5568,7 +5487,6 @@
         "Studio Visit"
       ],
       "tags": [
-        "Type: Événement",
         "Membre: Wilde",
         "Thématique: Art contemporain",
         "Artiste: Carmen Perrin",
@@ -5595,7 +5513,7 @@
       "starred": false,
       "publishOn": 1785147803681,
       "addedOn": 1785147803681,
-      "updatedOn": 1792928165865,
+      "updatedOn": 1798029055686,
       "imageDimensions": {
         "width": 2847,
         "height": 1900
@@ -5952,7 +5870,6 @@
         "Membre: HiFlow",
         "Quartier: Plan-les-Ouates",
         "Thématique: Art contemporain",
-        "Type: Événement",
         "Artiste: Séverin Guelpa",
         "Date: 2026-09-18T20:30",
         "Sélection: Scène artistique suisse",
@@ -5975,7 +5892,7 @@
       "starred": false,
       "publishOn": 1784669304400,
       "addedOn": 1784669304400,
-      "updatedOn": 1792928165564,
+      "updatedOn": 1798029056604,
       "imageDimensions": {
         "width": 1600,
         "height": 1128
@@ -6025,7 +5942,6 @@
         "Thématique: Art contemporain",
         "Quartier: Vieille-Ville",
         "Membre: Galerie Sonia Zannettacci",
-        "Type: Événement",
         "Intervenante: Carmen Campo Real",
         "Date: 2026-09-17T11:30",
         "Lieu: Ciné 17"
@@ -6047,7 +5963,7 @@
       "starred": false,
       "publishOn": 1784668191973,
       "addedOn": 1784668191973,
-      "updatedOn": 1787140822435,
+      "updatedOn": 1798029057022,
       "imageDimensions": {
         "width": 1275,
         "height": 955
@@ -6076,7 +5992,6 @@
       ],
       "tags": [
         "Membre: Galerie Papiers Gras",
-        "Type: Solo show",
         "Artiste: Pierre La Police",
         "Date: 2026-09-16/2026-10-10",
         "Vernissage: 2026-09-16T18:00",
@@ -6100,7 +6015,7 @@
       "starred": false,
       "publishOn": 1784309145907,
       "addedOn": 1784309145907,
-      "updatedOn": 1792928316365,
+      "updatedOn": 1798028971564,
       "imageDimensions": {
         "width": 1890,
         "height": 1375
@@ -6149,7 +6064,6 @@
       "tags": [
         "Membre: Zabriskie",
         "Quartier: Plainpalais",
-        "Type: Exposition",
         "Thématique: Art contemporain",
         "Artiste: Paul Hutzli",
         "Artiste: Virginie Jemmely",
@@ -6175,7 +6089,7 @@
       "starred": false,
       "publishOn": 1784308678037,
       "addedOn": 1784308678037,
-      "updatedOn": 1792927510720,
+      "updatedOn": 1798029037805,
       "imageDimensions": {
         "width": 1148,
         "height": 758
@@ -6227,7 +6141,6 @@
         "Thématique: Céramique",
         "Date: 2026-09-19/2026-09-27",
         "Lieu: Halles de la Fonderie",
-        "Type: Solo show",
         "Artiste: Laure Gonthier",
         "Vernissage: 2026-09-19T11:30",
         "Sélection: Parcours Céramique Carouge",
@@ -6251,7 +6164,7 @@
       "starred": false,
       "publishOn": 1784308429897,
       "addedOn": 1784308429897,
-      "updatedOn": 1792928165712,
+      "updatedOn": 1798028971932,
       "imageDimensions": {
         "width": 4134,
         "height": 2756
@@ -6285,7 +6198,6 @@
         "Date: 2026-09-19/2026-09-27",
         "Artiste: Sixtine Jacquart",
         "Lieu: Halles de la Fonderie",
-        "Type: Solo show",
         "Vernissage: 2026-09-19T11:00",
         "Sélection: Parcours Céramique Carouge",
         "Thématique: Pratiques pluridisciplinaires"
@@ -6307,7 +6219,7 @@
       "starred": false,
       "publishOn": 1784308009478,
       "addedOn": 1784308009478,
-      "updatedOn": 1792928165926,
+      "updatedOn": 1798028971054,
       "imageDimensions": {
         "width": 2650,
         "height": 1767
@@ -6335,7 +6247,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Exposition",
         "Membre: Fondation Bruckner",
         "Quartier: Carouge",
         "Artiste: Ninon Hivert",
@@ -6363,7 +6274,7 @@
       "starred": false,
       "publishOn": 1784307475042,
       "addedOn": 1784307475042,
-      "updatedOn": 1793702228799,
+      "updatedOn": 1798029036735,
       "imageDimensions": {
         "width": 3831,
         "height": 2873
@@ -6391,7 +6302,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Exposition",
         "Quartier: Vieille-Ville",
         "Membre: Galerie Rosa Turetsky",
         "Thématique: Art contemporain",
@@ -6423,7 +6333,7 @@
       "starred": false,
       "publishOn": 1784307051700,
       "addedOn": 1784307051700,
-      "updatedOn": 1792927665503,
+      "updatedOn": 1798029037968,
       "imageDimensions": {
         "width": 5197,
         "height": 3467
@@ -6470,7 +6380,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Solo show",
         "Quartier: Quartier des Bains",
         "Vernissage: 2026-09-17T18:00",
         "Artiste: Jan Steenman",
@@ -6498,7 +6407,7 @@
       "starred": false,
       "publishOn": 1784305484277,
       "addedOn": 1784305484277,
-      "updatedOn": 1792927969116,
+      "updatedOn": 1798028970705,
       "imageDimensions": {
         "width": 2976,
         "height": 1830
@@ -6545,7 +6454,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Solo show",
         "Artiste: Lilian Bourgeat",
         "Membre: Galerie Lange + Pult",
         "Thématique: Art contemporain",
@@ -6572,7 +6480,7 @@
       "starred": false,
       "publishOn": 1784304947556,
       "addedOn": 1784304947556,
-      "updatedOn": 1793702238371,
+      "updatedOn": 1798028970755,
       "imageDimensions": {
         "width": 2338,
         "height": 3508
@@ -6619,7 +6527,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Exposition",
         "Artiste: Capucine Pageron",
         "Membre: Galerie Séries Rares",
         "Thématique: Céramique",
@@ -6646,7 +6553,7 @@
       "starred": false,
       "publishOn": 1784303082537,
       "addedOn": 1784303082537,
-      "updatedOn": 1792927876829,
+      "updatedOn": 1798029037174,
       "imageDimensions": {
         "width": 2361,
         "height": 1571
@@ -6693,7 +6600,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Exposition",
         "Thématique: Art contemporain",
         "Quartier: Vieille-Ville",
         "Membre: Galerie Sonia Zannettacci",
@@ -6729,7 +6635,7 @@
       "starred": false,
       "publishOn": 1784302444151,
       "addedOn": 1784302444151,
-      "updatedOn": 1798021844787,
+      "updatedOn": 1798029036863,
       "imageDimensions": {
         "width": 2291,
         "height": 3115
@@ -6776,7 +6682,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Solo show",
         "Thématique: Céramique",
         "Artiste: Dita Cossio",
         "Quartier: Lancy",
@@ -6804,7 +6709,7 @@
       "starred": false,
       "publishOn": 1784301876814,
       "addedOn": 1784301876814,
-      "updatedOn": 1792927968876,
+      "updatedOn": 1798028970611,
       "imageDimensions": {
         "width": 1536,
         "height": 1024
@@ -6836,8 +6741,7 @@
         "Date: 2026-09-19T14:30",
         "Thématique: Art contemporain",
         "Lieu: Bibliothèque de Genève",
-        "Quartier: Centre",
-        "Parcours: Mighela Shama"
+        "Quartier: Centre"
       ],
       "excerpt": "",
       "location": {
@@ -6856,7 +6760,7 @@
       "starred": false,
       "publishOn": 1784153440453,
       "addedOn": 1784153440453,
-      "updatedOn": 1793631385574,
+      "updatedOn": 1798028952917,
       "imageDimensions": {
         "width": 2846,
         "height": 2000
@@ -6884,7 +6788,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Solo show",
         "Quartier: Jonction",
         "Membre: Le Labo",
         "Thématique: Céramique",
@@ -6893,8 +6796,7 @@
         "Date: 2026-09-16/2026-10-31",
         "Vernissage: 2026-09-16T17:00",
         "Sélection: Parcours Céramique Carouge",
-        "Thématique: Pratiques pluridisciplinaires",
-        "Parcours: Lionel Bovier"
+        "Thématique: Pratiques pluridisciplinaires"
       ],
       "excerpt": "",
       "location": {
@@ -6913,7 +6815,7 @@
       "starred": false,
       "publishOn": 1784151475193,
       "addedOn": 1784151475193,
-      "updatedOn": 1792929751258,
+      "updatedOn": 1798028971203,
       "imageDimensions": {
         "width": 3543,
         "height": 2531
@@ -6960,7 +6862,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Exposition",
         "Membre: Galerie Latham",
         "Artiste: Alessandro Mendini",
         "Artiste: Henri Navarre",
@@ -6991,7 +6892,7 @@
       "starred": false,
       "publishOn": 1784150598383,
       "addedOn": 1784150598383,
-      "updatedOn": 1798023839702,
+      "updatedOn": 1798029037238,
       "imageDimensions": {
         "width": 2535,
         "height": 2535
@@ -7037,7 +6938,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Solo show",
         "Quartier: Vieille-Ville",
         "Membre: Art Resonance Gallery",
         "Thématique: Céramique",
@@ -7065,7 +6965,7 @@
       "starred": false,
       "publishOn": 1784150027852,
       "addedOn": 1784150027852,
-      "updatedOn": 1793702276646,
+      "updatedOn": 1798028971098,
       "imageDimensions": {
         "width": 5108,
         "height": 3405
@@ -7112,7 +7012,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Solo show",
         "Thématique: Art contemporain",
         "Membre: Galerie Polomarco",
         "Quartier: Vieille-Ville",
@@ -7121,9 +7020,7 @@
         "Date: 2026-09-14/2026-10-18",
         "Vernissage: 2026-09-16T18:00",
         "Sélection: Art en Vieille-Ville",
-        "Thématique: Vidéo et arts numériques",
-        "Parcours: Mighela Shama",
-        "Parcours: Pipilotti Rist"
+        "Thématique: Vidéo et arts numériques"
       ],
       "excerpt": "",
       "location": {
@@ -7142,7 +7039,7 @@
       "starred": false,
       "publishOn": 1784148642310,
       "addedOn": 1784148642310,
-      "updatedOn": 1793702286156,
+      "updatedOn": 1798028971240,
       "imageDimensions": {
         "width": 2560,
         "height": 1440
@@ -7189,7 +7086,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Solo show",
         "Membre: Atelier Galerie Kaolin",
         "Quartier: Carouge",
         "Artiste: Fabienne Guyomarch",
@@ -7217,7 +7113,7 @@
       "starred": false,
       "publishOn": 1784147184314,
       "addedOn": 1784147184314,
-      "updatedOn": 1792927969606,
+      "updatedOn": 1798028971464,
       "imageDimensions": {
         "width": 4032,
         "height": 3024
@@ -7267,7 +7163,6 @@
         "Vernissage: 2026-09-16T18:00",
         "Membre: Gutknecht Gallery",
         "Quartier: Vieille-Ville",
-        "Type: Solo show",
         "Artiste: Cédric Delsaux",
         "Thématique: Photographie",
         "Date: 2026-09-16/2026-10-31",
@@ -7290,7 +7185,7 @@
       "starred": false,
       "publishOn": 1784146335766,
       "addedOn": 1784146335766,
-      "updatedOn": 1786453246096,
+      "updatedOn": 1798028971155,
       "imageDimensions": {
         "width": 2600,
         "height": 1950
@@ -7337,7 +7232,6 @@
         "Talk"
       ],
       "tags": [
-        "Type: Événement",
         "Membre: De Jonckheere",
         "Quartier: Vieille-Ville",
         "Date: 2026-09-16T18:00",
@@ -7361,7 +7255,7 @@
       "starred": false,
       "publishOn": 1783982171859,
       "addedOn": 1783982171859,
-      "updatedOn": 1792927877032,
+      "updatedOn": 1798029057156,
       "imageDimensions": {
         "width": 1800,
         "height": 1191
@@ -7411,7 +7305,6 @@
         "Membre: Centre de la photographie Genève",
         "Thématique: Photographie",
         "Quartier: Quartier des Bains",
-        "Type: Événement",
         "Date: 2026-09-17T18:30",
         "Artiste: Estelle Blaschke",
         "Artiste: Max Bonhomme",
@@ -7443,7 +7336,7 @@
       "starred": false,
       "publishOn": 1783978894150,
       "addedOn": 1783978894150,
-      "updatedOn": 1792927510928,
+      "updatedOn": 1798029056267,
       "imageDimensions": {
         "width": 1000,
         "height": 563
@@ -7495,7 +7388,6 @@
         "Artiste: Sylvia Sleigh",
         "Lieu: Musée Rath",
         "Quartier: Centre",
-        "Type: Événement",
         "Date: 2026-09-17T18:00"
       ],
       "excerpt": "",
@@ -7515,7 +7407,7 @@
       "starred": false,
       "publishOn": 1783978204794,
       "addedOn": 1783978204794,
-      "updatedOn": 1785680396170,
+      "updatedOn": 1798029056727,
       "imageDimensions": {
         "width": 638,
         "height": 850
@@ -7550,7 +7442,6 @@
         "Artiste: Noëlle Reymond",
         "Date: 2026-09-17T18:30",
         "Quartier: Centre",
-        "Type: Événement",
         "Sélection: Scène artistique suisse"
       ],
       "excerpt": "",
@@ -7570,7 +7461,7 @@
       "starred": false,
       "publishOn": 1783967670385,
       "addedOn": 1783967670385,
-      "updatedOn": 1792927510550,
+      "updatedOn": 1798029056955,
       "imageDimensions": {
         "width": 480,
         "height": 640
@@ -7598,7 +7489,6 @@
         "Visite guidée"
       ],
       "tags": [
-        "Type: Événement",
         "Thématique: Art contemporain",
         "Membre: MABE Gallery",
         "Quartier: Vieille-Ville",
@@ -7624,7 +7514,7 @@
       "starred": false,
       "publishOn": 1783966638711,
       "addedOn": 1783966638711,
-      "updatedOn": 1792927876029,
+      "updatedOn": 1798029056644,
       "imageDimensions": {
         "width": 2000,
         "height": 1416
@@ -7672,15 +7562,13 @@
       ],
       "tags": [
         "Thématique: Art contemporain",
-        "Type: Exposition",
         "Artiste: Pascal Greco",
         "Thématique: Photographie",
         "Membre: Base Window",
         "Date: 2026-09-16/2026-10-30",
         "Vernissage: 2026-09-16T18:00",
         "Thématique: Vidéo et arts numériques",
-        "Quartier: Pâquis–Sécheron",
-        "Parcours: Pipilotti Rist"
+        "Quartier: Pâquis–Sécheron"
       ],
       "excerpt": "",
       "location": {
@@ -7699,7 +7587,7 @@
       "starred": false,
       "publishOn": 1783959895721,
       "addedOn": 1783959895721,
-      "updatedOn": 1793631476161,
+      "updatedOn": 1798029036463,
       "imageDimensions": {
         "width": 2844,
         "height": 1608
@@ -7750,7 +7638,6 @@
         "Artiste: Pierre André Ferrand",
         "Quartier: Carouge",
         "Membre: Musée de Carouge",
-        "Type: Exposition",
         "Date: 2026-09-19/2026-11-29",
         "Thématique: Céramique",
         "Artiste: Mendy Arp",
@@ -7816,7 +7703,7 @@
       "starred": false,
       "publishOn": 1783959117424,
       "addedOn": 1783959117424,
-      "updatedOn": 1798021857907,
+      "updatedOn": 1798029036934,
       "imageDimensions": {
         "width": 2592,
         "height": 1728
@@ -7866,7 +7753,6 @@
         "Vernissage: 2026-09-17T18:00",
         "Thématique: Art contemporain",
         "Quartier: Quartier des Bains",
-        "Type: Solo show",
         "Membre: Skopia / P.-H. Jaccaud",
         "Artiste: Pierre André Ferrand",
         "Date: 2026-09-18/2026-10-31",
@@ -7890,7 +7776,7 @@
       "starred": false,
       "publishOn": 1783957524272,
       "addedOn": 1783957524272,
-      "updatedOn": 1793702295559,
+      "updatedOn": 1798028971421,
       "imageDimensions": {
         "width": 2219,
         "height": 2431
@@ -7940,7 +7826,6 @@
         "Vernissage: 2026-09-17T18:00",
         "Thématique: Art contemporain",
         "Quartier: Quartier des Bains",
-        "Type: Solo show",
         "Membre: Galerie Fabienne Levy",
         "Artiste: Amit Berman",
         "Date: 2026-09-17/2026-11-07",
@@ -7965,7 +7850,7 @@
       "starred": false,
       "publishOn": 1783957114429,
       "addedOn": 1783957114429,
-      "updatedOn": 1793702305380,
+      "updatedOn": 1798028971836,
       "imageDimensions": {
         "width": 1925,
         "height": 2407
@@ -8018,7 +7903,6 @@
         "Membre: Lovay Fine Arts",
         "Date: 2026-09-18/2026-10-25",
         "Artiste: David Medalla",
-        "Type: Solo show",
         "Sélection: Nuit des Bains",
         "Thématique: Peinture et dessin",
         "Thématique: Pratiques pluridisciplinaires",
@@ -8041,7 +7925,7 @@
       "starred": false,
       "publishOn": 1783956660283,
       "addedOn": 1783956660283,
-      "updatedOn": 1793701725495,
+      "updatedOn": 1798028970795,
       "imageDimensions": {
         "width": 1536,
         "height": 1536
@@ -8088,7 +7972,6 @@
         "Performance"
       ],
       "tags": [
-        "Type: Événement",
         "Thématique: Céramique",
         "Membre: Fondation Bruckner",
         "Quartier: Carouge",
@@ -8112,7 +7995,7 @@
       "starred": false,
       "publishOn": 1783893237724,
       "addedOn": 1783893237724,
-      "updatedOn": 1785679054627,
+      "updatedOn": 1798029057387,
       "imageDimensions": {
         "width": 5760,
         "height": 3840
@@ -8159,7 +8042,6 @@
         "Talk"
       ],
       "tags": [
-        "Type: Événement",
         "Thématique: Céramique",
         "Membre: Fondation Bruckner",
         "Quartier: Carouge",
@@ -8183,7 +8065,7 @@
       "starred": false,
       "publishOn": 1783891115061,
       "addedOn": 1783891115061,
-      "updatedOn": 1785678906250,
+      "updatedOn": 1798029056564,
       "imageDimensions": {
         "width": 1184,
         "height": 790
@@ -8230,7 +8112,6 @@
         "Visite guidée"
       ],
       "tags": [
-        "Type: Événement",
         "Thématique: Céramique",
         "Thématique: Art contemporain",
         "Membre: Fondation Bruckner",
@@ -8259,7 +8140,7 @@
       "starred": false,
       "publishOn": 1783890145121,
       "addedOn": 1783890145121,
-      "updatedOn": 1792927969253,
+      "updatedOn": 1798029055834,
       "imageDimensions": {
         "width": 2000,
         "height": 1500
@@ -8287,7 +8168,6 @@
         "Performance"
       ],
       "tags": [
-        "Type: Événement",
         "Thématique: Céramique",
         "Thématique: Art contemporain",
         "Membre: Fondation Bruckner",
@@ -8314,7 +8194,7 @@
       "starred": false,
       "publishOn": 1783877799556,
       "addedOn": 1783877799556,
-      "updatedOn": 1798024015899,
+      "updatedOn": 1798029056192,
       "imageDimensions": {
         "width": 2650,
         "height": 1767
@@ -8414,7 +8294,6 @@
         "Atelier"
       ],
       "tags": [
-        "Type: Événement",
         "Membre: Atelier Maison Potter",
         "Quartier: Carouge",
         "Thématique: Céramique",
@@ -8441,7 +8320,7 @@
       "starred": false,
       "publishOn": 1783871350908,
       "addedOn": 1783871350908,
-      "updatedOn": 1798022838609,
+      "updatedOn": 1798029055601,
       "imageDimensions": {
         "width": 2600,
         "height": 1731
@@ -8488,7 +8367,6 @@
         "Atelier"
       ],
       "tags": [
-        "Type: Événement",
         "Membre: Atelier Maison Potter",
         "Quartier: Carouge",
         "Artiste: Natacha Lozes Cardon",
@@ -8513,7 +8391,7 @@
       "starred": false,
       "publishOn": 1783869743129,
       "addedOn": 1783869743129,
-      "updatedOn": 1789719975206,
+      "updatedOn": 1798029056006,
       "imageDimensions": {
         "width": 4928,
         "height": 3280
@@ -8560,7 +8438,6 @@
         "Visite guidée"
       ],
       "tags": [
-        "Type: Événement",
         "Quartier: Carouge",
         "Thématique: Art contemporain",
         "Thématique: Photographie",
@@ -8588,7 +8465,7 @@
       "starred": false,
       "publishOn": 1783867046945,
       "addedOn": 1783867046945,
-      "updatedOn": 1797952357428,
+      "updatedOn": 1798029056495,
       "imageDimensions": {
         "width": 1620,
         "height": 1080
@@ -8616,15 +8493,13 @@
         "Autre"
       ],
       "tags": [
-        "Type: Événement",
         "Lieu: Ciné17",
         "Thématique: Art contemporain",
         "Intervenante: Carmen Campo Real",
         "Date: 2026-09-18T11:45",
         "Quartier: Quartier des Bains",
         "Sélection: Nuit des Bains",
-        "Membre: Centre d’Art Contemporain Genève",
-        "Parcours: Pipilotti Rist"
+        "Membre: Centre d’Art Contemporain Genève"
       ],
       "excerpt": "",
       "location": {
@@ -8643,7 +8518,7 @@
       "starred": false,
       "publishOn": 1783812667351,
       "addedOn": 1783812667351,
-      "updatedOn": 1793631893066,
+      "updatedOn": 1798029057280,
       "imageDimensions": {
         "width": 1280,
         "height": 1920
@@ -8671,7 +8546,6 @@
         "Visite guidée"
       ],
       "tags": [
-        "Type: Événement",
         "Membre: Art Resonance Gallery",
         "Quartier: Vieille-Ville",
         "Thématique: Céramique",
@@ -8695,7 +8569,7 @@
       "starred": false,
       "publishOn": 1783719243504,
       "addedOn": 1783719243504,
-      "updatedOn": 1785670013391,
+      "updatedOn": 1798029055566,
       "imageDimensions": {
         "width": 5108,
         "height": 3405
@@ -8747,7 +8621,6 @@
         "Thématique: Céramique",
         "Membre: Stratégies obliques",
         "Quartier: Carouge",
-        "Type: Événement",
         "Date: 2026-09-20T11:00",
         "Intervenante: Anne-Laure Oberson",
         "Thématique: Peinture et dessin"
@@ -8769,7 +8642,7 @@
       "starred": false,
       "publishOn": 1783716639931,
       "addedOn": 1783716639931,
-      "updatedOn": 1792927876655,
+      "updatedOn": 1798029055516,
       "imageDimensions": {
         "width": 4272,
         "height": 2848
@@ -8820,7 +8693,6 @@
         "Membre: Wilde",
         "Artiste: Seline Burn",
         "Quartier: Quartier des Bains",
-        "Type: Événement",
         "Date: 2026-09-17T14:00",
         "Sélection: Scène artistique suisse",
         "Thématique: Peinture et dessin"
@@ -8842,7 +8714,7 @@
       "starred": false,
       "publishOn": 1783716006175,
       "addedOn": 1783716006175,
-      "updatedOn": 1792927876425,
+      "updatedOn": 1798029056797,
       "imageDimensions": {
         "width": 3000,
         "height": 3756
@@ -8891,7 +8763,6 @@
       "tags": [
         "Membre: Wilde",
         "Thématique: Art contemporain",
-        "Type: Événement",
         "Date: 2026-09-17T14:00",
         "Quartier: Quartier des Bains",
         "Sélection: Scène artistique suisse",
@@ -8915,7 +8786,7 @@
       "starred": false,
       "publishOn": 1783715250536,
       "addedOn": 1783715250536,
-      "updatedOn": 1798023866482,
+      "updatedOn": 1798029056142,
       "imageDimensions": {
         "width": 1102,
         "height": 1456
@@ -8962,7 +8833,6 @@
         "Performance"
       ],
       "tags": [
-        "Type: Événement",
         "Thématique: Art contemporain",
         "Membre: Villa Bernasconi",
         "Intervenante: Ernestyna Orlowska",
@@ -8991,7 +8861,7 @@
       "starred": false,
       "publishOn": 1783708683795,
       "addedOn": 1783708683795,
-      "updatedOn": 1792928242043,
+      "updatedOn": 1798029055972,
       "imageDimensions": {
         "width": 1920,
         "height": 1080
@@ -9041,7 +8911,6 @@
         "Thématique: Art contemporain",
         "Quartier: Plainpalais",
         "Membre: ArtHUG - Hôpitaux universitaires de Genève",
-        "Type: Événement",
         "Intervenante: Sara Petrucci",
         "Intervenante: Ludivine Jordan",
         "Date: 2026-09-16T18:30",
@@ -9064,7 +8933,7 @@
       "starred": false,
       "publishOn": 1783706903080,
       "addedOn": 1783706903080,
-      "updatedOn": 1792928242093,
+      "updatedOn": 1798029056045,
       "imageDimensions": {
         "width": 1700,
         "height": 1133
@@ -9112,7 +8981,6 @@
       "tags": [
         "Membre: Collection du Crest",
         "Quartier: Jussy",
-        "Type: Événement",
         "Intervenant: Philippe Clerc",
         "Date: 2026-09-20T14:00",
         "Thématique: Peinture et dessin",
@@ -9135,7 +9003,7 @@
       "starred": false,
       "publishOn": 1783704377724,
       "addedOn": 1783704377724,
-      "updatedOn": 1792927968849,
+      "updatedOn": 1798029056457,
       "imageDimensions": {
         "width": 2500,
         "height": 1667
@@ -9184,7 +9052,6 @@
       "tags": [
         "Membre: Collection du Crest",
         "Quartier: Jussy",
-        "Type: Événement",
         "Intervenant: Philippe Clerc",
         "Date: 2026-09-20T11:00",
         "Thématique: Peinture et dessin",
@@ -9207,7 +9074,7 @@
       "starred": false,
       "publishOn": 1783703472727,
       "addedOn": 1783703472727,
-      "updatedOn": 1792927969433,
+      "updatedOn": 1798029055908,
       "imageDimensions": {
         "width": 2500,
         "height": 1667
@@ -9257,7 +9124,6 @@
         "Thématique: Art contemporain",
         "Thématique: Céramique",
         "Artiste: Martin Hyde",
-        "Type: Solo show",
         "Membre: Arcadia",
         "Date: 2026-09-15/2026-10-31",
         "Vernissage: 2026-09-16T18:00",
@@ -9283,7 +9149,7 @@
       "starred": false,
       "publishOn": 1783634189675,
       "addedOn": 1783634189675,
-      "updatedOn": 1794477076289,
+      "updatedOn": 1798028971525,
       "imageDimensions": {
         "width": 2560,
         "height": 1707
@@ -9332,7 +9198,6 @@
       "tags": [
         "Quartier: Plainpalais",
         "Vernissage: 2026-09-17T18:00",
-        "Type: Exposition",
         "Membre: Galerie Ligne Treize",
         "Artiste: Margareta DAEPP",
         "Thématique: Céramique",
@@ -9357,7 +9222,7 @@
       "starred": false,
       "publishOn": 1783633551905,
       "addedOn": 1783633551905,
-      "updatedOn": 1787005322048,
+      "updatedOn": 1798029036334,
       "imageDimensions": {
         "width": 6299,
         "height": 4724
@@ -9406,7 +9271,6 @@
       "tags": [
         "Quartier: Plainpalais",
         "Vernissage: 2026-09-17T18:00",
-        "Type: Exposition",
         "Thématique: Art contemporain",
         "Membre: Taste Contemporary",
         "Date: 2026-09-17/2026-11-07",
@@ -9433,7 +9297,7 @@
       "starred": false,
       "publishOn": 1783632794874,
       "addedOn": 1783632794874,
-      "updatedOn": 1793702368376,
+      "updatedOn": 1798029036961,
       "imageDimensions": {
         "width": 3600,
         "height": 2400
@@ -9483,7 +9347,6 @@
         "Membre: Wilde",
         "Date: 2026-09-17/2026-11-03",
         "Vernissage: 2026-09-17T18:00",
-        "Type: Exposition",
         "Thématique: Art contemporain",
         "Quartier: Quartier des Bains",
         "Sélection: Nuit des Bains",
@@ -9508,7 +9371,7 @@
       "starred": false,
       "publishOn": 1783631797633,
       "addedOn": 1783631797633,
-      "updatedOn": 1798021913484,
+      "updatedOn": 1798029037579,
       "imageDimensions": {
         "width": 1135,
         "height": 1500
@@ -9555,7 +9418,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Solo show",
         "Thématique: Art contemporain",
         "Artiste: Marie-Josée Comello",
         "Thématique: Céramique",
@@ -9583,7 +9445,7 @@
       "starred": false,
       "publishOn": 1783631009400,
       "addedOn": 1783631009400,
-      "updatedOn": 1792927876211,
+      "updatedOn": 1798028971374,
       "imageDimensions": {
         "width": 4272,
         "height": 2848
@@ -9630,7 +9492,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Solo show",
         "Thématique: Art contemporain",
         "Membre: Wilde",
         "Date: 2026-09-17/2026-11-03",
@@ -9639,8 +9500,7 @@
         "Quartier: Quartier des Bains",
         "Sélection: Nuit des Bains",
         "Sélection: Scène artistique suisse",
-        "Thématique: Peinture et dessin",
-        "Parcours: Mighela Shama"
+        "Thématique: Peinture et dessin"
       ],
       "excerpt": "",
       "location": {
@@ -9659,7 +9519,7 @@
       "starred": false,
       "publishOn": 1783630677538,
       "addedOn": 1783630677538,
-      "updatedOn": 1793702387430,
+      "updatedOn": 1798028971807,
       "imageDimensions": {
         "width": 3000,
         "height": 3756
@@ -9706,7 +9566,6 @@
         "Talk"
       ],
       "tags": [
-        "Type: Événement",
         "Thématique: Art contemporain",
         "Membre: Galerie Fabienne Levy",
         "Quartier: Quartier des Bains",
@@ -9732,7 +9591,7 @@
       "starred": false,
       "publishOn": 1783552657118,
       "addedOn": 1783552657118,
-      "updatedOn": 1792927876101,
+      "updatedOn": 1798029055731,
       "imageDimensions": {
         "width": 2951,
         "height": 2361
@@ -9779,7 +9638,6 @@
         "Talk"
       ],
       "tags": [
-        "Type: Événement",
         "Membre: Arcadia",
         "Thématique: Céramique",
         "Thématique: Art contemporain",
@@ -9809,7 +9667,7 @@
       "starred": false,
       "publishOn": 1783551188614,
       "addedOn": 1783551188614,
-      "updatedOn": 1794477140994,
+      "updatedOn": 1798029055941,
       "imageDimensions": {
         "width": 2560,
         "height": 1707
@@ -9856,7 +9714,6 @@
         "Performance"
       ],
       "tags": [
-        "Type: Événement",
         "Membre: Centre de la photographie Genève",
         "Thématique: Photographie",
         "Artiste: Augustin Rebetez",
@@ -9865,7 +9722,6 @@
         "Sélection: Scène artistique suisse",
         "Thématique: Pratiques pluridisciplinaires",
         "Quartier: Quartier des Bains",
-        "Parcours: Pipilotti Rist",
         "Sélection: Hero"
       ],
       "excerpt": "",
@@ -9885,7 +9741,7 @@
       "starred": false,
       "publishOn": 1783549641989,
       "addedOn": 1783549641989,
-      "updatedOn": 1793702393820,
+      "updatedOn": 1798029057054,
       "imageDimensions": {
         "width": 2700,
         "height": 1800
@@ -9936,7 +9792,6 @@
         "Thématique: Céramique",
         "Quartier: Carouge",
         "Membre: Espace Dukat",
-        "Type: Exposition",
         "Artiste: Raphael Oboé",
         "Artiste: Louis Danjou",
         "Artiste: Anja Ripoll",
@@ -9966,7 +9821,7 @@
       "starred": false,
       "publishOn": 1783542343060,
       "addedOn": 1783542343060,
-      "updatedOn": 1785603518704,
+      "updatedOn": 1798029036493,
       "imageDimensions": {
         "width": 1773,
         "height": 2786
@@ -10015,7 +9870,6 @@
       "tags": [
         "Thématique: Art contemporain",
         "Date: 2026-09-16/2026-10-03",
-        "Type: Solo show",
         "Thématique: Céramique",
         "Quartier: Carouge",
         "Artiste: Raphaël Emine",
@@ -10041,7 +9895,7 @@
       "starred": false,
       "publishOn": 1783540957393,
       "addedOn": 1783540957393,
-      "updatedOn": 1792927665352,
+      "updatedOn": 1798028971636,
       "imageDimensions": {
         "width": 6022,
         "height": 8030
@@ -10088,7 +9942,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Exposition",
         "Thématique: Art contemporain",
         "Membre: MAMCO",
         "Date: 2026-06-05/2026-10-25",
@@ -10135,7 +9988,7 @@
       "starred": false,
       "publishOn": 1783540093894,
       "addedOn": 1783540093894,
-      "updatedOn": 1798021870200,
+      "updatedOn": 1798029036434,
       "imageDimensions": {
         "width": 1564,
         "height": 999
@@ -10163,7 +10016,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Exposition",
         "Artiste: Joana Hadjithomas",
         "Artiste: Khalil Joreige",
         "Date: 2026-09-05/2026-11-15",
@@ -10192,7 +10044,7 @@
       "starred": false,
       "publishOn": 1783539286654,
       "addedOn": 1783539286654,
-      "updatedOn": 1794476734019,
+      "updatedOn": 1798029036254,
       "imageDimensions": {
         "width": 2657,
         "height": 1993
@@ -10242,7 +10094,6 @@
         "Membre: Centre de la photographie Genève",
         "Thématique: Photographie",
         "Date: 2026-07-02/2026-10-10",
-        "Type: Exposition",
         "Artiste: Lina Geoushy",
         "Artiste: Sarah Jade Sullivan",
         "Artiste: Farren van Wyk",
@@ -10269,7 +10120,7 @@
       "starred": false,
       "publishOn": 1783538691373,
       "addedOn": 1783538691373,
-      "updatedOn": 1793702555568,
+      "updatedOn": 1798029037678,
       "imageDimensions": {
         "width": 2048,
         "height": 1463
@@ -10317,7 +10168,6 @@
       ],
       "tags": [
         "Quartier: Plainpalais",
-        "Type: Solo show",
         "Membre: Centre de la photographie Genève",
         "Thématique: Photographie",
         "Artiste: Florian Luthi",
@@ -10345,7 +10195,7 @@
       "starred": false,
       "publishOn": 1783537928620,
       "addedOn": 1783537928620,
-      "updatedOn": 1793702563555,
+      "updatedOn": 1798028970932,
       "imageDimensions": {
         "width": 1000,
         "height": 818
@@ -10373,7 +10223,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Exposition",
         "Thématique: Art contemporain",
         "Artiste: Marine Aebischer",
         "Artiste: Yann Stéphane Bisso",
@@ -10410,7 +10259,7 @@
       "starred": false,
       "publishOn": 1783352898630,
       "addedOn": 1783352898630,
-      "updatedOn": 1793702573030,
+      "updatedOn": 1798029036707,
       "imageDimensions": {
         "width": 1800,
         "height": 1394
@@ -10457,7 +10306,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Exposition",
         "Membre: Musée Ariana",
         "Thématique: Art contemporain",
         "Artiste: Dove Allouche",
@@ -10515,7 +10363,7 @@
       "starred": false,
       "publishOn": 1783351187296,
       "addedOn": 1783351187296,
-      "updatedOn": 1798021882224,
+      "updatedOn": 1798029037870,
       "imageDimensions": {
         "width": 2500,
         "height": 1876
@@ -10562,7 +10410,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Exposition",
         "Thématique: Art textile",
         "Thématique: Céramique",
         "Artiste: Marie Ducaté",
@@ -10570,8 +10417,7 @@
         "Date: 2026-02-20/2026-11-29",
         "Sélection: Parcours Céramique Carouge",
         "Thématique: Peinture et dessin",
-        "Quartier: Nations",
-        "Parcours: Pipilotti Rist"
+        "Quartier: Nations"
       ],
       "excerpt": "",
       "location": {
@@ -10590,7 +10436,7 @@
       "starred": false,
       "publishOn": 1783347143039,
       "addedOn": 1783347143039,
-      "updatedOn": 1793631607343,
+      "updatedOn": 1798029037514,
       "imageDimensions": {
         "width": 2500,
         "height": 1876
@@ -10637,7 +10483,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Exposition",
         "Thématique: Art contemporain",
         "Artiste: Pauline Coquart",
         "Vernissage: 2026-09-17T18:00",
@@ -10665,7 +10510,7 @@
       "starred": false,
       "publishOn": 1783346622744,
       "addedOn": 1783346622744,
-      "updatedOn": 1792929117497,
+      "updatedOn": 1798029036190,
       "imageDimensions": {
         "width": 1556,
         "height": 2200
@@ -10712,7 +10557,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Exposition",
         "Thématique: Art contemporain",
         "Artiste: Simon Albisati",
         "Artiste: Jérémy Bajulaz",
@@ -10756,7 +10600,7 @@
       "starred": false,
       "publishOn": 1783336148588,
       "addedOn": 1783336148588,
-      "updatedOn": 1798021896582,
+      "updatedOn": 1798029036161,
       "imageDimensions": {
         "width": 2700,
         "height": 1800
@@ -10802,7 +10646,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Exposition",
         "Membre: Collection du Crest",
         "Artiste: Ferdinand Hodler",
         "Artiste: François Bocion",
@@ -10833,7 +10676,7 @@
       "starred": false,
       "publishOn": 1783334536532,
       "addedOn": 1783334536532,
-      "updatedOn": 1792927968904,
+      "updatedOn": 1798029036405,
       "imageDimensions": {
         "width": 2500,
         "height": 1667
@@ -10885,7 +10728,6 @@
         "Artiste: Amélie Patry",
         "Quartier: Carouge",
         "Thématique: Céramique",
-        "Type: Solo show",
         "Vernissage: 2026-09-19T10:30",
         "Date: 2026-09-19/2026-09-27",
         "Sélection: Parcours Céramique Carouge",
@@ -10909,7 +10751,7 @@
       "starred": false,
       "publishOn": 1783333285600,
       "addedOn": 1783333285600,
-      "updatedOn": 1792927968795,
+      "updatedOn": 1798028971332,
       "imageDimensions": {
         "width": 3552,
         "height": 5328
@@ -10956,7 +10798,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Exposition",
         "Membre: Forde",
         "Quartier: Jonction",
         "Thématique: Art contemporain",
@@ -10982,7 +10823,7 @@
       "starred": false,
       "publishOn": 1783330521895,
       "addedOn": 1783330521895,
-      "updatedOn": 1798023851175,
+      "updatedOn": 1798029037261,
       "imageDimensions": {
         "width": 1920,
         "height": 1440
@@ -11032,7 +10873,6 @@
         "Membre: HiFlow",
         "Quartier: Plan-les-Ouates",
         "Thématique: Art contemporain",
-        "Type: Événement",
         "Artiste: Séverin Guelpa",
         "Date: 2026-09-18T19:00",
         "Sélection: Scène artistique suisse",
@@ -11055,7 +10895,7 @@
       "starred": false,
       "publishOn": 1782142425493,
       "addedOn": 1782142425493,
-      "updatedOn": 1792927968931,
+      "updatedOn": 1798029056532,
       "imageDimensions": {
         "width": 1280,
         "height": 932
@@ -11102,7 +10942,6 @@
         "Exposition"
       ],
       "tags": [
-        "Type: Exposition",
         "Sélection: Art en Vieille-Ville",
         "Quartier: Vieille-Ville",
         "Membre: Galerie Fabienne Levy",
@@ -11136,7 +10975,7 @@
       "starred": false,
       "publishOn": 1770443868537,
       "addedOn": 1770443868537,
-      "updatedOn": 1798023858862,
+      "updatedOn": 1798029036607,
       "imageDimensions": {
         "width": 1536,
         "height": 1024
