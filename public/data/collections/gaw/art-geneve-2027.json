@@ -5,8 +5,8 @@
   "id": "art-geneve-2027",
   "path": "/art-geneve-2027",
   "sourceUrl": "https://genevaartweek.com/art-geneve-2027?format=json",
-  "updatedAt": "2026-12-22T21:18:13.881Z",
-  "sourceHash": "5f415730bb8c9e3dca91c3ced516bf9a47393a73ef102080e906346ef8209c00",
+  "updatedAt": "2026-12-23T13:08:38.674Z",
+  "sourceHash": "909b7994a0a83412bc42040bae31994ab290ec4599c46dbe83fd6787ea35c55b",
   "count": 32,
   "pages": 2,
   "items": [
@@ -167,8 +167,7 @@
         "Membre: Centre de la photographie Genève",
         "Date: 2026-10-29/2027-02-20",
         "Artiste: Edmund Clark",
-        "Artiste: Crofton Black",
-        "Booth: A4"
+        "Artiste: Crofton Black"
       ],
       "excerpt": "",
       "location": {
@@ -186,7 +185,7 @@
       "starred": false,
       "publishOn": 1797972719414,
       "addedOn": 1797972719414,
-      "updatedOn": 1797973165456,
+      "updatedOn": 1798030959684,
       "imageDimensions": {
         "width": 1536,
         "height": 1024
